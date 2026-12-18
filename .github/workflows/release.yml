@@ -61,8 +61,16 @@ jobs:
       - name: Publish application
         run: dotnet publish ${{ env.PROJECT_FILE }} -c Release -r ${{ matrix.rid }} --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=none -p:DebugSymbols=false -o ./publish/${{ matrix.asset_name }}
 
+      - name: Install appimagetool
+        if: matrix.os == 'ubuntu-latest'
+        run: |
+          sudo wget -q -O /usr/local/bin/appimagetool https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage
+          sudo chmod +x /usr/local/bin/appimagetool
+
       - name: Package for Linux
         if: matrix.os == 'ubuntu-latest'
+        env:
+          REQUIRE_APPIMAGE: '1'
         run: |
           chmod +x ./packaging/package-linux.sh
           ./packaging/package-linux.sh ./publish/${{ matrix.asset_name }} ${{ matrix.asset_name }}

@@ -12,7 +12,7 @@ using FluentValidation;
 /// <summary>
 /// Use case for calculating priorities from an AHP/ANP model.
 /// </summary>
-public sealed class CalculatePrioritiesUseCase
+public sealed class CalculatePrioritiesUseCase : ICalculatePrioritiesUseCase
 {
     private readonly IPriorityCalculator _priorityCalculator;
     private readonly INetworkPriorityCalculator _networkCalculator;

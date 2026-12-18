@@ -9,7 +9,7 @@ using AHP.Solver.Interfaces;
 /// <summary>
 /// Use case for running sensitivity analysis on an AHP model.
 /// </summary>
-public sealed class RunSensitivityAnalysisUseCase
+public sealed class RunSensitivityAnalysisUseCase : IRunSensitivityAnalysisUseCase
 {
     private readonly ISensitivityAnalyzer _sensitivityAnalyzer;
     private readonly IModelRepository _repository;

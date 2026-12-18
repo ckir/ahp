@@ -7,7 +7,7 @@ using AHP.Core.Models;
 /// <summary>
 /// Use case for exporting a model to various formats.
 /// </summary>
-public sealed class ExportModelUseCase
+public sealed class ExportModelUseCase : IExportModelUseCase
 {
     private readonly IExportService _exportService;
     private readonly IModelRepository _repository;

@@ -7,7 +7,7 @@ using AHP.Core.Models;
 /// <summary>
 /// Use case for creating a new AHP/ANP model.
 /// </summary>
-public sealed class CreateModelUseCase
+public sealed class CreateModelUseCase : ICreateModelUseCase
 {
     private readonly IModelRepository _repository;
 

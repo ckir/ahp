@@ -3,11 +3,12 @@ namespace AHP.Solver.AHP;
 using global::AHP.Core.Models;
 using global::AHP.Core.ValueObjects;
 using global::AHP.Solver.Eigen;
+using global::AHP.Solver.Interfaces;
 
 /// <summary>
 /// Calculates priority vectors from pairwise comparison matrices.
 /// </summary>
-public sealed class PriorityCalculator
+public sealed class PriorityCalculator : IPriorityCalculator
 {
     /// <summary>
     /// Calculates the priority vector from a pairwise comparison matrix.

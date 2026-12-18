@@ -1,0 +1,133 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:AHP.Presentation.ViewModels"
+             xmlns:local="using:AHP.Presentation.Views"
+             xmlns:conv="using:AHP.Presentation.Converters"
+             mc:Ignorable="d"
+             x:Class="AHP.Presentation.Views.ModelWizardView"
+             x:DataType="vm:ModelWizardViewModel"
+             x:CompileBindings="False">
+
+  <Design.DataContext>
+    <vm:ModelWizardViewModel />
+  </Design.DataContext>
+
+  <UserControl.Resources>
+    <conv:StepToBrushConverter x:Key="StepToBrushConverter" />
+  </UserControl.Resources>
+
+  <Border Classes="wizard-container" Padding="20" MaxWidth="600">
+    <StackPanel Spacing="20">
+      <!-- Step Indicator - Hardcoded for 3 steps -->
+      <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="10">
+        <Border CornerRadius="16" Padding="10,5" Background="{Binding CurrentStep, Converter={StaticResource StepToBrushConverter}, ConverterParameter=0}">
+          <TextBlock Text="Model Type" FontWeight="Bold" Foreground="White" />
+        </Border>
+        <Border CornerRadius="16" Padding="10,5" Background="{Binding CurrentStep, Converter={StaticResource StepToBrushConverter}, ConverterParameter=1}">
+          <TextBlock Text="Basic Info" FontWeight="Bold" Foreground="White" />
+        </Border>
+        <Border CornerRadius="16" Padding="10,5" Background="{Binding CurrentStep, Converter={StaticResource StepToBrushConverter}, ConverterParameter=2}">
+          <TextBlock Text="Structure" FontWeight="Bold" Foreground="White" />
+        </Border>
+      </StackPanel>
+
+      <!-- Step Content - Use multiple StackPanels with IsVisible -->
+      <!-- Step 0: Model Type Selection -->
+      <StackPanel IsVisible="{Binding IsStep0Visible}" Spacing="20">
+        <TextBlock Text="Select Model Type" FontSize="24" FontWeight="Bold" HorizontalAlignment="Center" />
+        
+        <RadioButton Content="AHP (Hierarchical)" IsChecked="{Binding IsAHP}" GroupName="ModelType" FontSize="16" />
+        <RadioButton Content="ANP (Network)" IsChecked="{Binding !IsAHP}" GroupName="ModelType" FontSize="16" />
+        
+        <StackPanel IsVisible="{Binding IsAHP}" Spacing="5" Margin="20,0,0,0">
+          <TextBlock Text="Structured decisions with goal, criteria, sub-criteria, and alternatives. No feedback loops." TextWrapping="Wrap" Foreground="Gray" />
+        </StackPanel>
+        
+        <StackPanel IsVisible="{Binding !IsAHP}" Spacing="5" Margin="20,0,0,0">
+          <TextBlock Text="Complex decisions with interdependencies and feedback between criteria and alternatives." TextWrapping="Wrap" Foreground="Gray" />
+        </StackPanel>
+      </StackPanel>
+
+      <!-- Step 1: Basic Information -->
+      <StackPanel IsVisible="{Binding IsStep1Visible}" Spacing="15">
+        <TextBlock Text="Basic Information" FontSize="24" FontWeight="Bold" HorizontalAlignment="Center" />
+        
+        <StackPanel Spacing="10">
+          <TextBlock Text="Model Name:" FontWeight="Bold" />
+          <TextBox Text="{Binding ModelName}" Watermark="Enter model name" />
+        </StackPanel>
+        
+        <StackPanel Spacing="10">
+          <TextBlock Text="Decision Goal:" FontWeight="Bold" />
+          <TextBox Text="{Binding Goal}" Watermark="What decision are you making?" />
+        </StackPanel>
+        
+        <StackPanel Spacing="10">
+          <TextBlock Text="Description (optional):" FontWeight="Bold" />
+          <TextBox Text="{Binding Description}" Watermark="Optional description" AcceptsReturn="True" Height="80" />
+        </StackPanel>
+        
+        <TextBlock Text="{Binding ErrorMessage}" Foreground="Red" IsVisible="{Binding HasError}" TextWrapping="Wrap" />
+      </StackPanel>
+
+      <!-- Step 2: Model Structure -->
+      <StackPanel IsVisible="{Binding IsStep2Visible}" Spacing="15">
+        <TextBlock Text="Model Structure" FontSize="24" FontWeight="Bold" HorizontalAlignment="Center" />
+        
+        <StackPanel IsVisible="{Binding IsAHP}" Spacing="15">
+          <StackPanel Spacing="5">
+            <TextBlock Text="Number of Criteria:" FontWeight="Bold" />
+            <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+              <Button Content="-" Command="{Binding DecreaseCriteriaCount}" Width="40" />
+              <TextBlock Text="{Binding CriteriaCount}" VerticalAlignment="Center" FontSize="18" Width="50" HorizontalAlignment="Center" />
+              <Button Content="+" Command="{Binding IncreaseCriteriaCount}" Width="40" />
+            </StackPanel>
+          </StackPanel>
+          
+          <StackPanel Spacing="5">
+            <TextBlock Text="Sub-criteria per Criterion:" FontWeight="Bold" />
+            <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+              <Button Content="-" Command="{Binding DecreaseSubCriteriaCount}" Width="40" />
+              <TextBlock Text="{Binding SubCriteriaCount}" VerticalAlignment="Center" FontSize="18" Width="50" HorizontalAlignment="Center" />
+              <Button Content="+" Command="{Binding IncreaseSubCriteriaCount}" Width="40" />
+            </StackPanel>
+          </StackPanel>
+          
+          <StackPanel Spacing="5">
+            <TextBlock Text="Number of Alternatives:" FontWeight="Bold" />
+            <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+              <Button Content="-" Command="{Binding DecreaseAlternativesCount}" Width="40" />
+              <TextBlock Text="{Binding AlternativesCount}" VerticalAlignment="Center" FontSize="18" Width="50" HorizontalAlignment="Center" />
+              <Button Content="+" Command="{Binding IncreaseAlternativesCount}" Width="40" />
+            </StackPanel>
+          </StackPanel>
+        </StackPanel>
+        
+        <StackPanel IsVisible="{Binding !IsAHP}" Spacing="15">
+          <StackPanel Spacing="5">
+            <TextBlock Text="Number of Clusters:" FontWeight="Bold" />
+            <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+              <Button Content="-" Command="{Binding DecreaseCriteriaCount}" Width="40" />
+              <TextBlock Text="{Binding CriteriaCount}" VerticalAlignment="Center" FontSize="18" Width="50" HorizontalAlignment="Center" />
+              <Button Content="+" Command="{Binding IncreaseCriteriaCount}" Width="40" />
+            </StackPanel>
+          </StackPanel>
+          
+          <TextBlock Text="ANP structure will be configured in the model editor." TextWrapping="Wrap" Foreground="Gray" />
+        </StackPanel>
+        
+        <TextBlock Text="{Binding ErrorMessage}" Foreground="Red" IsVisible="{Binding HasError}" TextWrapping="Wrap" />
+      </StackPanel>
+
+      <!-- Navigation Buttons -->
+      <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="10" Margin="0,20,0,0">
+        <Button Content="Back" Command="{Binding BackCommand}" IsVisible="{Binding !IsFirstStep}" />
+        <Button Content="Next" Command="{Binding NextCommand}" IsVisible="{Binding !IsLastStep}" />
+        <Button Content="Create" Command="{Binding CreateCommand}" IsVisible="{Binding IsLastStep}" Classes="accent" />
+        <Button Content="Cancel" Command="{Binding CancelCommand}" />
+      </StackPanel>
+    </StackPanel>
+  </Border>
+</UserControl>

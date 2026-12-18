@@ -1,0 +1,132 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:AHP.Presentation.ViewModels"
+             xmlns:conv="using:AHP.Presentation.Converters"
+             mc:Ignorable="d"
+             x:Class="AHP.Presentation.Views.MatrixEditorView"
+             x:DataType="vm:MatrixEditorViewModel"
+             x:CompileBindings="True">
+
+  <UserControl.Resources>
+    <conv:ComparisonValueConverter x:Key="ComparisonValueConverter" />
+    <conv:ConsistencyColorConverter x:Key="ConsistencyColorConverter" />
+  </UserControl.Resources>
+
+  <Design.DataContext>
+    <vm:MatrixEditorViewModel Size="3" />
+  </Design.DataContext>
+
+  <Border Classes="matrix-editor" Padding="10">
+    <StackPanel Spacing="15">
+      <!-- Header -->
+      <StackPanel Spacing="5">
+        <TextBlock Text="{Binding ParentElementName, StringFormat='Pairwise Comparison: {0}'}" FontSize="18" FontWeight="Bold" />
+        <TextBlock Text="Use the Saaty scale (1-9) to judge the relative importance of the row element over the column element." 
+                   TextWrapping="Wrap" Foreground="Gray" FontSize="12" />
+        <TextBlock Text="Saaty Scale: 1=Equal, 3=Moderate, 5=Strong, 7=Very Strong, 9=Extreme. Reciprocal values are filled automatically." 
+                   TextWrapping="Wrap" Foreground="Gray" FontSize="12" />
+      </StackPanel>
+
+      <!-- Matrix Grid -->
+      <Border BorderBrush="Gray" BorderThickness="1" CornerRadius="4">
+        <Grid RowDefinitions="Auto, *" ColumnDefinitions="Auto, *">
+          <!-- Column Headers -->
+          <TextBlock Grid.Row="0" Grid.Column="0" Text="" />
+          <ItemsControl Grid.Row="0" Grid.Column="1" ItemsSource="{Binding ColumnHeaders}">
+            <ItemsControl.ItemsPanel>
+              <ItemsPanelTemplate>
+                <StackPanel Orientation="Horizontal" />
+              </ItemsPanelTemplate>
+            </ItemsControl.ItemsPanel>
+            <ItemsControl.ItemTemplate>
+              <DataTemplate>
+                <Border Background="#E0E0E0" BorderBrush="Gray" BorderThickness="0,0,1,1" Padding="5" MinWidth="80">
+                  <TextBlock Text="{Binding}" HorizontalAlignment="Center" FontWeight="Bold" FontSize="12" />
+                </Border>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+
+          <!-- Matrix Rows -->
+          <ItemsControl Grid.Row="1" Grid.Column="0" ItemsSource="{Binding MatrixRows}">
+            <ItemsControl.ItemsPanel>
+              <ItemsPanelTemplate>
+                <StackPanel />
+              </ItemsPanelTemplate>
+            </ItemsControl.ItemsPanel>
+            <ItemsControl.ItemTemplate>
+              <DataTemplate x:DataType="vm:MatrixRow">
+                <Border BorderBrush="Gray" BorderThickness="0,0,0,1">
+                  <Grid ColumnDefinitions="Auto, *">
+                    <!-- Row Label -->
+                    <TextBlock Grid.Column="0" Text="{Binding RowLabel}" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="5,0" FontWeight="Bold" MinWidth="120" />
+                    
+                    <!-- Cells -->
+                    <ItemsControl Grid.Column="1" ItemsSource="{Binding Cells}">
+                      <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                          <StackPanel Orientation="Horizontal" />
+                        </ItemsPanelTemplate>
+                      </ItemsControl.ItemsPanel>
+                      <ItemsControl.ItemTemplate>
+                        <DataTemplate x:DataType="vm:MatrixCell">
+                          <Border Background="{Binding BackgroundBrush}"
+                                  BorderBrush="Gray" BorderThickness="0,0,1,0"
+                                  CornerRadius="0" MinHeight="40" MinWidth="80">
+                            <TextBlock Text="{Binding Value, Converter={StaticResource ComparisonValueConverter}}"
+                                       HorizontalAlignment="Center" VerticalAlignment="Center"
+                                       FontWeight="{Binding FontWeight}"
+                                       Foreground="{Binding Value, Converter={StaticResource ConsistencyColorConverter}}" />
+                          </Border>
+                        </DataTemplate>
+                      </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                  </Grid>
+                </Border>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+        </Grid>
+      </Border>
+
+      <!-- Consistency Info -->
+      <StackPanel Orientation="Horizontal" Spacing="20" IsVisible="{Binding ConsistencyRatio, Converter={x:Static conv:NullToBoolConverter.Instance}}">
+        <StackPanel Orientation="Horizontal" Spacing="5">
+          <TextBlock Text="Consistency Ratio (CR):" FontWeight="Bold" />
+          <TextBlock Text="{Binding ConsistencyRatio.Value, StringFormat='{}{0:P2}'}" FontWeight="Bold" 
+                     Foreground="{Binding ConsistencyRatio, Converter={StaticResource ConsistencyColorConverter}}" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" Spacing="5">
+          <TextBlock Text="Consistency Index (CI):" FontWeight="Bold" />
+          <TextBlock Text="{Binding ConsistencyIndex, StringFormat='{}{0:F4}'}" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" Spacing="5">
+          <TextBlock Text="Random Index (RI):" FontWeight="Bold" />
+          <TextBlock Text="{Binding RandomIndex, StringFormat='{}{0:F4}'}" />
+        </StackPanel>
+        <Border Padding="5,2" CornerRadius="3" Background="{Binding ConsistencyRatio, Converter={StaticResource ConsistencyColorConverter}}">
+          <TextBlock Text="{Binding ConsistencyStatus}" Foreground="White" FontWeight="Bold" FontSize="12" />
+        </Border>
+      </StackPanel>
+
+      <!-- Validation Status -->
+      <StackPanel Orientation="Horizontal" Spacing="10" IsVisible="{Binding !IsComplete}">
+        <TextBlock Text="⚠ Matrix incomplete:" Foreground="Orange" FontWeight="Bold" />
+        <TextBlock Text="{Binding CompletedComparisons}" Foreground="Orange" />
+        <TextBlock Text=" comparisons completed" Foreground="Orange" />
+      </StackPanel>
+      <StackPanel Orientation="Horizontal" Spacing="10" IsVisible="{Binding IsComplete}">
+        <TextBlock Text="✓ Matrix complete" Foreground="Green" FontWeight="Bold" />
+      </StackPanel>
+
+      <!-- Action Buttons -->
+      <StackPanel Orientation="Horizontal" Spacing="10" HorizontalAlignment="Right">
+        <Button Content="Auto-Fill Reciprocals" Command="{Binding AutoFillCommand}" />
+        <Button Content="Clear Matrix" Command="{Binding ClearCommand}" Classes="danger" />
+        <Button Content="Save Comparisons" Command="{Binding SaveCommand}" Classes="accent" />
+      </StackPanel>
+    </StackPanel>
+  </Border>
+</UserControl>

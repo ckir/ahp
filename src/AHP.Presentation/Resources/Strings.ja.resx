@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  
+  <data name="AppTitle" xml:space="preserve"><value>AHP/ANP 意思決定分析</value></data>
+  <data name="AppDescription" xml:space="preserve"><value>アナリティック・ヒエラルキー・プロセス &amp; アナリティック・ネットワーク・プロセス 意思決定支援</value></data>
+  <data name="AppVersion" xml:space="preserve"><value>バージョン {0}</value></data>
+  
+  <data name="Menu_File" xml:space="preserve"><value>ファイル</value></data>
+  <data name="Menu_Edit" xml:space="preserve"><value>編集</value></data>
+  <data name="Menu_View" xml:space="preserve"><value>表示</value></data>
+  <data name="Menu_Model" xml:space="preserve"><value>モデル</value></data>
+  <data name="Menu_Tools" xml:space="preserve"><value>ツール</value></data>
+  <data name="Menu_Help" xml:space="preserve"><value>ヘルプ</value></data>
+  <data name="Menu_Language" xml:space="preserve"><value>言語</value></data>
+  
+  <data name="Menu_File_NewModel" xml:space="preserve"><value>新規モデル</value></data>
+  <data name="Menu_File_NewModel_AHP" xml:space="preserve"><value>AHP (階層型)</value></data>
+  <data name="Menu_File_NewModel_ANP" xml:space="preserve"><value>ANP (ネットワーク型)</value></data>
+  <data name="Menu_File_Open" xml:space="preserve"><value>開く...</value></data>
+  <data name="Menu_File_Save" xml:space="preserve"><value>保存</value></data>
+  <data name="Menu_File_SaveAs" xml:space="preserve"><value>名前を付けて保存...</value></data>
+  <data name="Menu_File_Import" xml:space="preserve"><value>インポート...</value></data>
+  <data name="Menu_File_Export" xml:space="preserve"><value>エクスポート...</value></data>
+  <data name="Menu_File_Export_PDF" xml:space="preserve"><value>PDFにエクスポート</value></data>
+  <data name="Menu_File_Export_JSON" xml:space="preserve"><value>JSONにエクスポート</value></data>
+  <data name="Menu_File_RecentFiles" xml:space="preserve"><value>最近使用したファイル</value></data>
+  <data name="Menu_File_Exit" xml:space="preserve"><value>終了</value></data>
+  
+  <data name="Menu_Edit_Undo" xml:space="preserve"><value>元に戻す</value></data>
+  <data name="Menu_Edit_Redo" xml:space="preserve"><value>やり直し</value></data>
+  <data name="Menu_Edit_Copy" xml:space="preserve"><value>コピー</value></data>
+  <data name="Menu_Edit_Paste" xml:space="preserve"><value>貼り付け</value></data>
+  <data name="Menu_Edit_Preferences" xml:space="preserve"><value>設定...</value></data>
+  
+  <data name="Menu_View_ZoomIn" xml:space="preserve"><value>拡大</value></data>
+  <data name="Menu_View_ZoomOut" xml:space="preserve"><value>縮小</value></data>
+  <data name="Menu_View_ResetZoom" xml:space="preserve"><value>ズームリセット</value></data>
+  <data name="Menu_View_ToggleTheme" xml:space="preserve"><value>ライト/ダークテーマ切替</value></data>
+  <data name="Menu_View_ShowResults" xml:space="preserve"><value>結果パネル表示</value></data>
+  <data name="Menu_View_ShowSensitivity" xml:space="preserve"><value>感度分析パネル表示</value></data>
+  
+  <data name="Menu_Model_AddCluster" xml:space="preserve"><value>クラスター追加</value></data>
+  <data name="Menu_Model_AddNode" xml:space="preserve"><value>ノード追加</value></data>
+  <data name="Menu_Model_AddAlternative" xml:space="preserve"><value>代替案追加</value></data>
+  <data name="Menu_Model_DeleteElement" xml:space="preserve"><value>要素削除</value></data>
+  <data name="Menu_Model_RenameElement" xml:space="preserve"><value>要素名変更</value></data>
+  <data name="Menu_Model_SetGoal" xml:space="preserve"><value>目標設定</value></data>
+  <data name="Menu_Model_Validate" xml:space="preserve"><value>モデル検証</value></data>
+  <data name="Menu_Model_Calculate" xml:space="preserve"><value>優先度計算</value></data>
+  
+  <data name="Menu_Tools_SensitivityAnalysis" xml:space="preserve"><value>感度分析</value></data>
+  <data name="Menu_Tools_ConsistencyCheck" xml:space="preserve"><value>一貫性チェック</value></data>
+  <data name="Menu_Tools_GenerateTemplate" xml:space="preserve"><value>モデルテンプレート生成</value></data>
+  
+  <data name="Menu_Help_Documentation" xml:space="preserve"><value>ドキュメント</value></data>
+  <data name="Menu_Help_About" xml:space="preserve"><value>バージョン情報</value></data>
+  <data name="Menu_Help_KeyboardShortcuts" xml:space="preserve"><value>キーボードショートカット</value></data>
+  <data name="Menu_Help_ReportIssue" xml:space="preserve"><value>問題報告</value></data>
+  
+  <data name="Toolbar_New" xml:space="preserve"><value>新規</value></data>
+  <data name="Toolbar_Open" xml:space="preserve"><value>開く</value></data>
+  <data name="Toolbar_Save" xml:space="preserve"><value>保存</value></data>
+  <data name="Toolbar_Calculate" xml:space="preserve"><value>計算</value></data>
+  <data name="Toolbar_Export" xml:space="preserve"><value>エクスポート</value></data>
+  <data name="Toolbar_Undo" xml:space="preserve"><value>元に戻す</value></data>
+  <data name="Toolbar_Redo" xml:space="preserve"><value>やり直し</value></data>
+  
+  <data name="Status_Ready" xml:space="preserve"><value>準備完了</value></data>
+  <data name="Status_Calculating" xml:space="preserve"><value>優先度計算中...</value></data>
+  <data name="Status_Saving" xml:space="preserve"><value>モデル保存中...</value></data>
+  <data name="Status_Loading" xml:space="preserve"><value>モデル読み込み中...</value></data>
+  <data name="Status_Exporting" xml:space="preserve"><value>エクスポート中...</value></data>
+  <data name="Status_ModelModified" xml:space="preserve"><value>モデル変更済み</value></data>
+  <data name="Status_ConsistencyOK" xml:space="preserve"><value>一貫性 OK</value></data>
+  <data name="Status_ConsistencyWarning" xml:space="preserve"><value>一貫性比率: {0:P2} (警告)</value></data>
+  <data name="Status_ConsistencyError" xml:space="preserve"><value>一貫性比率: {0:P2} (高い不整合)</value></data>
+  
+  <data name="Wizard_Title" xml:space="preserve"><value>新規モデルウィザード</value></data>
+  <data name="Wizard_Step_ModelType" xml:space="preserve"><value>モデルタイプ</value></data>
+  <data name="Wizard_Step_BasicInfo" xml:space="preserve"><value>基本情報</value></data>
+  <data name="Wizard_Step_Structure" xml:space="preserve"><value>構造</value></data>
+  <data name="Wizard_Step_Summary" xml:space="preserve"><value>概要</value></data>
+  <data name="Wizard_ModelType_AHP" xml:space="preserve"><value>AHP - アナリティック・ヒエラルキー・プロセス (階層型)</value></data>
+  <data name="Wizard_ModelType_ANP" xml:space="preserve"><value>ANP - アナリティック・ネットワーク・プロセス (フィードバック付きネットワーク型)</value></data>
+  <data name="Wizard_ModelType_AHP_Desc" xml:space="preserve"><value>目標、基準、副基準、代替案による構造化された意思決定。フィードバックループなし。</value></data>
+  <data name="Wizard_ModelType_ANP_Desc" xml:space="preserve"><value>基準と代替案間に相互依存とフィードバックがある複雑な意思決定。</value></data>
+  <data name="Wizard_NameLabel" xml:space="preserve"><value>モデル名:</value></data>
+  <data name="Wizard_GoalLabel" xml:space="preserve"><value>意思決定目標:</value></data>
+  <data name="Wizard_DescriptionLabel" xml:space="preserve"><value>説明 (任意):</value></data>
+  <data name="Wizard_NamePlaceholder" xml:space="preserve"><value>モデル名を入力</value></data>
+  <data name="Wizard_GoalPlaceholder" xml:space="preserve"><value>どの意思決定を行いますか？</value></data>
+  <data name="Wizard_StructureCriteria" xml:space="preserve"><value>基準の数:</value></data>
+  <data name="Wizard_StructureSubCriteria" xml:space="preserve"><value>基準ごとの副基準数:</value></data>
+  <data name="Wizard_StructureAlternatives" xml:space="preserve"><value>代替案の数:</value></data>
+  <data name="Wizard_CreateButton" xml:space="preserve"><value>モデル作成</value></data>
+  <data name="Wizard_CancelButton" xml:space="preserve"><value>キャンセル</value></data>
+  <data name="Wizard_BackButton" xml:space="preserve"><value>戻る</value></data>
+  <data name="Wizard_NextButton" xml:space="preserve"><value>次へ</value></data>
+  
+  <data name="Explorer_Title" xml:space="preserve"><value>モデルエクスプローラー</value></data>
+  <data name="Explorer_Goal" xml:space="preserve"><value>目標</value></data>
+  <data name="Explorer_Criteria" xml:space="preserve"><value>基準</value></data>
+  <data name="Explorer_SubCriteria" xml:space="preserve"><value>副基準</value></data>
+  <data name="Explorer_Alternatives" xml:space="preserve"><value>代替案</value></data>
+  <data name="Explorer_Clusters" xml:space="preserve"><value>クラスター</value></data>
+  <data name="Explorer_Nodes" xml:space="preserve"><value>ノード</value></data>
+  <data name="Explorer_NoModel" xml:space="preserve"><value>モデルが読み込まれていません。モデルを作成または開いて開始してください。</value></data>
+  <data name="Explorer_ContextMenu_AddCriteria" xml:space="preserve"><value>基準追加</value></data>
+  <data name="Explorer_ContextMenu_AddSubCriteria" xml:space="preserve"><value>副基準追加</value></data>
+  <data name="Explorer_ContextMenu_AddAlternative" xml:space="preserve"><value>代替案追加</value></data>
+  <data name="Explorer_ContextMenu_AddCluster" xml:space="preserve"><value>クラスター追加</value></data>
+  <data name="Explorer_ContextMenu_AddNode" xml:space="preserve"><value>ノード追加</value></data>
+  <data name="Explorer_ContextMenu_Delete" xml:space="preserve"><value>削除</value></data>
+  <data name="Explorer_ContextMenu_Rename" xml:space="preserve"><value>名前変更</value></data>
+  <data name="Explorer_ContextMenu_Compare" xml:space="preserve"><value>要素比較</value></data>
+  
+  <data name="Matrix_Title" xml:space="preserve"><value>対比較行列</value></data>
+  <data name="Matrix_ParentElement" xml:space="preserve"><value>比較対象: {0}</value></data>
+  <data name="Matrix_Instructions" xml:space="preserve"><value>行要素の列要素に対する相対的重要度をSaatyスケール(1-9)で評価してください。</value></data>
+  <data name="Matrix_SaatyScale" xml:space="preserve"><value>Saatyスケール: 1=同等, 3=やや重要, 5=重要, 7=とても重要, 9=極めて重要</value></data>
+  <data name="Matrix_Reciprocal" xml:space="preserve"><value>逆数値は自動的に入力されます。</value></data>
+  <data name="Matrix_Cell_Equal" xml:space="preserve"><value>同等</value></data>
+  <data name="Matrix_Cell_RowBetter" xml:space="preserve"><value>行が優位</value></data>
+  <data name="Matrix_Cell_ColBetter" xml:space="preserve"><value>列が優位</value></data>
+  <data name="Matrix_Validation_Complete" xml:space="preserve"><value>行列完成</value></data>
+  <data name="Matrix_Validation_Incomplete" xml:space="preserve"><value>未完成: {0}/{1} 比較</value></data>
+  <data name="Matrix_ConsistencyRatio" xml:space="preserve"><value>一貫性比率: {0:P2}</value></data>
+  <data name="Matrix_ConsistencyIndex" xml:space="preserve"><value>一貫性指数: {0:F4}</value></data>
+  <data name="Matrix_RandomIndex" xml:space="preserve"><value>ランダム指数: {0:F4}</value></data>
+  <data name="Matrix_Consistency_Acceptable" xml:space="preserve"><value>許容範囲 (CR ≤ 0.10)</value></data>
+  <data name="Matrix_Consistency_Warning" xml:space="preserve"><value>警告: CR > 0.10 - 判断を見直すことを推奨</value></data>
+  <data name="Matrix_Consistency_Error" xml:space="preserve"><value>高い不整合: CR > 0.20 - 判断が信頼できない可能性</value></data>
+  <data name="Matrix_AutoFill" xml:space="preserve"><value>逆数自動入力</value></data>
+  <data name="Matrix_Clear" xml:space="preserve"><value>行列クリア</value></data>
+  <data name="Matrix_Save" xml:space="preserve"><value>比較保存</value></data>
+  
+  <data name="Results_Title" xml:space="preserve"><value>優先度結果</value></data>
+  <data name="Results_CriteriaWeights" xml:space="preserve"><value>基準重み</value></data>
+  <data name="Results_AlternativeWeights" xml:space="preserve"><value>代替案重み</value></data>
+  <data name="Results_OverallRanking" xml:space="preserve"><value>代替案総合ランキング</value></data>
+  <data name="Results_Rank" xml:space="preserve"><value>順位</value></data>
+  <data name="Results_Name" xml:space="preserve"><value>名称</value></data>
+  <data name="Results_Weight" xml:space="preserve"><value>重み</value></data>
+  <data name="Results_Percentage" xml:space="preserve"><value>パーセント</value></data>
+  <data name="Results_Consistency" xml:space="preserve"><value>一貫性</value></data>
+  <data name="Results_Converged" xml:space="preserve"><value>収束</value></data>
+  <data name="Results_NotConverged" xml:space="preserve"><value>未収束</value></data>
+  <data name="Results_Details" xml:space="preserve"><value>詳細</value></data>
+  <data name="Results_ExportChart" xml:space="preserve"><value>チャート出力</value></data>
+  
+  <data name="Sensitivity_Title" xml:space="preserve"><value>感度分析</value></data>
+  <data name="Sensitivity_SelectElement" xml:space="preserve"><value>分析対象要素選択:</value></data>
+  <data name="Sensitivity_PerturbationRange" xml:space="preserve"><value>摂動範囲: {0:P0}</value></data>
+  <data name="Sensitivity_RunButton" xml:space="preserve"><value>分析実行</value></data>
+  <data name="Sensitivity_Results" xml:space="preserve"><value>分析結果</value></data>
+  <data name="Sensitivity_ComparisonIndex" xml:space="preserve"><value>比較</value></data>
+  <data name="Sensitivity_OriginalWeight" xml:space="preserve"><value>元の重み</value></data>
+  <data name="Sensitivity_PerturbedWeight" xml:space="preserve"><value>摂動後重み</value></data>
+  <data name="Sensitivity_WeightChange" xml:space="preserve"><value>重み変化</value></data>
+  <data name="Sensitivity_RankChange" xml:space="preserve"><value>順位変化</value></data>
+  <data name="Sensitivity_NoResults" xml:space="preserve"><value>分析実行で結果表示</value></data>
+  
+  <data name="Dialog_ConfirmTitle" xml:space="preserve"><value>確認</value></data>
+  <data name="Dialog_ErrorTitle" xml:space="preserve"><value>エラー</value></data>
+  <data name="Dialog_WarningTitle" xml:space="preserve"><value>警告</value></data>
+  <data name="Dialog_InfoTitle" xml:space="preserve"><value>情報</value></data>
+  <data name="Dialog_DeleteElement" xml:space="preserve"><value>この要素を削除してもよろしいですか？この操作は元に戻せません。</value></data>
+  <data name="Dialog_DeleteModel" xml:space="preserve"><value>このモデルを削除してもよろしいですか？この操作は元に戻せません。</value></data>
+  <data name="Dialog_UnsavedChanges" xml:space="preserve"><value>未保存の変更があります。閉じる前に保存しますか？</value></data>
+  <data name="Dialog_OverwriteFile" xml:space="preserve"><value>ファイルが既に存在します。上書きしますか？</value></data>
+  <data name="Dialog_InvalidMatrix" xml:space="preserve"><value>比較行列が無効です。すべての値を確認してください。</value></data>
+  <data name="Dialog_CalculationError" xml:space="preserve"><value>計算エラー: {0}</value></data>
+  <data name="Dialog_FileNotFound" xml:space="preserve"><value>ファイルが見つかりません: {0}</value></data>
+  <data name="Dialog_InvalidFileFormat" xml:space="preserve"><value>無効なファイル形式。モデルを読み込めません。</value></data>
+  <data name="Dialog_ValidationErrors" xml:space="preserve"><value>モデル検証失敗:</value></data>
+  <data name="Dialog_Yes" xml:space="preserve"><value>はい</value></data>
+  <data name="Dialog_No" xml:space="preserve"><value>いいえ</value></data>
+  <data name="Dialog_Cancel" xml:space="preserve"><value>キャンセル</value></data>
+  <data name="Dialog_OK" xml:space="preserve"><value>OK</value></data>
+  
+  <data name="Editor_Title_Cluster" xml:space="preserve"><value>クラスター編集</value></data>
+  <data name="Editor_Title_Node" xml:space="preserve"><value>ノード編集</value></data>
+  <data name="Editor_Title_Alternative" xml:space="preserve"><value>代替案編集</value></data>
+  <data name="Editor_NameLabel" xml:space="preserve"><value>名前:</value></data>
+  <data name="Editor_DescriptionLabel" xml:space="preserve"><value>説明:</value></data>
+  <data name="Editor_ParentLabel" xml:space="preserve"><value>親クラスター:</value></data>
+  <data name="Editor_SaveButton" xml:space="preserve"><value>保存</value></data>
+  
+  <data name="Export_Title" xml:space="preserve"><value>モデル エクスポート</value></data>
+  <data name="Export_FormatLabel" xml:space="preserve"><value>形式:</value></data>
+  <data name="Export_Format_PDF" xml:space="preserve"><value>PDFレポート</value></data>
+  <data name="Export_Format_JSON" xml:space="preserve"><value>JSONデータ</value></data>
+  <data name="Export_TemplateLabel" xml:space="preserve"><value>レポートテンプレート:</value></data>
+  <data name="Export_Template_Summary" xml:space="preserve"><value>サマリーレポート</value></data>
+  <data name="Export_Template_Detailed" xml:space="preserve"><value>詳細レポート</value></data>
+  <data name="Export_Template_Sensitivity" xml:space="preserve"><value>感度分析レポート</value></data>
+  <data name="Export_IncludeResults" xml:space="preserve"><value>計算結果を含める</value></data>
+  <data name="Export_OutputPathLabel" xml:space="preserve"><value>出力ファイル:</value></data>
+  <data name="Export_BrowseButton" xml:space="preserve"><value>参照...</value></data>
+  <data name="Export_ExportButton" xml:space="preserve"><value>エクスポート</value></data>
+  <data name="Export_Success" xml:space="preserve"><value>エクスポート完了: {0}</value></data>
+  <data name="Export_Failed" xml:space="preserve"><value>エクスポート失敗: {0}</value></data>
+  
+  <data name="Import_Title" xml:space="preserve"><value>モデル インポート</value></data>
+  <data name="Import_FileLabel" xml:space="preserve"><value>インポートファイル:</value></data>
+  <data name="Import_BrowseButton" xml:space="preserve"><value>参照...</value></data>
+  <data name="Import_ImportButton" xml:space="preserve"><value>インポート</value></data>
+  <data name="Import_Success" xml:space="preserve"><value>モデルのインポート完了</value></data>
+  <data name="Import_Failed" xml:space="preserve"><value>インポート失敗: {0}</value></data>
+  
+  <data name="Preferences_Title" xml:space="preserve"><value>設定</value></data>
+  <data name="Preferences_Language" xml:space="preserve"><value>言語:</value></data>
+  <data name="Preferences_Theme" xml:space="preserve"><value>テーマ:</value></data>
+  <data name="Preferences_Theme_Light" xml:space="preserve"><value>ライト</value></data>
+  <data name="Preferences_Theme_Dark" xml:space="preserve"><value>ダーク</value></data>
+  <data name="Preferences_Theme_System" xml:space="preserve"><value>システム標準</value></data>
+  <data name="Preferences_AutoSave" xml:space="preserve"><value>自動保存間隔 (分):</value></data>
+  <data name="Preferences_DefaultModelType" xml:space="preserve"><value>デフォルトモデルタイプ:</value></data>
+  <data name="Preferences_ConsistencyThreshold" xml:space="preserve"><value>一貫性警告閾値:</value></data>
+  <data name="Preferences_ApplyButton" xml:space="preserve"><value>適用</value></data>
+  <data name="Preferences_ResetButton" xml:space="preserve"><value>デフォルトに戻す</value></data>
+  
+  <data name="About_Title" xml:space="preserve"><value>AHP/ANP 意思決定分析 について</value></data>
+  <data name="About_Version" xml:space="preserve"><value>バージョン {0}</value></data>
+  <data name="About_Description" xml:space="preserve"><value>AHP (アナリティック・ヒエラルキー・プロセス) と ANP (アナリティック・ネットワーク・プロセス) を実装したクロスプラットフォーム意思決定分析アプリケーション。</value></data>
+  <data name="About_License" xml:space="preserve"><value>PolyForm Noncommercial 1.0.0 ライセンス</value></data>
+  <data name="About_Authors" xml:space="preserve"><value>AHP チーム開発</value></data>
+  <data name="About_Website" xml:space="preserve"><value>Webサイト</value></data>
+  <data name="About_CloseButton" xml:space="preserve"><value>閉じる</value></data>
+  
+  <data name="Validation_MissingName" xml:space="preserve"><value>モデル名が必要です</value></data>
+  <data name="Validation_MissingGoal" xml:space="preserve"><value>意思決定目標が必要です</value></data>
+  <data name="Validation_NoCriteria" xml:space="preserve"><value>少なくとも1つの基準が必要です</value></data>
+  <data name="Validation_NoAlternatives" xml:space="preserve"><value>少なくとも1つの代替案が必要です</value></data>
+  <data name="Validation_IncompleteMatrix" xml:space="preserve"><value>{0} の比較行列が未完成です</value></data>
+  <data name="Validation_InvalidComparison" xml:space="preserve"><value>({0}, {1}) の比較値が無効です</value></data>
+  <data name="Validation_DuplicateName" xml:space="preserve"><value>この名前の要素は既に存在します</value></data>
+  <data name="Validation_MinClustersANP" xml:space="preserve"><value>ANPモデルには最低2つのクラスターが必要です</value></data>
+  
+  <data name="Shortcut_NewModel" xml:space="preserve"><value>Ctrl+N</value></data>
+  <data name="Shortcut_Open" xml:space="preserve"><value>Ctrl+O</value></data>
+  <data name="Shortcut_Save" xml:space="preserve"><value>Ctrl+S</value></data>
+  <data name="Shortcut_SaveAs" xml:space="preserve"><value>Ctrl+Shift+S</value></data>
+  <data name="Shortcut_Calculate" xml:space="preserve"><value>F5</value></data>
+  <data name="Shortcut_Undo" xml:space="preserve"><value>Ctrl+Z</value></data>
+  <data name="Shortcut_Redo" xml:space="preserve"><value>Ctrl+Y</value></data>
+  <data name="Shortcut_Export" xml:space="preserve"><value>Ctrl+E</value></data>
+  <data name="Shortcut_Preferences" xml:space="preserve"><value>Ctrl+,</value></data>
+  <data name="Shortcut_FullScreen" xml:space="preserve"><value>F11</value></data>
+  <data name="Shortcut_ZoomIn" xml:space="preserve"><value>Ctrl++</value></data>
+  <data name="Shortcut_ZoomOut" xml:space="preserve"><value>Ctrl+-</value></data>
+</root>

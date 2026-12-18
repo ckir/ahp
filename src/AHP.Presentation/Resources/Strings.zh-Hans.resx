@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+
+  <data name="AppTitle" xml:space="preserve"><value>AHP/ANP 决策分析</value></data>
+  <data name="AppDescription" xml:space="preserve"><value>层次分析法 &amp; 网络分析法 - 决策支持</value></data>
+  <data name="AppVersion" xml:space="preserve"><value>版本 {0}</value></data>
+
+  <data name="Menu_File" xml:space="preserve"><value>文件</value></data>
+  <data name="Menu_Edit" xml:space="preserve"><value>编辑</value></data>
+  <data name="Menu_View" xml:space="preserve"><value>查看</value></data>
+  <data name="Menu_Model" xml:space="preserve"><value>模型</value></data>
+  <data name="Menu_Tools" xml:space="preserve"><value>工具</value></data>
+  <data name="Menu_Help" xml:space="preserve"><value>帮助</value></data>
+  <data name="Menu_Language" xml:space="preserve"><value>语言</value></data>
+
+  <data name="Menu_File_NewModel" xml:space="preserve"><value>新建模型</value></data>
+  <data name="Menu_File_NewModel_AHP" xml:space="preserve"><value>AHP (层次型)</value></data>
+  <data name="Menu_File_NewModel_ANP" xml:space="preserve"><value>ANP (网络型)</value></data>
+  <data name="Menu_File_Open" xml:space="preserve"><value>打开...</value></data>
+  <data name="Menu_File_Save" xml:space="preserve"><value>保存</value></data>
+  <data name="Menu_File_SaveAs" xml:space="preserve"><value>另存为...</value></data>
+  <data name="Menu_File_Import" xml:space="preserve"><value>导入...</value></data>
+  <data name="Menu_File_Export" xml:space="preserve"><value>导出...</value></data>
+  <data name="Menu_File_Export_PDF" xml:space="preserve"><value>导出为 PDF</value></data>
+  <data name="Menu_File_Export_JSON" xml:space="preserve"><value>导出为 JSON</value></data>
+  <data name="Menu_File_RecentFiles" xml:space="preserve"><value>最近文件</value></data>
+  <data name="Menu_File_Exit" xml:space="preserve"><value>退出</value></data>
+
+  <data name="Menu_Edit_Undo" xml:space="preserve"><value>撤销</value></data>
+  <data name="Menu_Edit_Redo" xml:space="preserve"><value>重做</value></data>
+  <data name="Menu_Edit_Copy" xml:space="preserve"><value>复制</value></data>
+  <data name="Menu_Edit_Paste" xml:space="preserve"><value>粘贴</value></data>
+  <data name="Menu_Edit_Preferences" xml:space="preserve"><value>首选项...</value></data>
+
+  <data name="Menu_View_ZoomIn" xml:space="preserve"><value>放大</value></data>
+  <data name="Menu_View_ZoomOut" xml:space="preserve"><value>缩小</value></data>
+  <data name="Menu_View_ResetZoom" xml:space="preserve"><value>重置缩放</value></data>
+  <data name="Menu_View_ToggleTheme" xml:space="preserve"><value>切换浅色/深色主题</value></data>
+  <data name="Menu_View_ShowResults" xml:space="preserve"><value>显示结果面板</value></data>
+  <data name="Menu_View_ShowSensitivity" xml:space="preserve"><value>显示灵敏度面板</value></data>
+
+  <data name="Menu_Model_AddCluster" xml:space="preserve"><value>添加聚类</value></data>
+  <data name="Menu_Model_AddNode" xml:space="preserve"><value>添加节点</value></data>
+  <data name="Menu_Model_AddAlternative" xml:space="preserve"><value>添加备选</value></data>
+  <data name="Menu_Model_DeleteElement" xml:space="preserve"><value>删除元素</value></data>
+  <data name="Menu_Model_RenameElement" xml:space="preserve"><value>重命名元素</value></data>
+  <data name="Menu_Model_SetGoal" xml:space="preserve"><value>设置目标</value></data>
+  <data name="Menu_Model_Validate" xml:space="preserve"><value>验证模型</value></data>
+  <data name="Menu_Model_Calculate" xml:space="preserve"><value>计算优先级</value></data>
+
+  <data name="Menu_Tools_SensitivityAnalysis" xml:space="preserve"><value>灵敏度分析</value></data>
+  <data name="Menu_Tools_ConsistencyCheck" xml:space="preserve"><value>一致性检查</value></data>
+  <data name="Menu_Tools_GenerateTemplate" xml:space="preserve"><value>生成模型模板</value></data>
+
+  <data name="Menu_Help_Documentation" xml:space="preserve"><value>文档</value></data>
+  <data name="Menu_Help_About" xml:space="preserve"><value>关于</value></data>
+  <data name="Menu_Help_KeyboardShortcuts" xml:space="preserve"><value>键盘快捷键</value></data>
+  <data name="Menu_Help_ReportIssue" xml:space="preserve"><value>报告问题</value></data>
+
+  <data name="Toolbar_New" xml:space="preserve"><value>新建</value></data>
+  <data name="Toolbar_Open" xml:space="preserve"><value>打开</value></data>
+  <data name="Toolbar_Save" xml:space="preserve"><value>保存</value></data>
+  <data name="Toolbar_Calculate" xml:space="preserve"><value>计算</value></data>
+  <data name="Toolbar_Export" xml:space="preserve"><value>导出</value></data>
+  <data name="Toolbar_Undo" xml:space="preserve"><value>撤销</value></data>
+  <data name="Toolbar_Redo" xml:space="preserve"><value>重做</value></data>
+
+  <data name="Status_Ready" xml:space="preserve"><value>就绪</value></data>
+  <data name="Status_Calculating" xml:space="preserve"><value>正在计算优先级...</value></data>
+  <data name="Status_Saving" xml:space="preserve"><value>正在保存模型...</value></data>
+  <data name="Status_Loading" xml:space="preserve"><value>正在加载模型...</value></data>
+  <data name="Status_Exporting" xml:space="preserve"><value>正在导出...</value></data>
+  <data name="Status_ModelModified" xml:space="preserve"><value>模型已修改</value></data>
+  <data name="Status_ConsistencyOK" xml:space="preserve"><value>一致性正常</value></data>
+  <data name="Status_ConsistencyWarning" xml:space="preserve"><value>一致性比率: {0:P2} (警告)</value></data>
+  <data name="Status_ConsistencyError" xml:space="preserve"><value>一致性比率: {0:P2} (高度不一致)</value></data>
+
+  <data name="Wizard_Title" xml:space="preserve"><value>新建模型向导</value></data>
+  <data name="Wizard_Step_ModelType" xml:space="preserve"><value>模型类型</value></data>
+  <data name="Wizard_Step_BasicInfo" xml:space="preserve"><value>基本信息</value></data>
+  <data name="Wizard_Step_Structure" xml:space="preserve"><value>结构</value></data>
+  <data name="Wizard_Step_Summary" xml:space="preserve"><value>摘要</value></data>
+  <data name="Wizard_ModelType_AHP" xml:space="preserve"><value>AHP - 层次分析法 (层次型)</value></data>
+  <data name="Wizard_ModelType_ANP" xml:space="preserve"><value>ANP - 网络分析法 (带反馈的网络型)</value></data>
+  <data name="Wizard_ModelType_AHP_Desc" xml:space="preserve"><value>具有目标、准则、子准则和备选的结构化决策。无反馈回路。</value></data>
+  <data name="Wizard_ModelType_ANP_Desc" xml:space="preserve"><value>具有准则和备选之间相互依赖和反馈的复杂决策。</value></data>
+  <data name="Wizard_NameLabel" xml:space="preserve"><value>模型名称:</value></data>
+  <data name="Wizard_GoalLabel" xml:space="preserve"><value>决策目标:</value></data>
+  <data name="Wizard_DescriptionLabel" xml:space="preserve"><value>描述 (可选):</value></data>
+  <data name="Wizard_NamePlaceholder" xml:space="preserve"><value>输入模型名称</value></data>
+  <data name="Wizard_GoalPlaceholder" xml:space="preserve"><value>您在做什么决策?</value></data>
+  <data name="Wizard_StructureCriteria" xml:space="preserve"><value>准则数量:</value></data>
+  <data name="Wizard_StructureSubCriteria" xml:space="preserve"><value>每准则子准则数:</value></data>
+  <data name="Wizard_StructureAlternatives" xml:space="preserve"><value>备选数量:</value></data>
+  <data name="Wizard_CreateButton" xml:space="preserve"><value>创建模型</value></data>
+  <data name="Wizard_CancelButton" xml:space="preserve"><value>取消</value></data>
+  <data name="Wizard_BackButton" xml:space="preserve"><value>后退</value></data>
+  <data name="Wizard_NextButton" xml:space="preserve"><value>下一步</value></data>
+
+  <data name="Explorer_Title" xml:space="preserve"><value>模型浏览器</value></data>
+  <data name="Explorer_Goal" xml:space="preserve"><value>目标</value></data>
+  <data name="Explorer_Criteria" xml:space="preserve"><value>准则</value></data>
+  <data name="Explorer_SubCriteria" xml:space="preserve"><value>子准则</value></data>
+  <data name="Explorer_Alternatives" xml:space="preserve"><value>备选</value></data>
+  <data name="Explorer_Clusters" xml:space="preserve"><value>聚类</value></data>
+  <data name="Explorer_Nodes" xml:space="preserve"><value>节点</value></data>
+  <data name="Explorer_NoModel" xml:space="preserve"><value>未加载模型。创建或打开模型以开始。</value></data>
+  <data name="Explorer_ContextMenu_AddCriteria" xml:space="preserve"><value>添加准则</value></data>
+  <data name="Explorer_ContextMenu_AddSubCriteria" xml:space="preserve"><value>添加子准则</value></data>
+  <data name="Explorer_ContextMenu_AddAlternative" xml:space="preserve"><value>添加备选</value></data>
+  <data name="Explorer_ContextMenu_AddCluster" xml:space="preserve"><value>添加聚类</value></data>
+  <data name="Explorer_ContextMenu_AddNode" xml:space="preserve"><value>添加节点</value></data>
+  <data name="Explorer_ContextMenu_Delete" xml:space="preserve"><value>删除</value></data>
+  <data name="Explorer_ContextMenu_Rename" xml:space="preserve"><value>重命名</value></data>
+  <data name="Explorer_ContextMenu_Compare" xml:space="preserve"><value>比较元素</value></data>
+
+  <data name="Matrix_Title" xml:space="preserve"><value>成对比较矩阵</value></data>
+  <data name="Matrix_ParentElement" xml:space="preserve"><value>比较对象: {0}</value></data>
+  <data name="Matrix_Instructions" xml:space="preserve"><value>使用 Saaty 刻度 (1-9) 评估行元素相对于列元素的相对重要性。</value></data>
+  <data name="Matrix_SaatyScale" xml:space="preserve"><value>Saaty 刻度: 1=相等, 3=略强, 5=强, 7=很强, 9=极强</value></data>
+  <data name="Matrix_Reciprocal" xml:space="preserve"><value>倒数值自动填充。</value></data>
+  <data name="Matrix_Cell_Equal" xml:space="preserve"><value>相等</value></data>
+  <data name="Matrix_Cell_RowBetter" xml:space="preserve"><value>行优</value></data>
+  <data name="Matrix_Cell_ColBetter" xml:space="preserve"><value>列优</value></data>
+  <data name="Matrix_Validation_Complete" xml:space="preserve"><value>矩阵完整</value></data>
+  <data name="Matrix_Validation_Incomplete" xml:space="preserve"><value>不完整: {0}/{1} 比较</value></data>
+  <data name="Matrix_ConsistencyRatio" xml:space="preserve"><value>一致性比率: {0:P2}</value></data>
+  <data name="Matrix_ConsistencyIndex" xml:space="preserve"><value>一致性指数: {0:F4}</value></data>
+  <data name="Matrix_RandomIndex" xml:space="preserve"><value>随机指数: {0:F4}</value></data>
+  <data name="Matrix_Consistency_Acceptable" xml:space="preserve"><value>可接受 (CR ≤ 0.10)</value></data>
+  <data name="Matrix_Consistency_Warning" xml:space="preserve"><value>警告: CR > 0.10 - 建议重新评估判断</value></data>
+  <data name="Matrix_Consistency_Error" xml:space="preserve"><value>高度不一致: CR > 0.20 - 判断可能不可靠</value></data>
+  <data name="Matrix_AutoFill" xml:space="preserve"><value>自动填充倒数</value></data>
+  <data name="Matrix_Clear" xml:space="preserve"><value>清除矩阵</value></data>
+  <data name="Matrix_Save" xml:space="preserve"><value>保存比较</value></data>
+
+  <data name="Results_Title" xml:space="preserve"><value>优先级结果</value></data>
+  <data name="Results_CriteriaWeights" xml:space="preserve"><value>准则权重</value></data>
+  <data name="Results_AlternativeWeights" xml:space="preserve"><value>备选权重</value></data>
+  <data name="Results_OverallRanking" xml:space="preserve"><value>备选总体排名</value></data>
+  <data name="Results_Rank" xml:space="preserve"><value>排名</value></data>
+  <data name="Results_Name" xml:space="preserve"><value>名称</value></data>
+  <data name="Results_Weight" xml:space="preserve"><value>权重</value></data>
+  <data name="Results_Percentage" xml:space="preserve"><value>百分比</value></data>
+  <data name="Results_Consistency" xml:space="preserve"><value>一致性</value></data>
+  <data name="Results_Converged" xml:space="preserve"><value>已收敛</value></data>
+  <data name="Results_NotConverged" xml:space="preserve"><value>未收敛</value></data>
+  <data name="Results_Details" xml:space="preserve"><value>详情</value></data>
+  <data name="Results_ExportChart" xml:space="preserve"><value>导出图表</value></data>
+
+  <data name="Sensitivity_Title" xml:space="preserve"><value>灵敏度分析</value></data>
+  <data name="Sensitivity_SelectElement" xml:space="preserve"><value>选择要分析的元素:</value></data>
+  <data name="Sensitivity_PerturbationRange" xml:space="preserve"><value>扰动范围: {0:P0}</value></data>
+  <data name="Sensitivity_RunButton" xml:space="preserve"><value>运行分析</value></data>
+  <data name="Sensitivity_Results" xml:space="preserve"><value>分析结果</value></data>
+  <data name="Sensitivity_ComparisonIndex" xml:space="preserve"><value>比较</value></data>
+  <data name="Sensitivity_OriginalWeight" xml:space="preserve"><value>原始权重</value></data>
+  <data name="Sensitivity_PerturbedWeight" xml:space="preserve"><value>扰动权重</value></data>
+  <data name="Sensitivity_WeightChange" xml:space="preserve"><value>权重变化</value></data>
+  <data name="Sensitivity_RankChange" xml:space="preserve"><value>排名变化</value></data>
+  <data name="Sensitivity_NoResults" xml:space="preserve"><value>运行分析查看结果</value></data>
+
+  <data name="Dialog_ConfirmTitle" xml:space="preserve"><value>确认</value></data>
+  <data name="Dialog_ErrorTitle" xml:space="preserve"><value>错误</value></data>
+  <data name="Dialog_WarningTitle" xml:space="preserve"><value>警告</value></data>
+  <data name="Dialog_InfoTitle" xml:space="preserve"><value>信息</value></data>
+  <data name="Dialog_DeleteElement" xml:space="preserve"><value>确定要删除此元素吗? 此操作无法撤销。</value></data>
+  <data name="Dialog_DeleteModel" xml:space="preserve"><value>确定要删除此模型吗? 此操作无法撤销。</value></data>
+  <data name="Dialog_UnsavedChanges" xml:space="preserve"><value>您有未保存的更改。关闭前要保存吗?</value></data>
+  <data name="Dialog_OverwriteFile" xml:space="preserve"><value>文件已存在。是否覆盖?</value></data>
+  <data name="Dialog_InvalidMatrix" xml:space="preserve"><value>比较矩阵无效。请检查所有值。</value></data>
+  <data name="Dialog_CalculationError" xml:space="preserve"><value>计算错误: {0}</value></data>
+  <data name="Dialog_FileNotFound" xml:space="preserve"><value>未找到文件: {0}</value></data>
+  <data name="Dialog_InvalidFileFormat" xml:space="preserve"><value>文件格式无效。无法加载模型。</value></data>
+  <data name="Dialog_ValidationErrors" xml:space="preserve"><value>模型验证失败:</value></data>
+  <data name="Dialog_Yes" xml:space="preserve"><value>是</value></data>
+  <data name="Dialog_No" xml:space="preserve"><value>否</value></data>
+  <data name="Dialog_Cancel" xml:space="preserve"><value>取消</value></data>
+  <data name="Dialog_OK" xml:space="preserve"><value>确定</value></data>
+
+  <data name="Editor_Title_Cluster" xml:space="preserve"><value>编辑聚类</value></data>
+  <data name="Editor_Title_Node" xml:space="preserve"><value>编辑节点</value></data>
+  <data name="Editor_Title_Alternative" xml:space="preserve"><value>编辑备选</value></data>
+  <data name="Editor_NameLabel" xml:space="preserve"><value>名称:</value></data>
+  <data name="Editor_DescriptionLabel" xml:space="preserve"><value>描述:</value></data>
+  <data name="Editor_ParentLabel" xml:space="preserve"><value>父聚类:</value></data>
+  <data name="Editor_SaveButton" xml:space="preserve"><value>保存</value></data>
+
+  <data name="Export_Title" xml:space="preserve"><value>导出模型</value></data>
+  <data name="Export_FormatLabel" xml:space="preserve"><value>格式:</value></data>
+  <data name="Export_Format_PDF" xml:space="preserve"><value>PDF 报告</value></data>
+  <data name="Export_Format_JSON" xml:space="preserve"><value>JSON 数据</value></data>
+  <data name="Export_TemplateLabel" xml:space="preserve"><value>报告模板:</value></data>
+  <data name="Export_Template_Summary" xml:space="preserve"><value>摘要报告</value></data>
+  <data name="Export_Template_Detailed" xml:space="preserve"><value>详细报告</value></data>
+  <data name="Export_Template_Sensitivity" xml:space="preserve"><value>灵敏度报告</value></data>
+  <data name="Export_IncludeResults" xml:space="preserve"><value>包含计算结果</value></data>
+  <data name="Export_OutputPathLabel" xml:space="preserve"><value>输出文件:</value></data>
+  <data name="Export_BrowseButton" xml:space="preserve"><value>浏览...</value></data>
+  <data name="Export_ExportButton" xml:space="preserve"><value>导出</value></data>
+  <data name="Export_Success" xml:space="preserve"><value>导出成功: {0}</value></data>
+  <data name="Export_Failed" xml:space="preserve"><value>导出失败: {0}</value></data>
+
+  <data name="Import_Title" xml:space="preserve"><value>导入模型</value></data>
+  <data name="Import_FileLabel" xml:space="preserve"><value>要导入的文件:</value></data>
+  <data name="Import_BrowseButton" xml:space="preserve"><value>浏览...</value></data>
+  <data name="Import_ImportButton" xml:space="preserve"><value>导入</value></data>
+  <data name="Import_Success" xml:space="preserve"><value>模型导入成功</value></data>
+  <data name="Import_Failed" xml:space="preserve"><value>导入失败: {0}</value></data>
+
+  <data name="Preferences_Title" xml:space="preserve"><value>首选项</value></data>
+  <data name="Preferences_Language" xml:space="preserve"><value>语言:</value></data>
+  <data name="Preferences_Theme" xml:space="preserve"><value>主题:</value></data>
+  <data name="Preferences_Theme_Light" xml:space="preserve"><value>浅色</value></data>
+  <data name="Preferences_Theme_Dark" xml:space="preserve"><value>深色</value></data>
+  <data name="Preferences_Theme_System" xml:space="preserve"><value>系统默认</value></data>
+  <data name="Preferences_AutoSave" xml:space="preserve"><value>自动保存间隔 (分钟):</value></data>
+  <data name="Preferences_DefaultModelType" xml:space="preserve"><value>默认模型类型:</value></data>
+  <data name="Preferences_ConsistencyThreshold" xml:space="preserve"><value>一致性警告阈值:</value></data>
+  <data name="Preferences_ApplyButton" xml:space="preserve"><value>应用</value></data>
+  <data name="Preferences_ResetButton" xml:space="preserve"><value>重置为默认值</value></data>
+
+  <data name="About_Title" xml:space="preserve"><value>关于 AHP/ANP 决策分析</value></data>
+  <data name="About_Version" xml:space="preserve"><value>版本 {0}</value></data>
+  <data name="About_Description" xml:space="preserve"><value>实现 AHP (层次分析法) 和 ANP (网络分析法) 的跨平台决策分析应用程序。</value></data>
+  <data name="About_License" xml:space="preserve"><value>PolyForm Noncommercial 1.0.0 许可</value></data>
+  <data name="About_Authors" xml:space="preserve"><value>AHP 团队开发</value></data>
+  <data name="About_Website" xml:space="preserve"><value>网站</value></data>
+  <data name="About_CloseButton" xml:space="preserve"><value>关闭</value></data>
+
+  <data name="Validation_MissingName" xml:space="preserve"><value>需要模型名称</value></data>
+  <data name="Validation_MissingGoal" xml:space="preserve"><value>需要决策目标</value></data>
+  <data name="Validation_NoCriteria" xml:space="preserve"><value>至少需要一个准则</value></data>
+  <data name="Validation_NoAlternatives" xml:space="preserve"><value>至少需要一个备选</value></data>
+  <data name="Validation_IncompleteMatrix" xml:space="preserve"><value>{0} 的比较矩阵不完整</value></data>
+  <data name="Validation_InvalidComparison" xml:space="preserve"><value>位置 ({0}, {1}) 处的比较值无效</value></data>
+  <data name="Validation_DuplicateName" xml:space="preserve"><value>已存在同名元素</value></data>
+  <data name="Validation_MinClustersANP" xml:space="preserve"><value>ANP 模型至少需要两个聚类</value></data>
+
+  <data name="Shortcut_NewModel" xml:space="preserve"><value>Ctrl+N</value></data>
+  <data name="Shortcut_Open" xml:space="preserve"><value>Ctrl+O</value></data>
+  <data name="Shortcut_Save" xml:space="preserve"><value>Ctrl+S</value></data>
+  <data name="Shortcut_SaveAs" xml:space="preserve"><value>Ctrl+Shift+S</value></data>
+  <data name="Shortcut_Calculate" xml:space="preserve"><value>F5</value></data>
+  <data name="Shortcut_Undo" xml:space="preserve"><value>Ctrl+Z</value></data>
+  <data name="Shortcut_Redo" xml:space="preserve"><value>Ctrl+Y</value></data>
+  <data name="Shortcut_Export" xml:space="preserve"><value>Ctrl+E</value></data>
+  <data name="Shortcut_Preferences" xml:space="preserve"><value>Ctrl+,</value></data>
+  <data name="Shortcut_FullScreen" xml:space="preserve"><value>F11</value></data>
+  <data name="Shortcut_ZoomIn" xml:space="preserve"><value>Ctrl++</value></data>
+  <data name="Shortcut_ZoomOut" xml:space="preserve"><value>Ctrl+-</value></data>
+</root>

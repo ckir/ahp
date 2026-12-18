@@ -1,0 +1,70 @@
+{
+  "criteria": {
+    "cost": "成本",
+    "quality": "质量",
+    "time": "时间",
+    "risk": "风险",
+    "benefit": "收益",
+    "performance": "性能",
+    "reliability": "可靠性",
+    "usability": "易用性",
+    "security": "安全性",
+    "maintainability": "可维护性",
+    "scalability": "可扩展性",
+    "flexibility": "灵活性"
+  },
+  "subCriteria": {
+    "cost": {
+      "initial": "初始成本",
+      "operational": "运营成本",
+      "maintenance": "维护成本"
+    },
+    "quality": {
+      "features": "功能",
+      "defects": "缺陷率",
+      "standards": "标准合规"
+    },
+    "time": {
+      "delivery": "交付时间",
+      "development": "开发时间",
+      "timeToMarket": "上市时间"
+    }
+  },
+  "alternatives": {
+    "optionA": "方案 A",
+    "optionB": "方案 B",
+    "optionC": "方案 C",
+    "optionD": "方案 D",
+    "custom": "自定义方案"
+  },
+  "scales": {
+    "saaty": "Saaty 刻度 (1-9)",
+    "description": "1=相等, 3=略强, 5=强, 7=很强, 9=极强"
+  },
+  "templates": {
+    "softwareSelection": {
+      "name": "软件选择",
+      "goal": "选择最佳软件解决方案",
+      "criteria": ["cost", "quality", "time", "risk"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    },
+    "vendorSelection": {
+      "name": "供应商选择",
+      "goal": "选择最佳供应商",
+      "criteria": ["cost", "quality", "reliability", "support"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD"]
+    },
+    "projectPrioritization": {
+      "name": "项目优先级排序",
+      "goal": "为资源分配对项目进行优先级排序",
+      "criteria": ["benefit", "cost", "risk", "strategicAlignment"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD", "optionE"]
+    },
+    "technologyChoice": {
+      "name": "技术选择",
+      "goal": "选择最佳技术栈",
+      "criteria": ["performance", "maintainability", "scalability", "teamExpertise"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    }
+  }
+}

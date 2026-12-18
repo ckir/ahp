@@ -1,0 +1,70 @@
+{
+  "criteria": {
+    "cost": "Coût",
+    "quality": "Qualité",
+    "time": "Temps",
+    "risk": "Risque",
+    "benefit": "Bénéfice",
+    "performance": "Performance",
+    "reliability": "Fiabilité",
+    "usability": "Utilisabilité",
+    "security": "Sécurité",
+    "maintainability": "Maintenabilité",
+    "scalability": "Évolutivité",
+    "flexibility": "Flexibilité"
+  },
+  "subCriteria": {
+    "cost": {
+      "initial": "Coût Initial",
+      "operational": "Coût Opérationnel",
+      "maintenance": "Coût de Maintenance"
+    },
+    "quality": {
+      "features": "Fonctionnalités",
+      "defects": "Taux de Défauts",
+      "standards": "Conformité aux Normes"
+    },
+    "time": {
+      "delivery": "Délai de Livraison",
+      "development": "Temps de Développement",
+      "timeToMarket": "Délai de Mise sur le Marché"
+    }
+  },
+  "alternatives": {
+    "optionA": "Option A",
+    "optionB": "Option B",
+    "optionC": "Option C",
+    "optionD": "Option D",
+    "custom": "Option Personnalisée"
+  },
+  "scales": {
+    "saaty": "Échelle de Saaty (1-9)",
+    "description": "1=Égal, 3=Modéré, 5=Fort, 7=Très Fort, 9=Extrême"
+  },
+  "templates": {
+    "softwareSelection": {
+      "name": "Sélection de Logiciel",
+      "goal": "Sélectionner la meilleure solution logicielle",
+      "criteria": ["cost", "quality", "time", "risk"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    },
+    "vendorSelection": {
+      "name": "Sélection de Fournisseur",
+      "goal": "Choisir le meilleur fournisseur",
+      "criteria": ["cost", "quality", "reliability", "support"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD"]
+    },
+    "projectPrioritization": {
+      "name": "Priorisation de Projets",
+      "goal": "Prioriser les projets pour l'allocation des ressources",
+      "criteria": ["benefit", "cost", "risk", "strategicAlignment"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD", "optionE"]
+    },
+    "technologyChoice": {
+      "name": "Choix Technologique",
+      "goal": "Sélectionner la meilleure pile technologique",
+      "criteria": ["performance", "maintainability", "scalability", "teamExpertise"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    }
+  }
+}

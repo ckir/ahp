@@ -1,0 +1,70 @@
+{
+  "criteria": {
+    "cost": "Cost",
+    "quality": "Quality",
+    "time": "Time",
+    "risk": "Risk",
+    "benefit": "Benefit",
+    "performance": "Performance",
+    "reliability": "Reliability",
+    "usability": "Usability",
+    "security": "Security",
+    "maintainability": "Maintainability",
+    "scalability": "Scalability",
+    "flexibility": "Flexibility"
+  },
+  "subCriteria": {
+    "cost": {
+      "initial": "Initial Cost",
+      "operational": "Operational Cost",
+      "maintenance": "Maintenance Cost"
+    },
+    "quality": {
+      "features": "Features",
+      "defects": "Defect Rate",
+      "standards": "Standards Compliance"
+    },
+    "time": {
+      "delivery": "Delivery Time",
+      "development": "Development Time",
+      "timeToMarket": "Time to Market"
+    }
+  },
+  "alternatives": {
+    "optionA": "Option A",
+    "optionB": "Option B",
+    "optionC": "Option C",
+    "optionD": "Option D",
+    "custom": "Custom Option"
+  },
+  "scales": {
+    "saaty": "Saaty Scale (1-9)",
+    "description": "1=Equal, 3=Moderate, 5=Strong, 7=Very Strong, 9=Extreme"
+  },
+  "templates": {
+    "softwareSelection": {
+      "name": "Software Selection",
+      "goal": "Select the best software solution",
+      "criteria": ["cost", "quality", "time", "risk"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    },
+    "vendorSelection": {
+      "name": "Vendor Selection",
+      "goal": "Choose the best vendor",
+      "criteria": ["cost", "quality", "reliability", "support"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD"]
+    },
+    "projectPrioritization": {
+      "name": "Project Prioritization",
+      "goal": "Prioritize projects for resource allocation",
+      "criteria": ["benefit", "cost", "risk", "strategicAlignment"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD", "optionE"]
+    },
+    "technologyChoice": {
+      "name": "Technology Choice",
+      "goal": "Select the best technology stack",
+      "criteria": ["performance", "maintainability", "scalability", "teamExpertise"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    }
+  }
+}

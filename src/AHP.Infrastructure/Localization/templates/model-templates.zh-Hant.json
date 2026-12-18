@@ -1,0 +1,70 @@
+{
+  "criteria": {
+    "cost": "成本",
+    "quality": "品質",
+    "time": "時間",
+    "risk": "風險",
+    "benefit": "效益",
+    "performance": "效能",
+    "reliability": "可靠性",
+    "usability": "易用性",
+    "security": "安全性",
+    "maintainability": "可維護性",
+    "scalability": "可擴展性",
+    "flexibility": "彈性"
+  },
+  "subCriteria": {
+    "cost": {
+      "initial": "初始成本",
+      "operational": "營運成本",
+      "maintenance": "維護成本"
+    },
+    "quality": {
+      "features": "功能",
+      "defects": "缺陷率",
+      "standards": "標準合規"
+    },
+    "time": {
+      "delivery": "交付時間",
+      "development": "開發時間",
+      "timeToMarket": "上市時間"
+    }
+  },
+  "alternatives": {
+    "optionA": "方案 A",
+    "optionB": "方案 B",
+    "optionC": "方案 C",
+    "optionD": "方案 D",
+    "custom": "自訂方案"
+  },
+  "scales": {
+    "saaty": "Saaty 刻度 (1-9)",
+    "description": "1=相等, 3=略強, 5=強, 7=很強, 9=極強"
+  },
+  "templates": {
+    "softwareSelection": {
+      "name": "軟體選擇",
+      "goal": "選擇最佳軟體解決方案",
+      "criteria": ["cost", "quality", "time", "risk"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    },
+    "vendorSelection": {
+      "name": "供應商選擇",
+      "goal": "選擇最佳供應商",
+      "criteria": ["cost", "quality", "reliability", "support"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD"]
+    },
+    "projectPrioritization": {
+      "name": "專案優先順序排序",
+      "goal": "為資源分配對專案進行優先順序排序",
+      "criteria": ["benefit", "cost", "risk", "strategicAlignment"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD", "optionE"]
+    },
+    "technologyChoice": {
+      "name": "技術選擇",
+      "goal": "選擇最佳技術堆疊",
+      "criteria": ["performance", "maintainability", "scalability", "teamExpertise"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    }
+  }
+}

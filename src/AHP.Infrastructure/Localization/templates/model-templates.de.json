@@ -1,0 +1,70 @@
+{
+  "criteria": {
+    "cost": "Kosten",
+    "quality": "Qualität",
+    "time": "Zeit",
+    "risk": "Risiko",
+    "benefit": "Nutzen",
+    "performance": "Leistung",
+    "reliability": "Zuverlässigkeit",
+    "usability": "Benutzerfreundlichkeit",
+    "security": "Sicherheit",
+    "maintainability": "Wartbarkeit",
+    "scalability": "Skalierbarkeit",
+    "flexibility": "Flexibilität"
+  },
+  "subCriteria": {
+    "cost": {
+      "initial": "Anfangskosten",
+      "operational": "Betriebskosten",
+      "maintenance": "Wartungskosten"
+    },
+    "quality": {
+      "features": "Funktionen",
+      "defects": "Fehlerrate",
+      "standards": "Standardkonformität"
+    },
+    "time": {
+      "delivery": "Lieferzeit",
+      "development": "Entwicklungszeit",
+      "timeToMarket": "Time-to-Market"
+    }
+  },
+  "alternatives": {
+    "optionA": "Option A",
+    "optionB": "Option B",
+    "optionC": "Option C",
+    "optionD": "Option D",
+    "custom": "Benutzerdefinierte Option"
+  },
+  "scales": {
+    "saaty": "Saaty-Skala (1-9)",
+    "description": "1=Gleich, 3=Mäßig, 5=Stark, 7=Sehr stark, 9=Extrem"
+  },
+  "templates": {
+    "softwareSelection": {
+      "name": "Softwareauswahl",
+      "goal": "Die beste Softwarelösung auswählen",
+      "criteria": ["cost", "quality", "time", "risk"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    },
+    "vendorSelection": {
+      "name": "Lieferantenauswahl",
+      "goal": "Den besten Lieferanten wählen",
+      "criteria": ["cost", "quality", "reliability", "support"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD"]
+    },
+    "projectPrioritization": {
+      "name": "Projektpriorisierung",
+      "goal": "Projekte für Ressourcenzuweisung priorisieren",
+      "criteria": ["benefit", "cost", "risk", "strategicAlignment"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD", "optionE"]
+    },
+    "technologyChoice": {
+      "name": "Technologiewahl",
+      "goal": "Den besten Technologie-Stack auswählen",
+      "criteria": ["performance", "maintainability", "scalability", "teamExpertise"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    }
+  }
+}

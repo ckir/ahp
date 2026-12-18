@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+
+  <data name="AppTitle" xml:space="preserve"><value>AHP/ANP Анализ Решений</value></data>
+  <data name="AppDescription" xml:space="preserve"><value>Аналитический иерархический процесс &amp; Аналитический сетевой процесс - Поддержка принятия решений</value></data>
+  <data name="AppVersion" xml:space="preserve"><value>Версия {0}</value></data>
+
+  <data name="Menu_File" xml:space="preserve"><value>Файл</value></data>
+  <data name="Menu_Edit" xml:space="preserve"><value>Правка</value></data>
+  <data name="Menu_View" xml:space="preserve"><value>Вид</value></data>
+  <data name="Menu_Model" xml:space="preserve"><value>Модель</value></data>
+  <data name="Menu_Tools" xml:space="preserve"><value>Инструменты</value></data>
+  <data name="Menu_Help" xml:space="preserve"><value>Справка</value></data>
+  <data name="Menu_Language" xml:space="preserve"><value>Язык</value></data>
+
+  <data name="Menu_File_NewModel" xml:space="preserve"><value>Новая Модель</value></data>
+  <data name="Menu_File_NewModel_AHP" xml:space="preserve"><value>AHP (Иерархическая)</value></data>
+  <data name="Menu_File_NewModel_ANP" xml:space="preserve"><value>ANP (Сетевая)</value></data>
+  <data name="Menu_File_Open" xml:space="preserve"><value>Открыть...</value></data>
+  <data name="Menu_File_Save" xml:space="preserve"><value>Сохранить</value></data>
+  <data name="Menu_File_SaveAs" xml:space="preserve"><value>Сохранить Как...</value></data>
+  <data name="Menu_File_Import" xml:space="preserve"><value>Импорт...</value></data>
+  <data name="Menu_File_Export" xml:space="preserve"><value>Экспорт...</value></data>
+  <data name="Menu_File_Export_PDF" xml:space="preserve"><value>Экспорт в PDF</value></data>
+  <data name="Menu_File_Export_JSON" xml:space="preserve"><value>Экспорт в JSON</value></data>
+  <data name="Menu_File_RecentFiles" xml:space="preserve"><value>Недавние Файлы</value></data>
+  <data name="Menu_File_Exit" xml:space="preserve"><value>Выход</value></data>
+
+  <data name="Menu_Edit_Undo" xml:space="preserve"><value>Отменить</value></data>
+  <data name="Menu_Edit_Redo" xml:space="preserve"><value>Повторить</value></data>
+  <data name="Menu_Edit_Copy" xml:space="preserve"><value>Копировать</value></data>
+  <data name="Menu_Edit_Paste" xml:space="preserve"><value>Вставить</value></data>
+  <data name="Menu_Edit_Preferences" xml:space="preserve"><value>Настройки...</value></data>
+
+  <data name="Menu_View_ZoomIn" xml:space="preserve"><value>Увеличить</value></data>
+  <data name="Menu_View_ZoomOut" xml:space="preserve"><value>Уменьшить</value></data>
+  <data name="Menu_View_ResetZoom" xml:space="preserve"><value>Сбросить Масштаб</value></data>
+  <data name="Menu_View_ToggleTheme" xml:space="preserve"><value>Переключить Светлую/Тёмную Тема</value></data>
+  <data name="Menu_View_ShowResults" xml:space="preserve"><value>Показать Панель Результатов</value></data>
+  <data name="Menu_View_ShowSensitivity" xml:space="preserve"><value>Показать Панель Чувствительности</value></data>
+
+  <data name="Menu_Model_AddCluster" xml:space="preserve"><value>Добавить Кластер</value></data>
+  <data name="Menu_Model_AddNode" xml:space="preserve"><value>Добавить Узел</value></data>
+  <data name="Menu_Model_AddAlternative" xml:space="preserve"><value>Добавить Альтернативу</value></data>
+  <data name="Menu_Model_DeleteElement" xml:space="preserve"><value>Удалить Элемент</value></data>
+  <data name="Menu_Model_RenameElement" xml:space="preserve"><value>Переименовать Элемент</value></data>
+  <data name="Menu_Model_SetGoal" xml:space="preserve"><value>Установить Цель</value></data>
+  <data name="Menu_Model_Validate" xml:space="preserve"><value>Проверить Модель</value></data>
+  <data name="Menu_Model_Calculate" xml:space="preserve"><value>Вычислить Приоритеты</value></data>
+
+  <data name="Menu_Tools_SensitivityAnalysis" xml:space="preserve"><value>Анализ Чувствительности</value></data>
+  <data name="Menu_Tools_ConsistencyCheck" xml:space="preserve"><value>Проверка Согласованности</value></data>
+  <data name="Menu_Tools_GenerateTemplate" xml:space="preserve"><value>Создать Шаблон Модели</value></data>
+
+  <data name="Menu_Help_Documentation" xml:space="preserve"><value>Документация</value></data>
+  <data name="Menu_Help_About" xml:space="preserve"><value>О Программе</value></data>
+  <data name="Menu_Help_KeyboardShortcuts" xml:space="preserve"><value>Горячие Клавиши</value></data>
+  <data name="Menu_Help_ReportIssue" xml:space="preserve"><value>Сообщить о Проблеме</value></data>
+
+  <data name="Toolbar_New" xml:space="preserve"><value>Новый</value></data>
+  <data name="Toolbar_Open" xml:space="preserve"><value>Открыть</value></data>
+  <data name="Toolbar_Save" xml:space="preserve"><value>Сохранить</value></data>
+  <data name="Toolbar_Calculate" xml:space="preserve"><value>Вычислить</value></data>
+  <data name="Toolbar_Export" xml:space="preserve"><value>Экспорт</value></data>
+  <data name="Toolbar_Undo" xml:space="preserve"><value>Отменить</value></data>
+  <data name="Toolbar_Redo" xml:space="preserve"><value>Повторить</value></data>
+
+  <data name="Status_Ready" xml:space="preserve"><value>Готово</value></data>
+  <data name="Status_Calculating" xml:space="preserve"><value>Вычисление приоритетов...</value></data>
+  <data name="Status_Saving" xml:space="preserve"><value>Сохранение модели...</value></data>
+  <data name="Status_Loading" xml:space="preserve"><value>Загрузка модели...</value></data>
+  <data name="Status_Exporting" xml:space="preserve"><value>Экспорт...</value></data>
+  <data name="Status_ModelModified" xml:space="preserve"><value>Модель изменена</value></data>
+  <data name="Status_ConsistencyOK" xml:space="preserve"><value>Согласованность OK</value></data>
+  <data name="Status_ConsistencyWarning" xml:space="preserve"><value>Отношение согласованности: {0:P2} (предупреждение)</value></data>
+  <data name="Status_ConsistencyError" xml:space="preserve"><value>Отношение согласованности: {0:P2} (высокая несогласованность)</value></data>
+
+  <data name="Wizard_Title" xml:space="preserve"><value>Мастер Новой Модели</value></data>
+  <data name="Wizard_Step_ModelType" xml:space="preserve"><value>Тип Модели</value></data>
+  <data name="Wizard_Step_BasicInfo" xml:space="preserve"><value>Базовая Информация</value></data>
+  <data name="Wizard_Step_Structure" xml:space="preserve"><value>Структура</value></data>
+  <data name="Wizard_Step_Summary" xml:space="preserve"><value>Сводка</value></data>
+  <data name="Wizard_ModelType_AHP" xml:space="preserve"><value>AHP - Аналитический Иерархический Процесс (Иерархический)</value></data>
+  <data name="Wizard_ModelType_ANP" xml:space="preserve"><value>ANP - Аналитический Сетевой Процесс (Сетевой с обратной связью)</value></data>
+  <data name="Wizard_ModelType_AHP_Desc" xml:space="preserve"><value>Структурированное решение с целью, критериями, подкритериями и альтернативами. Без петель обратной связи.</value></data>
+  <data name="Wizard_ModelType_ANP_Desc" xml:space="preserve"><value>Сложные решения с взаимозависимостями и обратной связью между критериями и альтернативами.</value></data>
+  <data name="Wizard_NameLabel" xml:space="preserve"><value>Имя Модели:</value></data>
+  <data name="Wizard_GoalLabel" xml:space="preserve"><value>Цель Решения:</value></data>
+  <data name="Wizard_DescriptionLabel" xml:space="preserve"><value>Описание (необязательно):</value></data>
+  <data name="Wizard_NamePlaceholder" xml:space="preserve"><value>Введите имя модели</value></data>
+  <data name="Wizard_GoalPlaceholder" xml:space="preserve"><value>Какое решение вы принимаете?</value></data>
+  <data name="Wizard_StructureCriteria" xml:space="preserve"><value>Количество Критериев:</value></data>
+  <data name="Wizard_StructureSubCriteria" xml:space="preserve"><value>Подкритериев на Критерий:</value></data>
+  <data name="Wizard_StructureAlternatives" xml:space="preserve"><value>Количество Альтернатив:</value></data>
+  <data name="Wizard_CreateButton" xml:space="preserve"><value>Создать Модель</value></data>
+  <data name="Wizard_CancelButton" xml:space="preserve"><value>Отмена</value></data>
+  <data name="Wizard_BackButton" xml:space="preserve"><value>Назад</value></data>
+  <data name="Wizard_NextButton" xml:space="preserve"><value>Далее</value></data>
+
+  <data name="Explorer_Title" xml:space="preserve"><value>Обозреватель Модели</value></data>
+  <data name="Explorer_Goal" xml:space="preserve"><value>Цель</value></data>
+  <data name="Explorer_Criteria" xml:space="preserve"><value>Критерии</value></data>
+  <data name="Explorer_SubCriteria" xml:space="preserve"><value>Подкритерии</value></data>
+  <data name="Explorer_Alternatives" xml:space="preserve"><value>Альтернативы</value></data>
+  <data name="Explorer_Clusters" xml:space="preserve"><value>Кластеры</value></data>
+  <data name="Explorer_Nodes" xml:space="preserve"><value>Узлы</value></data>
+  <data name="Explorer_NoModel" xml:space="preserve"><value>Модель не загружена. Создайте или откройте модель для начала.</value></data>
+  <data name="Explorer_ContextMenu_AddCriteria" xml:space="preserve"><value>Добавить Критерий</value></data>
+  <data name="Explorer_ContextMenu_AddSubCriteria" xml:space="preserve"><value>Добавить Подкритерий</value></data>
+  <data name="Explorer_ContextMenu_AddAlternative" xml:space="preserve"><value>Добавить Альтернативу</value></data>
+  <data name="Explorer_ContextMenu_AddCluster" xml:space="preserve"><value>Добавить Кластер</value></data>
+  <data name="Explorer_ContextMenu_AddNode" xml:space="preserve"><value>Добавить Узел</value></data>
+  <data name="Explorer_ContextMenu_Delete" xml:space="preserve"><value>Удалить</value></data>
+  <data name="Explorer_ContextMenu_Rename" xml:space="preserve"><value>Переименовать</value></data>
+  <data name="Explorer_ContextMenu_Compare" xml:space="preserve"><value>Сравнить Элементы</value></data>
+
+  <data name="Matrix_Title" xml:space="preserve"><value>Матрица Парных Сравнений</value></data>
+  <data name="Matrix_ParentElement" xml:space="preserve"><value>Сравнение: {0}</value></data>
+  <data name="Matrix_Instructions" xml:space="preserve"><value>Оцените относительную важность элемента строки над элементом столбца по шкале Саати (1-9).</value></data>
+  <data name="Matrix_SaatyScale" xml:space="preserve"><value>Шкала Саати: 1=Равные, 3=Умеренные, 5=Сильные, 7=Очень Сильные, 9=Экстремальные</value></data>
+  <data name="Matrix_Reciprocal" xml:space="preserve"><value>Обратные значения заполняются автоматически.</value></data>
+  <data name="Matrix_Cell_Equal" xml:space="preserve"><value>Равные</value></data>
+  <data name="Matrix_Cell_RowBetter" xml:space="preserve"><value>Строка лучше</value></data>
+  <data name="Matrix_Cell_ColBetter" xml:space="preserve"><value>Столбец лучше</value></data>
+  <data name="Matrix_Validation_Complete" xml:space="preserve"><value>Матрица завершена</value></data>
+  <data name="Matrix_Validation_Incomplete" xml:space="preserve"><value>Неполная: {0} из {1} сравнений</value></data>
+  <data name="Matrix_ConsistencyRatio" xml:space="preserve"><value>Отношение Согласованности: {0:P2}</value></data>
+  <data name="Matrix_ConsistencyIndex" xml:space="preserve"><value>Индекс Согласованности: {0:F4}</value></data>
+  <data name="Matrix_RandomIndex" xml:space="preserve"><value>Случайный Индекс: {0:F4}</value></data>
+  <data name="Matrix_Consistency_Acceptable" xml:space="preserve"><value>Приемлемо (CR ≤ 0,10)</value></data>
+  <data name="Matrix_Consistency_Warning" xml:space="preserve"><value>Предупреждение: CR > 0,10 - Рассмотрите пересмотр суждений</value></data>
+  <data name="Matrix_Consistency_Error" xml:space="preserve"><value>Высокая Несогласованность: CR > 0,20 - Суждения могут быть ненадежными</value></data>
+  <data name="Matrix_AutoFill" xml:space="preserve"><value>Авто-заполнение Обратных</value></data>
+  <data name="Matrix_Clear" xml:space="preserve"><value>Очистить Матрицу</value></data>
+  <data name="Matrix_Save" xml:space="preserve"><value>Сохранить Сравнения</value></data>
+
+  <data name="Results_Title" xml:space="preserve"><value>Результаты Приоритетов</value></data>
+  <data name="Results_CriteriaWeights" xml:space="preserve"><value>Веса Критериев</value></data>
+  <data name="Results_AlternativeWeights" xml:space="preserve"><value>Веса Альтернатив</value></data>
+  <data name="Results_OverallRanking" xml:space="preserve"><value>Общий Рейтинг Альтернатив</value></data>
+  <data name="Results_Rank" xml:space="preserve"><value>Ранг</value></data>
+  <data name="Results_Name" xml:space="preserve"><value>Имя</value></data>
+  <data name="Results_Weight" xml:space="preserve"><value>Вес</value></data>
+  <data name="Results_Percentage" xml:space="preserve"><value>Процент</value></data>
+  <data name="Results_Consistency" xml:space="preserve"><value>Согласованность</value></data>
+  <data name="Results_Converged" xml:space="preserve"><value>Сошлось</value></data>
+  <data name="Results_NotConverged" xml:space="preserve"><value>Не Сошлось</value></data>
+  <data name="Results_Details" xml:space="preserve"><value>Детали</value></data>
+  <data name="Results_ExportChart" xml:space="preserve"><value>Экспорт Графика</value></data>
+
+  <data name="Sensitivity_Title" xml:space="preserve"><value>Анализ Чувствительности</value></data>
+  <data name="Sensitivity_SelectElement" xml:space="preserve"><value>Выберите элемент для анализа:</value></data>
+  <data name="Sensitivity_PerturbationRange" xml:space="preserve"><value>Диапазон Пертурбации: {0:P0}</value></data>
+  <data name="Sensitivity_RunButton" xml:space="preserve"><value>Запустить Анализ</value></data>
+  <data name="Sensitivity_Results" xml:space="preserve"><value>Результаты Анализа</value></data>
+  <data name="Sensitivity_ComparisonIndex" xml:space="preserve"><value>Сравнение</value></data>
+  <data name="Sensitivity_OriginalWeight" xml:space="preserve"><value>Исходный Вес</value></data>
+  <data name="Sensitivity_PerturbedWeight" xml:space="preserve"><value>Пертурбированный Вес</value></data>
+  <data name="Sensitivity_WeightChange" xml:space="preserve"><value>Изменение Веса</value></data>
+  <data name="Sensitivity_RankChange" xml:space="preserve"><value>Изменение Ранга</value></data>
+  <data name="Sensitivity_NoResults" xml:space="preserve"><value>Запустите анализ для просмотра результатов</value></data>
+
+  <data name="Dialog_ConfirmTitle" xml:space="preserve"><value>Подтверждение</value></data>
+  <data name="Dialog_ErrorTitle" xml:space="preserve"><value>Ошибка</value></data>
+  <data name="Dialog_WarningTitle" xml:space="preserve"><value>Предупреждение</value></data>
+  <data name="Dialog_InfoTitle" xml:space="preserve"><value>Информация</value></data>
+  <data name="Dialog_DeleteElement" xml:space="preserve"><value>Вы уверены, что хотите удалить этот элемент? Это действие нельзя отменить.</value></data>
+  <data name="Dialog_DeleteModel" xml:space="preserve"><value>Вы уверены, что хотите удалить эту модель? Это действие нельзя отменить.</value></data>
+  <data name="Dialog_UnsavedChanges" xml:space="preserve"><value>У вас есть несохраненные изменения. Хотите сохранить перед закрытием?</value></data>
+  <data name="Dialog_OverwriteFile" xml:space="preserve"><value>Файл уже существует. Перезаписать?</value></data>
+  <data name="Dialog_InvalidMatrix" xml:space="preserve"><value>Матрица сравнений недействительна. Проверьте все значения.</value></data>
+  <data name="Dialog_CalculationError" xml:space="preserve"><value>Ошибка при вычислении: {0}</value></data>
+  <data name="Dialog_FileNotFound" xml:space="preserve"><value>Файл не найден: {0}</value></data>
+  <data name="Dialog_InvalidFileFormat" xml:space="preserve"><value>Недопустимый формат файла. Не удалось загрузить модель.</value></data>
+  <data name="Dialog_ValidationErrors" xml:space="preserve"><value>Проверка модели не пройдена:</value></data>
+  <data name="Dialog_Yes" xml:space="preserve"><value>Да</value></data>
+  <data name="Dialog_No" xml:space="preserve"><value>Нет</value></data>
+  <data name="Dialog_Cancel" xml:space="preserve"><value>Отмена</value></data>
+  <data name="Dialog_OK" xml:space="preserve"><value>OK</value></data>
+
+  <data name="Editor_Title_Cluster" xml:space="preserve"><value>Редактировать Кластер</value></data>
+  <data name="Editor_Title_Node" xml:space="preserve"><value>Редактировать Узел</value></data>
+  <data name="Editor_Title_Alternative" xml:space="preserve"><value>Редактировать Альтернативу</value></data>
+  <data name="Editor_NameLabel" xml:space="preserve"><value>Имя:</value></data>
+  <data name="Editor_DescriptionLabel" xml:space="preserve"><value>Описание:</value></data>
+  <data name="Editor_ParentLabel" xml:space="preserve"><value>Родительский Кластер:</value></data>
+  <data name="Editor_SaveButton" xml:space="preserve"><value>Сохранить</value></data>
+
+  <data name="Export_Title" xml:space="preserve"><value>Экспорт Модели</value></data>
+  <data name="Export_FormatLabel" xml:space="preserve"><value>Формат:</value></data>
+  <data name="Export_Format_PDF" xml:space="preserve"><value>PDF Отчет</value></data>
+  <data name="Export_Format_JSON" xml:space="preserve"><value>JSON Данные</value></data>
+  <data name="Export_TemplateLabel" xml:space="preserve"><value>Шаблон Отчета:</value></data>
+  <data name="Export_Template_Summary" xml:space="preserve"><value>Сводный Отчет</value></data>
+  <data name="Export_Template_Detailed" xml:space="preserve"><value>Подробный Отчет</value></data>
+  <data name="Export_Template_Sensitivity" xml:space="preserve"><value>Отчет Чувствительности</value></data>
+  <data name="Export_IncludeResults" xml:space="preserve"><value>Включить Результаты Вычислений</value></data>
+  <data name="Export_OutputPathLabel" xml:space="preserve"><value>Выходной Файл:</value></data>
+  <data name="Export_BrowseButton" xml:space="preserve"><value>Обзор...</value></data>
+  <data name="Export_ExportButton" xml:space="preserve"><value>Экспорт</value></data>
+  <data name="Export_Success" xml:space="preserve"><value>Экспорт успешно завершен: {0}</value></data>
+  <data name="Export_Failed" xml:space="preserve"><value>Экспорт не удался: {0}</value></data>
+
+  <data name="Import_Title" xml:space="preserve"><value>Импорт Модели</value></data>
+  <data name="Import_FileLabel" xml:space="preserve"><value>Файл для Импорта:</value></data>
+  <data name="Import_BrowseButton" xml:space="preserve"><value>Обзор...</value></data>
+  <data name="Import_ImportButton" xml:space="preserve"><value>Импорт</value></data>
+  <data name="Import_Success" xml:space="preserve"><value>Модель успешно импортирована</value></data>
+  <data name="Import_Failed" xml:space="preserve"><value>Импорт не удался: {0}</value></data>
+
+  <data name="Preferences_Title" xml:space="preserve"><value>Настройки</value></data>
+  <data name="Preferences_Language" xml:space="preserve"><value>Язык:</value></data>
+  <data name="Preferences_Theme" xml:space="preserve"><value>Тема:</value></data>
+  <data name="Preferences_Theme_Light" xml:space="preserve"><value>Светлая</value></data>
+  <data name="Preferences_Theme_Dark" xml:space="preserve"><value>Тёмная</value></data>
+  <data name="Preferences_Theme_System" xml:space="preserve"><value>Системная по Умолчанию</value></data>
+  <data name="Preferences_AutoSave" xml:space="preserve"><value>Интервал Автосохранения (мин):</value></data>
+  <data name="Preferences_DefaultModelType" xml:space="preserve"><value>Тип Модели по Умолчанию:</value></data>
+  <data name="Preferences_ConsistencyThreshold" xml:space="preserve"><value>Порог Предупреждения Согласованности:</value></data>
+  <data name="Preferences_ApplyButton" xml:space="preserve"><value>Применить</value></data>
+  <data name="Preferences_ResetButton" xml:space="preserve"><value>Сбросить к Умолчаниям</value></data>
+
+  <data name="About_Title" xml:space="preserve"><value>Об Анализе Решений AHP/ANP</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Версия {0}</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Кроссплатформенное приложение для анализа решений, реализующее AHP и ANP.</value></data>
+  <data name="About_License" xml:space="preserve"><value>Лицензия PolyForm Noncommercial 1.0.0</value></data>
+  <data name="About_Authors" xml:space="preserve"><value>Разработано Командой AHP</value></data>
+  <data name="About_Website" xml:space="preserve"><value>Веб-сайт</value></data>
+  <data name="About_CloseButton" xml:space="preserve"><value>Закрыть</value></data>
+
+  <data name="Validation_MissingName" xml:space="preserve"><value>Требуется имя модели</value></data>
+  <data name="Validation_MissingGoal" xml:space="preserve"><value>Требуется цель решения</value></data>
+  <data name="Validation_NoCriteria" xml:space="preserve"><value>Требуется хотя бы один критерий</value></data>
+  <data name="Validation_NoAlternatives" xml:space="preserve"><value>Требуется хотя бы одна альтернатива</value></data>
+  <data name="Validation_IncompleteMatrix" xml:space="preserve"><value>Матрица сравнений для {0} неполная</value></data>
+  <data name="Validation_InvalidComparison" xml:space="preserve"><value>Недопустимое значение сравнения в ({0}, {1})</value></data>
+  <data name="Validation_DuplicateName" xml:space="preserve"><value>Элемент с таким именем уже существует</value></data>
+  <data name="Validation_MinClustersANP" xml:space="preserve"><value>Модель ANP требует минимум два кластера</value></data>
+
+  <data name="Shortcut_NewModel" xml:space="preserve"><value>Ctrl+N</value></data>
+  <data name="Shortcut_Open" xml:space="preserve"><value>Ctrl+O</value></data>
+  <data name="Shortcut_Save" xml:space="preserve"><value>Ctrl+S</value></data>
+  <data name="Shortcut_SaveAs" xml:space="preserve"><value>Ctrl+Shift+S</value></data>
+  <data name="Shortcut_Calculate" xml:space="preserve"><value>F5</value></data>
+  <data name="Shortcut_Undo" xml:space="preserve"><value>Ctrl+Z</value></data>
+  <data name="Shortcut_Redo" xml:space="preserve"><value>Ctrl+Y</value></data>
+  <data name="Shortcut_Export" xml:space="preserve"><value>Ctrl+E</value></data>
+  <data name="Shortcut_Preferences" xml:space="preserve"><value>Ctrl+,</value></data>
+  <data name="Shortcut_FullScreen" xml:space="preserve"><value>F11</value></data>
+  <data name="Shortcut_ZoomIn" xml:space="preserve"><value>Ctrl++</value></data>
+  <data name="Shortcut_ZoomOut" xml:space="preserve"><value>Ctrl+-</value></data>
+</root>

@@ -1,0 +1,70 @@
+{
+  "criteria": {
+    "cost": "Стоимость",
+    "quality": "Качество",
+    "time": "Время",
+    "risk": "Риск",
+    "benefit": "Выгода",
+    "performance": "Производительность",
+    "reliability": "Надежность",
+    "usability": "Удобство использования",
+    "security": "Безопасность",
+    "maintainability": "Поддерживаемость",
+    "scalability": "Масштабируемость",
+    "flexibility": "Гибкость"
+  },
+  "subCriteria": {
+    "cost": {
+      "initial": "Начальная стоимость",
+      "operational": "Операционная стоимость",
+      "maintenance": "Стоимость обслуживания"
+    },
+    "quality": {
+      "features": "Функции",
+      "defects": "Частота дефектов",
+      "standards": "Соответствие стандартам"
+    },
+    "time": {
+      "delivery": "Срок поставки",
+      "development": "Время разработки",
+      "timeToMarket": "Время выхода на рынок"
+    }
+  },
+  "alternatives": {
+    "optionA": "Вариант А",
+    "optionB": "Вариант Б",
+    "optionC": "Вариант В",
+    "optionD": "Вариант Г",
+    "custom": "Пользовательский вариант"
+  },
+  "scales": {
+    "saaty": "Шкала Саати (1-9)",
+    "description": "1=Равные, 3=Умеренные, 5=Сильные, 7=Очень сильные, 9=Экстремальные"
+  },
+  "templates": {
+    "softwareSelection": {
+      "name": "Выбор Программного Обеспечения",
+      "goal": "Выбрать лучшее программное решение",
+      "criteria": ["cost", "quality", "time", "risk"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    },
+    "vendorSelection": {
+      "name": "Выбор Поставщика",
+      "goal": "Выбрать лучшего поставщика",
+      "criteria": ["cost", "quality", "reliability", "support"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD"]
+    },
+    "projectPrioritization": {
+      "name": "Приоритизация Проектов",
+      "goal": "Приоритизировать проекты для распределения ресурсов",
+      "criteria": ["benefit", "cost", "risk", "strategicAlignment"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD", "optionE"]
+    },
+    "technologyChoice": {
+      "name": "Выбор Технологии",
+      "goal": "Выбрать лучший технологический стек",
+      "criteria": ["performance", "maintainability", "scalability", "teamExpertise"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    }
+  }
+}

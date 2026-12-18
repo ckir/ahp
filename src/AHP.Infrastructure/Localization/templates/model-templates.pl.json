@@ -1,0 +1,70 @@
+{
+  "criteria": {
+    "cost": "Koszt",
+    "quality": "Jakość",
+    "time": "Czas",
+    "risk": "Ryzyko",
+    "benefit": "Korzyść",
+    "performance": "Wydajność",
+    "reliability": "Niezawodność",
+    "usability": "Użyteczność",
+    "security": "Bezpieczeństwo",
+    "maintainability": "Utrzymywalność",
+    "scalability": "Skalowalność",
+    "flexibility": "Elastyczność"
+  },
+  "subCriteria": {
+    "cost": {
+      "initial": "Koszt Początkowy",
+      "operational": "Koszt Operacyjny",
+      "maintenance": "Koszt Utrzymania"
+    },
+    "quality": {
+      "features": "Funkcje",
+      "defects": "Wskaźnik Defektów",
+      "standards": "Zgodność ze Standardami"
+    },
+    "time": {
+      "delivery": "Czas Dostawy",
+      "development": "Czas Rozwoju",
+      "timeToMarket": "Czas Wyjścia na Rynek"
+    }
+  },
+  "alternatives": {
+    "optionA": "Opcja A",
+    "optionB": "Opcja B",
+    "optionC": "Opcja C",
+    "optionD": "Opcja D",
+    "custom": "Opcja Niestandardowa"
+  },
+  "scales": {
+    "saaty": "Skala Saaty'ego (1-9)",
+    "description": "1=Równe, 3=Umiarkowane, 5=Silne, 7=Bardzo Silne, 9=Ekstremalne"
+  },
+  "templates": {
+    "softwareSelection": {
+      "name": "Wybór Oprogramowania",
+      "goal": "Wybierz najlepsze rozwiązanie oprogramowania",
+      "criteria": ["cost", "quality", "time", "risk"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    },
+    "vendorSelection": {
+      "name": "Wybór Dostawcy",
+      "goal": "Wybierz najlepszego dostawcę",
+      "criteria": ["cost", "quality", "reliability", "support"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD"]
+    },
+    "projectPrioritization": {
+      "name": "Priorytetyzacja Projektów",
+      "goal": "Priorytetyzuj projekty do alokacji zasobów",
+      "criteria": ["benefit", "cost", "risk", "strategicAlignment"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD", "optionE"]
+    },
+    "technologyChoice": {
+      "name": "Wybór Technologii",
+      "goal": "Wybierz najlepszy stos technologiczny",
+      "criteria": ["performance", "maintainability", "scalability", "teamExpertise"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    }
+  }
+}

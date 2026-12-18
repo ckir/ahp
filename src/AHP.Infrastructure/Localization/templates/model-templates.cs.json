@@ -1,0 +1,70 @@
+{
+  "criteria": {
+    "cost": "Náklady",
+    "quality": "Kvalita",
+    "time": "Čas",
+    "risk": "Riziko",
+    "benefit": "Prospěch",
+    "performance": "Výkon",
+    "reliability": "Spolehlivost",
+    "usability": "Použitelnost",
+    "security": "Bezpečnost",
+    "maintainability": "Udržitelnost",
+    "scalability": "Škálovatelnost",
+    "flexibility": "Flexibilita"
+  },
+  "subCriteria": {
+    "cost": {
+      "initial": "Počáteční Náklady",
+      "operational": "Provozní Náklady",
+      "maintenance": "Údržbové Náklady"
+    },
+    "quality": {
+      "features": "Funkce",
+      "defects": "Míra Defektů",
+      "standards": "Dodržování Standardů"
+    },
+    "time": {
+      "delivery": "Doba Dodání",
+      "development": "Vývojový Čas",
+      "timeToMarket": "Doba Do Trhu"
+    }
+  },
+  "alternatives": {
+    "optionA": "Varianta A",
+    "optionB": "Varianta B",
+    "optionC": "Varianta C",
+    "optionD": "Varianta D",
+    "custom": "Vlastní Varianta"
+  },
+  "scales": {
+    "saaty": "Saatyho Škála (1-9)",
+    "description": "1=Rovné, 3=Mírné, 5=Silné, 7=Velmi Silné, 9=Extrémní"
+  },
+  "templates": {
+    "softwareSelection": {
+      "name": "Výběr Softwaru",
+      "goal": "Vybrat nejlepší softwarové řešení",
+      "criteria": ["cost", "quality", "time", "risk"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    },
+    "vendorSelection": {
+      "name": "Výběr Dodavatele",
+      "goal": "Vybrat nejlepšího dodavatele",
+      "criteria": ["cost", "quality", "reliability", "support"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD"]
+    },
+    "projectPrioritization": {
+      "name": "Prioritizace Projektů",
+      "goal": "Prioritizovat projekty pro alokaci zdrojů",
+      "criteria": ["benefit", "cost", "risk", "strategicAlignment"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD", "optionE"]
+    },
+    "technologyChoice": {
+      "name": "Volba Technologie",
+      "goal": "Vybrat nejlepší technologický stack",
+      "criteria": ["performance", "maintainability", "scalability", "teamExpertise"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    }
+  }
+}

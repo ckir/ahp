@@ -1,0 +1,70 @@
+{
+  "criteria": {
+    "cost": "비용",
+    "quality": "품질",
+    "time": "시간",
+    "risk": "위험",
+    "benefit": "이익",
+    "performance": "성능",
+    "reliability": "신뢰성",
+    "usability": "사용성",
+    "security": "보안",
+    "maintainability": "유지보수성",
+    "scalability": "확장성",
+    "flexibility": "유연성"
+  },
+  "subCriteria": {
+    "cost": {
+      "initial": "초기 비용",
+      "operational": "운영 비용",
+      "maintenance": "유지보수 비용"
+    },
+    "quality": {
+      "features": "기능",
+      "defects": "결함률",
+      "standards": "표준 준수"
+    },
+    "time": {
+      "delivery": "납기",
+      "development": "개발 기간",
+      "timeToMarket": "시장 출시 기간"
+    }
+  },
+  "alternatives": {
+    "optionA": "옵션 A",
+    "optionB": "옵션 B",
+    "optionC": "옵션 C",
+    "optionD": "옵션 D",
+    "custom": "사용자 정의 옵션"
+  },
+  "scales": {
+    "saaty": "Saaty 척도 (1-9)",
+    "description": "1=동일, 3=약간, 5=강함, 7=매우 강함, 9=극단적"
+  },
+  "templates": {
+    "softwareSelection": {
+      "name": "소프트웨어 선택",
+      "goal": "최적의 소프트웨어 솔루션 선택",
+      "criteria": ["cost", "quality", "time", "risk"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    },
+    "vendorSelection": {
+      "name": "공급업체 선택",
+      "goal": "최적의 공급업체 선택",
+      "criteria": ["cost", "quality", "reliability", "support"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD"]
+    },
+    "projectPrioritization": {
+      "name": "프로젝트 우선순위 지정",
+      "goal": "리소스 할당을 위한 프로젝트 우선순위 지정",
+      "criteria": ["benefit", "cost", "risk", "strategicAlignment"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD", "optionE"]
+    },
+    "technologyChoice": {
+      "name": "기술 선택",
+      "goal": "최적의 기술 스택 선택",
+      "criteria": ["performance", "maintainability", "scalability", "teamExpertise"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "criteria": {
+    "cost": "コスト",
+    "quality": "品質",
+    "time": "時間",
+    "risk": "リスク",
+    "benefit": "メリット",
+    "performance": "性能",
+    "reliability": "信頼性",
+    "usability": "使いやすさ",
+    "security": "セキュリティ",
+    "maintainability": "保守性",
+    "scalability": "拡張性",
+    "flexibility": "柔軟性"
+  },
+  "subCriteria": {
+    "cost": {
+      "initial": "初期費用",
+      "operational": "運用費用",
+      "maintenance": "保守費用"
+    },
+    "quality": {
+      "features": "機能",
+      "defects": "欠陥率",
+      "standards": "標準準拠"
+    },
+    "time": {
+      "delivery": "納期",
+      "development": "開発期間",
+      "timeToMarket": "市場投入までの時間"
+    }
+  },
+  "alternatives": {
+    "optionA": "オプション A",
+    "optionB": "オプション B",
+    "optionC": "オプション C",
+    "optionD": "オプション D",
+    "custom": "カスタム オプション"
+  },
+  "scales": {
+    "saaty": "Saaty スケール (1-9)",
+    "description": "1=同等, 3=やや重要, 5=重要, 7=とても重要, 9=極めて重要"
+  },
+  "templates": {
+    "softwareSelection": {
+      "name": "ソフトウェア選定",
+      "goal": "最適なソフトウェアソリューションを選択",
+      "criteria": ["cost", "quality", "time", "risk"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    },
+    "vendorSelection": {
+      "name": "ベンダー選定",
+      "goal": "最適なベンダーを選択",
+      "criteria": ["cost", "quality", "reliability", "support"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD"]
+    },
+    "projectPrioritization": {
+      "name": "プロジェクト優先順位付け",
+      "goal": "リソース配分のためにプロジェクトを優先順位付け",
+      "criteria": ["benefit", "cost", "risk", "strategicAlignment"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD", "optionE"]
+    },
+    "technologyChoice": {
+      "name": "技術選択",
+      "goal": "最適な技術スタックを選択",
+      "criteria": ["performance", "maintainability", "scalability", "teamExpertise"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    }
+  }
+}

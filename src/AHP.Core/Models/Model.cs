@@ -41,7 +41,7 @@ public abstract class Model : IModel
     public string? Description { get; }
 
     /// <inheritdoc/>
-    public DateTime CreatedAt { get; }
+    public DateTime CreatedAt { get; protected set; }
 
     /// <inheritdoc/>
     public DateTime ModifiedAt { get; protected set; }

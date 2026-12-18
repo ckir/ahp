@@ -38,7 +38,7 @@ public sealed class QuestPdfExportService : IExportService
             };
 
             var outputPath = options.OutputPath ?? Path.Combine(Path.GetTempPath(), $"{model.Name}_{options.ReportTemplate}_{DateTime.UtcNow:yyyyMMdd_HHmmss}.pdf");
-            
+
             // Ensure directory exists
             var directory = Path.GetDirectoryName(outputPath);
             if (!string.IsNullOrEmpty(directory))

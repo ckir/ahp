@@ -187,7 +187,7 @@ public sealed class HierarchicalModelJsonConverter : JsonConverter<HierarchicalM
         var modifiedAt = root.GetProperty("modifiedAt").GetDateTime();
 
         var model = new HierarchicalModel(id, name, goal, description);
-        
+
         // Set CreatedAt and ModifiedAt via reflection since they're init-only
         typeof(Model).GetProperty("CreatedAt")!.SetValue(model, createdAt);
         typeof(Model).GetProperty("ModifiedAt")!.SetValue(model, modifiedAt);
@@ -305,7 +305,7 @@ public sealed class NetworkModelJsonConverter : JsonConverter<NetworkModel>
         var modifiedAt = root.GetProperty("modifiedAt").GetDateTime();
 
         var model = new NetworkModel(id, name, goal, description);
-        
+
         typeof(Model).GetProperty("CreatedAt")!.SetValue(model, createdAt);
         typeof(Model).GetProperty("ModifiedAt")!.SetValue(model, modifiedAt);
 

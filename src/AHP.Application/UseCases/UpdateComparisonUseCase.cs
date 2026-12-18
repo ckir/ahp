@@ -54,7 +54,7 @@ public sealed class UpdateComparisonUseCase
         // Create new matrix with updated comparison
         var comparisons = matrix.Comparisons.ToList();
         var existingIndex = comparisons.FindIndex(c => c.RowIndex == rowIndex && c.ColumnIndex == columnIndex);
-        
+
         if (existingIndex >= 0)
         {
             comparisons[existingIndex] = new Comparison(rowIndex, columnIndex, value);

@@ -58,7 +58,7 @@ public sealed class NavigationService : INavigationService
     public void NavigateTo<TViewModel>(object? parameter = null) where TViewModel : class
     {
         var viewModelType = typeof(TViewModel);
-        
+
         // Push current view model to stack if there is one
         if (_navigationStack.Count > 0)
         {
@@ -66,7 +66,7 @@ public sealed class NavigationService : INavigationService
         }
 
         _navigationStack.Push(viewModelType);
-        
+
         var viewModel = _serviceProvider.GetService(viewModelType);
         if (viewModel == null)
         {
@@ -83,7 +83,7 @@ public sealed class NavigationService : INavigationService
         {
             _navigationStack.Pop(); // Remove current
             var previousType = _navigationStack.Peek(); // Get previous
-            
+
             var viewModel = _serviceProvider.GetService(previousType);
             if (viewModel != null)
             {

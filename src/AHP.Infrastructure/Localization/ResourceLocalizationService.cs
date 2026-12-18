@@ -29,18 +29,18 @@ public sealed class ResourceLocalizationService : ILocalizationService
 
         var cultureInfo = culture;
         var originalCulture = CultureInfo.CurrentUICulture;
-        
+
         try
         {
             CultureInfo.CurrentUICulture = cultureInfo;
             var localized = _localizer[key];
-            
+
             if (localized.ResourceNotFound)
             {
                 // Fallback to default culture
                 CultureInfo.CurrentUICulture = _defaultCulture;
                 localized = _localizer[key];
-                
+
                 if (localized.ResourceNotFound)
                 {
                     return key; // Return key as last resort

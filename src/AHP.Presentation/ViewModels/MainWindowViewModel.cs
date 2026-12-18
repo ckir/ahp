@@ -59,7 +59,7 @@ public sealed partial class MainWindowViewModel : ObservableObject
         _exportModelUseCase = exportModelUseCase ?? throw new ArgumentNullException(nameof(exportModelUseCase));
         _localizationService = localizationService ?? throw new ArgumentNullException(nameof(localizationService));
         _modelRepository = modelRepository ?? throw new ArgumentNullException(nameof(modelRepository));
-        
+
         UpdateCurrentViewContent();
     }
 
@@ -74,7 +74,7 @@ public sealed partial class MainWindowViewModel : ObservableObject
         _exportModelUseCase = null!;
         _localizationService = null!;
         _modelRepository = null!;
-        
+
         UpdateCurrentViewContent();
     }
 
@@ -116,7 +116,7 @@ public sealed partial class MainWindowViewModel : ObservableObject
             MainViewType.Sensitivity => new Views.SensitivityView(),
             _ => new Views.ModelWizardView()
         };
-        
+
         // If we have a model and showing results/sensitivity, update the view models
         if (CurrentModel != null)
         {
@@ -144,7 +144,7 @@ public sealed partial class MainWindowViewModel : ObservableObject
         StatusMessage = "Creating new model...";
         CurrentView = MainViewType.Wizard;
         UpdateCurrentViewContent();
-        
+
         // TODO: Show wizard dialog to get model details
         // For now, create a simple hierarchical model
         try
@@ -221,20 +221,20 @@ public sealed partial class MainWindowViewModel : ObservableObject
         }
 
         StatusMessage = "Calculating priorities...";
-        
+
         try
         {
             var result = await _calculatePrioritiesUseCase.Execute(CurrentModel.Id);
             Results = result;
-            
+
             // Update results view if visible
             if (CurrentViewContent is Views.ResultsView resultsView && resultsView.DataContext is ResultsViewModel resultsVm)
             {
                 resultsVm.UpdateResults(result, CurrentModel);
             }
-            
-            StatusMessage = result.Converged 
-                ? "Calculation completed successfully." 
+
+            StatusMessage = result.Converged
+                ? "Calculation completed successfully."
                 : "Calculation completed with warnings (did not converge).";
         }
         catch (Exception ex)
@@ -257,12 +257,12 @@ public sealed partial class MainWindowViewModel : ObservableObject
         }
 
         StatusMessage = $"Exporting to {format}...";
-        
+
         try
         {
             var options = new ExportOptions(format, IncludeResults: Results != null);
             var result = await _exportModelUseCase.Execute(CurrentModel.Id, options);
-            
+
             if (result.Success)
             {
                 StatusMessage = $"Exported successfully to {result.FilePath}";
@@ -299,7 +299,7 @@ public sealed partial class MainWindowViewModel : ObservableObject
             StatusMessage = "No model to save.";
             return;
         }
-        
+
         StatusMessage = "Save model not yet implemented";
     }
 
@@ -314,7 +314,7 @@ public sealed partial class MainWindowViewModel : ObservableObject
             StatusMessage = "No model to save.";
             return;
         }
-        
+
         StatusMessage = "Save model as not yet implemented";
     }
 
@@ -371,11 +371,11 @@ public sealed partial class MainWindowViewModel : ObservableObject
         {
             var culture = new CultureInfo(cultureCode);
             _localizationService.GetString("AppTitle", culture); // Validate culture is supported
-            
+
             // In a real implementation, this would trigger a UI culture change
             // For now, we just update the status
             StatusMessage = $"Language changed to {culture.DisplayName}";
-            
+
             // Trigger UI refresh for localized properties
             OnPropertyChanged(nameof(AppTitle));
         }

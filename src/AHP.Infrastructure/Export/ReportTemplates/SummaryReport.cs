@@ -98,7 +98,7 @@ public sealed class SummaryReport : IDocument
     private void ComposeElementsTable(IContainer container)
     {
         var elements = _model.GetAllElements().ToList();
-        
+
         container.Table(table =>
         {
             table.ColumnsDefinition(columns =>
@@ -140,7 +140,7 @@ public sealed class SummaryReport : IDocument
         {
             column.Item().Text("AHP Results Summary").FontSize(16).Bold().FontColor(Colors.Blue.Darken2);
             column.Item().PaddingTop(10).Text("Note: This summary report shows model structure only. For detailed priority calculations, use the Detailed report template.").FontSize(11).FontColor(Colors.Grey.Darken1);
-            
+
             // Show criteria and alternatives
             if (model.CriteriaClusterId.HasValue)
             {
@@ -192,7 +192,7 @@ public sealed class SummaryReport : IDocument
         container.Column(column =>
         {
             column.Item().Text("ANP Network Structure").FontSize(16).Bold().FontColor(Colors.Blue.Darken2);
-            
+
             column.Item().PaddingTop(10).Text($"Clusters ({model.ClusterOrder.Count}):").FontSize(12).Bold();
             foreach (var clusterId in model.ClusterOrder)
             {

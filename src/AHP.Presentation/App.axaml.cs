@@ -29,11 +29,11 @@ public partial class App : Avalonia.Application
         if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
         {
             var mainWindow = new MainWindow();
-            
+
             if (Services != null)
             {
                 mainWindow.DataContext = Services.GetRequiredService<MainWindowViewModel>();
-                
+
                 // Set the dialog service owner
                 var dialogService = Services.GetService<AHP.Presentation.Services.IDialogService>();
                 if (dialogService is AHP.Presentation.Services.DialogService ds)

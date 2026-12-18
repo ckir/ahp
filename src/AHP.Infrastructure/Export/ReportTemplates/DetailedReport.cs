@@ -61,7 +61,7 @@ public sealed class DetailedReport : IDocument
         {
             column.Item().Element(ComposeModelInfo);
             column.Item().PaddingTop(20).Element(ComposeStructure);
-            
+
             if (_model is HierarchicalModel hierarchicalModel)
             {
                 column.Item().PaddingTop(20).PageBreak();
@@ -100,7 +100,7 @@ public sealed class DetailedReport : IDocument
     private void ComposeElementsTable(IContainer container)
     {
         var elements = _model.GetAllElements().ToList();
-        
+
         container.Table(table =>
         {
             table.ColumnsDefinition(columns =>
@@ -141,7 +141,7 @@ public sealed class DetailedReport : IDocument
         container.Column(column =>
         {
             column.Item().Text("Hierarchical Model Details").FontSize(18).Bold().FontColor(Colors.Blue.Darken2);
-            
+
             // Criteria
             if (model.CriteriaClusterId.HasValue)
             {
@@ -150,7 +150,7 @@ public sealed class DetailedReport : IDocument
                 {
                     column.Item().PaddingTop(15).Text($"Criteria Cluster: {criteriaCluster.Name}").FontSize(14).Bold();
                     column.Item().PaddingTop(10).Text("Criteria:").FontSize(12).Bold();
-                    
+
                     foreach (var criteriaId in model.CriteriaIds)
                     {
                         var criteria = model.GetElement(criteriaId) as Node;
@@ -177,7 +177,7 @@ public sealed class DetailedReport : IDocument
                 {
                     column.Item().PaddingTop(15).Text($"Alternatives Cluster: {altCluster.Name}").FontSize(14).Bold();
                     column.Item().PaddingTop(10).Text("Alternatives:").FontSize(12).Bold();
-                    
+
                     foreach (var altId in model.AlternativeIds)
                     {
                         var alt = model.GetElement(altId) as Alternative;
@@ -228,7 +228,7 @@ public sealed class DetailedReport : IDocument
         container.Column(column =>
         {
             column.Item().Text("Network Model Details").FontSize(18).Bold().FontColor(Colors.Blue.Darken2);
-            
+
             // Clusters
             column.Item().PaddingTop(15).Text($"Clusters ({model.ClusterOrder.Count}):").FontSize(14).Bold();
             foreach (var clusterId in model.ClusterOrder)
@@ -237,7 +237,7 @@ public sealed class DetailedReport : IDocument
                 if (cluster != null)
                 {
                     column.Item().PaddingLeft(20).Text($"• {cluster.Name} ({cluster.NodeIds.Count} nodes)").FontSize(10);
-                    
+
                     foreach (var nodeId in cluster.NodeIds)
                     {
                         var node = model.GetElement(nodeId) as Node;
@@ -277,7 +277,7 @@ public sealed class DetailedReport : IDocument
             {
                 column.Item().PageBreak();
                 column.Item().PaddingTop(20).Text("Comparison Matrices").FontSize(16).Bold().FontColor(Colors.Blue.Darken2);
-                
+
                 foreach (var kvp in model.ComparisonMatrices)
                 {
                     var cluster = model.GetElement(kvp.Key) as Cluster;
@@ -338,7 +338,7 @@ public sealed class DetailedReport : IDocument
             {
                 var rowLabel = i < labels.Count ? labels[i] : $"{i + 1}";
                 table.Cell().Border(1).BorderColor(Colors.Grey.Lighten2).Padding(5).AlignRight().Text(rowLabel).FontSize(9).Bold();
-                
+
                 for (int j = 0; j < size; j++)
                 {
                     double value;
@@ -356,7 +356,7 @@ public sealed class DetailedReport : IDocument
                         var comparison = matrix.Comparisons.FirstOrDefault(c => c.RowIndex == j && c.ColumnIndex == i);
                         value = comparison != null ? 1.0 / comparison.Value.Value : 0;
                     }
-                    
+
                     var bgColor = i == j ? Colors.Blue.Lighten4 : Colors.White;
                     table.Cell().Border(1).BorderColor(Colors.Grey.Lighten2).Background(bgColor).Padding(5).AlignCenter().Text(value.ToString("F3")).FontSize(9);
                 }

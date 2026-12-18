@@ -222,7 +222,7 @@ public sealed class DialogService : IDialogService
     public async Task<string?> ShowOpenFileDialogAsync(string title, FileDialogFilter[]? filters = null)
     {
         if (_owner == null) return null;
-        
+
         var storageProvider = _owner.StorageProvider;
         if (storageProvider == null) return null;
 
@@ -248,7 +248,7 @@ public sealed class DialogService : IDialogService
     public async Task<string?> ShowSaveFileDialogAsync(string title, string defaultFileName, FileDialogFilter[]? filters = null)
     {
         if (_owner == null) return null;
-        
+
         var storageProvider = _owner.StorageProvider;
         if (storageProvider == null) return null;
 

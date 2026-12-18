@@ -28,9 +28,9 @@ public sealed class JsonExportService : IExportService
         try
         {
             var json = _serializer.Serialize(model);
-            
+
             var outputPath = options.OutputPath ?? Path.Combine(Path.GetTempPath(), $"{model.Name}_{DateTime.UtcNow:yyyyMMdd_HHmmss}.json");
-            
+
             // Ensure directory exists
             var directory = Path.GetDirectoryName(outputPath);
             if (!string.IsNullOrEmpty(directory))

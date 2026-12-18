@@ -83,7 +83,7 @@ public sealed partial class SensitivityViewModel : ObservableObject
     private void LoadAvailableElements()
     {
         AvailableElements.Clear();
-        
+
         if (Model == null)
         {
             return;

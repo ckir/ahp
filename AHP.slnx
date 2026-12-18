@@ -7,4 +7,7 @@
     <Project Path="src/AHP.Presentation/AHP.Presentation.csproj" />
     <Project Path="src/AHP.Tests/AHP.Tests.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AHP.Integration.Tests/AHP.Integration.Tests.csproj" />
+  </Folder>
 </Solution>

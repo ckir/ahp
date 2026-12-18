@@ -29,7 +29,7 @@ public class ComparisonValueConverter : IValueConverter
             {
                 return "1";
             }
-            
+
             // Check if it's a standard Saaty scale value (1-9)
             if (cv.Value >= 1 && cv.Value <= 9 && Math.Abs(cv.Value - Math.Round(cv.Value)) < 0.001)
             {
@@ -68,7 +68,7 @@ public class ComparisonValueConverter : IValueConverter
             if (str.Contains('/'))
             {
                 var parts = str.Split('/');
-                if (parts.Length == 2 && 
+                if (parts.Length == 2 &&
                     double.TryParse(parts[0], NumberStyles.Any, culture, out var num) &&
                     double.TryParse(parts[1], NumberStyles.Any, culture, out var denom) &&
                     denom != 0)

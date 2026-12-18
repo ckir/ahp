@@ -61,7 +61,7 @@ public sealed class SensitivityReport : IDocument
         {
             column.Item().Element(ComposeModelInfo);
             column.Item().PaddingTop(20).Element(ComposeSensitivityInfo);
-            
+
             if (_model is HierarchicalModel)
             {
                 column.Item().PaddingTop(20).Element(ComposeHierarchicalSensitivity);
@@ -107,11 +107,11 @@ public sealed class SensitivityReport : IDocument
     private void ComposeHierarchicalSensitivity(IContainer container)
     {
         var model = (HierarchicalModel)_model;
-        
+
         container.Column(column =>
         {
             column.Item().Text("Sensitivity Analysis Structure").FontSize(16).Bold().FontColor(Colors.Blue.Darken2);
-            
+
             // Show criteria and alternatives available for analysis
             if (model.CriteriaClusterId.HasValue)
             {
@@ -155,7 +155,7 @@ public sealed class SensitivityReport : IDocument
                 var comparisonCount = kvp.Value.Comparisons.Count;
                 var totalComparisons = kvp.Value.Size * (kvp.Value.Size - 1) / 2;
                 var status = comparisonCount == totalComparisons ? "Complete" : $"Partial ({comparisonCount}/{totalComparisons})";
-                
+
                 column.Item().PaddingLeft(20).Text($"• {parent?.Name ?? kvp.Key.ToString()}: {status}").FontSize(10);
             }
 
@@ -168,7 +168,7 @@ public sealed class SensitivityReport : IDocument
             column.Item().PaddingLeft(20).Text("2. Choose the perturbation range (default: ±10%)").FontSize(10);
             column.Item().PaddingLeft(20).Text("3. Run the analysis through the application's sensitivity analysis feature").FontSize(10);
             column.Item().PaddingLeft(20).Text("4. Review results showing weight and rank changes for each comparison").FontSize(10);
-            
+
             column.Item().PaddingTop(20).Text(
                 "Interpretation Guidelines:").FontSize(11).Bold();
             column.Item().PaddingLeft(20).Text("• Comparisons with large weight changes are critical to the decision").FontSize(10);

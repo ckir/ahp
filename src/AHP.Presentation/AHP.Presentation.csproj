@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>AHP.Presentation</AssemblyName>
+    <RootNamespace>AHP.Presentation</RootNamespace>
+    <Description>AHP/ANP Presentation Layer - Avalonia UI</Description>
+    <OutputType>WinExe</OutputType>
+    <UseAvalonia>true</UseAvalonia>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AHP.Core\AHP.Core.csproj" />
+    <ProjectReference Include="..\AHP.Application\AHP.Application.csproj" />
+    <ProjectReference Include="..\AHP.Infrastructure\AHP.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="11.2.0" />
+    <PackageReference Include="Avalonia.Desktop" Version="11.2.0" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="11.2.0" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.3.2" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="9.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Localization" Version="9.0.0" />
+  </ItemGroup>
+</Project>

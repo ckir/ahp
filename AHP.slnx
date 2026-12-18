@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AHP.Core/AHP.Core.csproj" />
+    <Project Path="src/AHP.Solver/AHP.Solver.csproj" />
+    <Project Path="src/AHP.Application/AHP.Application.csproj" />
+    <Project Path="src/AHP.Infrastructure/AHP.Infrastructure.csproj" />
+    <Project Path="src/AHP.Presentation/AHP.Presentation.csproj" />
+    <Project Path="src/AHP.Tests/AHP.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>AHP.Core</AssemblyName>
+    <RootNamespace>AHP.Core</RootNamespace>
+    <Description>AHP/ANP Core Domain Models</Description>
+  </PropertyGroup>
+</Project>

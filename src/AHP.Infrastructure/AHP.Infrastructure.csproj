@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>AHP.Infrastructure</AssemblyName>
+    <RootNamespace>AHP.Infrastructure</RootNamespace>
+    <Description>AHP/ANP Infrastructure - Persistence, Export, Localization</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AHP.Core\AHP.Core.csproj" />
+    <ProjectReference Include="..\AHP.Application\AHP.Application.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="QuestPDF" Version="2024.12.1" />
+    <PackageReference Include="Microsoft.Extensions.Localization" Version="9.0.0" />
+  </ItemGroup>
+</Project>

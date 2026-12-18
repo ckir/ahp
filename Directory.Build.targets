@@ -1,0 +1,15 @@
+<Project>
+  <Target Name="ValidateLicense" BeforeTargets="Build" Condition="Exists('LICENSE.txt')">
+    <ReadLinesFromFile File="LICENSE.txt">
+      <Output TaskParameter="Lines" ItemName="LicenseLines" />
+    </ReadLinesFromFile>
+    <Error Text="LICENSE.txt is empty or missing PolyForm Noncommercial license" Condition="'@(LicenseLines)' == ''" />
+  </Target>
+
+  <Target Name="ValidateDocumentation" AfterTargets="Build" Condition="'$(GenerateDocumentationFile)' == 'true'">
+    <ItemGroup>
+      <DocFiles Include="$(OutputPath)*.xml" />
+    </ItemGroup>
+    <Warning Text="Documentation file not generated: %(DocFiles.FullPath)" Condition="!Exists('%(DocFiles.FullPath)')" />
+  </Target>
+</Project>

@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+
+  <data name="AppTitle" xml:space="preserve"><value>AHP/ANP Analýza Rozhodování</value></data>
+  <data name="AppDescription" xml:space="preserve"><value>Analytický Hierarchický Proces &amp; Analytický Síťový Proces - Podpora Rozhodování</value></data>
+  <data name="AppVersion" xml:space="preserve"><value>Verze {0}</value></data>
+
+  <data name="Menu_File" xml:space="preserve"><value>Soubor</value></data>
+  <data name="Menu_Edit" xml:space="preserve"><value>Upravit</value></data>
+  <data name="Menu_View" xml:space="preserve"><value>Zobrazit</value></data>
+  <data name="Menu_Model" xml:space="preserve"><value>Model</value></data>
+  <data name="Menu_Tools" xml:space="preserve"><value>Nástroje</value></data>
+  <data name="Menu_Help" xml:space="preserve"><value>Nápověda</value></data>
+  <data name="Menu_Language" xml:space="preserve"><value>Jazyk</value></data>
+
+  <data name="Menu_File_NewModel" xml:space="preserve"><value>Nový Model</value></data>
+  <data name="Menu_File_NewModel_AHP" xml:space="preserve"><value>AHP (Hierarchický)</value></data>
+  <data name="Menu_File_NewModel_ANP" xml:space="preserve"><value>ANP (Síťový)</value></data>
+  <data name="Menu_File_Open" xml:space="preserve"><value>Otevřít...</value></data>
+  <data name="Menu_File_Save" xml:space="preserve"><value>Uložit</value></data>
+  <data name="Menu_File_SaveAs" xml:space="preserve"><value>Uložit Jako...</value></data>
+  <data name="Menu_File_Import" xml:space="preserve"><value>Importovat...</value></data>
+  <data name="Menu_File_Export" xml:space="preserve"><value>Exportovat...</value></data>
+  <data name="Menu_File_Export_PDF" xml:space="preserve"><value>Exportovat do PDF</value></data>
+  <data name="Menu_File_Export_JSON" xml:space="preserve"><value>Exportovat do JSON</value></data>
+  <data name="Menu_File_RecentFiles" xml:space="preserve"><value>Poslední Soubory</value></data>
+  <data name="Menu_File_Exit" xml:space="preserve"><value>Ukončit</value></data>
+
+  <data name="Menu_Edit_Undo" xml:space="preserve"><value>Zpět</value></data>
+  <data name="Menu_Edit_Redo" xml:space="preserve"><value>Znovu</value></data>
+  <data name="Menu_Edit_Copy" xml:space="preserve"><value>Kopírovat</value></data>
+  <data name="Menu_Edit_Paste" xml:space="preserve"><value>Vložit</value></data>
+  <data name="Menu_Edit_Preferences" xml:space="preserve"><value>Předvolby...</value></data>
+
+  <data name="Menu_View_ZoomIn" xml:space="preserve"><value>Přiblížit</value></data>
+  <data name="Menu_View_ZoomOut" xml:space="preserve"><value>Oddálit</value></data>
+  <data name="Menu_View_ResetZoom" xml:space="preserve"><value>Resetovat Zoom</value></data>
+  <data name="Menu_View_ToggleTheme" xml:space="preserve"><value>Přepnout Světlý/Tmavý Motiv</value></data>
+  <data name="Menu_View_ShowResults" xml:space="preserve"><value>Zobrazit Panel Výsledků</value></data>
+  <data name="Menu_View_ShowSensitivity" xml:space="preserve"><value>Zobrazit Panel Citlivosti</value></data>
+
+  <data name="Menu_Model_AddCluster" xml:space="preserve"><value>Přidat Shluk</value></data>
+  <data name="Menu_Model_AddNode" xml:space="preserve"><value>Přidat Uzlov</value></data>
+  <data name="Menu_Model_AddAlternative" xml:space="preserve"><value>Přidat Alternativu</value></data>
+  <data name="Menu_Model_DeleteElement" xml:space="preserve"><value>Odstranit Prvek</value></data>
+  <data name="Menu_Model_RenameElement" xml:space="preserve"><value>Přejmenovat Prvek</value></data>
+  <data name="Menu_Model_SetGoal" xml:space="preserve"><value>Nastavit Cíl</value></data>
+  <data name="Menu_Model_Validate" xml:space="preserve"><value>Ověřit Model</value></data>
+  <data name="Menu_Model_Calculate" xml:space="preserve"><value>Vypočítat Priority</value></data>
+
+  <data name="Menu_Tools_SensitivityAnalysis" xml:space="preserve"><value>Analýza Citlivosti</value></data>
+  <data name="Menu_Tools_ConsistencyCheck" xml:space="preserve"><value>Kontrola Konzistence</value></data>
+  <data name="Menu_Tools_GenerateTemplate" xml:space="preserve"><value>Vygenerovat Šablonu Modelu</value></data>
+
+  <data name="Menu_Help_Documentation" xml:space="preserve"><value>Dokumentace</value></data>
+  <data name="Menu_Help_About" xml:space="preserve"><value>O Aplikaci</value></data>
+  <data name="Menu_Help_KeyboardShortcuts" xml:space="preserve"><value>Klávesové Zkratky</value></data>
+  <data name="Menu_Help_ReportIssue" xml:space="preserve"><value>Nahlásit Problém</value></data>
+
+  <data name="Toolbar_New" xml:space="preserve"><value>Nový</value></data>
+  <data name="Toolbar_Open" xml:space="preserve"><value>Otevřít</value></data>
+  <data name="Toolbar_Save" xml:space="preserve"><value>Uložit</value></data>
+  <data name="Toolbar_Calculate" xml:space="preserve"><value>Vypočítat</value></data>
+  <data name="Toolbar_Export" xml:space="preserve"><value>Exportovat</value></data>
+  <data name="Toolbar_Undo" xml:space="preserve"><value>Zpět</value></data>
+  <data name="Toolbar_Redo" xml:space="preserve"><value>Znovu</value></data>
+
+  <data name="Status_Ready" xml:space="preserve"><value>Připraveno</value></data>
+  <data name="Status_Calculating" xml:space="preserve"><value>Počítání priorit...</value></data>
+  <data name="Status_Saving" xml:space="preserve"><value>Ukládání modelu...</value></data>
+  <data name="Status_Loading" xml:space="preserve"><value>Načítání modelu...</value></data>
+  <data name="Status_Exporting" xml:space="preserve"><value>Exportování...</value></data>
+  <data name="Status_ModelModified" xml:space="preserve"><value>Model upraven</value></data>
+  <data name="Status_ConsistencyOK" xml:space="preserve"><value>Konzistence OK</value></data>
+  <data name="Status_ConsistencyWarning" xml:space="preserve"><value>Poměr konzistence: {0:P2} (varování)</value></data>
+  <data name="Status_ConsistencyError" xml:space="preserve"><value>Poměr konzistence: {0:P2} (vysoká nekonzistence)</value></data>
+
+  <data name="Wizard_Title" xml:space="preserve"><value>Průvodce Novým Modelem</value></data>
+  <data name="Wizard_Step_ModelType" xml:space="preserve"><value>Typ Modelu</value></data>
+  <data name="Wizard_Step_BasicInfo" xml:space="preserve"><value>Základní Informace</value></data>
+  <data name="Wizard_Step_Structure" xml:space="preserve"><value>Struktura</value></data>
+  <data name="Wizard_Step_Summary" xml:space="preserve"><value>Shrnutí</value></data>
+  <data name="Wizard_ModelType_AHP" xml:space="preserve"><value>AHP - Analytický Hierarchický Proces (Hierarchický)</value></data>
+  <data name="Wizard_ModelType_ANP" xml:space="preserve"><value>ANP - Analytický Síťový Proces (Síťový se zpětnou vazbou)</value></data>
+  <data name="Wizard_ModelType_AHP_Desc" xml:space="preserve"><value>Strukturované rozhodnutí s cílem, kritérii, podkritérii a alternativami. Bez smyček zpětné vazby.</value></data>
+  <data name="Wizard_ModelType_ANP_Desc" xml:space="preserve"><value>Složitá rozhodnutí s vzájemnými závislostmi a zpětnou vazbou mezi kritérii a alternativami.</value></data>
+  <data name="Wizard_NameLabel" xml:space="preserve"><value>Název Modelu:</value></data>
+  <data name="Wizard_GoalLabel" xml:space="preserve"><value>Cíl Rozhodnutí:</value></data>
+  <data name="Wizard_DescriptionLabel" xml:space="preserve"><value>Popis (volitelně):</value></data>
+  <data name="Wizard_NamePlaceholder" xml:space="preserve"><value>Zadejte název modelu</value></data>
+  <data name="Wizard_GoalPlaceholder" xml:space="preserve"><value>Jaké rozhodnutí děláte?</value></data>
+  <data name="Wizard_StructureCriteria" xml:space="preserve"><value>Počet Kritérií:</value></data>
+  <data name="Wizard_StructureSubCriteria" xml:space="preserve"><value>Podkritérií na Kritérium:</value></data>
+  <data name="Wizard_StructureAlternatives" xml:space="preserve"><value>Počet Alternativ:</value></data>
+  <data name="Wizard_CreateButton" xml:space="preserve"><value>Vytvořit Model</value></data>
+  <data name="Wizard_CancelButton" xml:space="preserve"><value>Zrušit</value></data>
+  <data name="Wizard_BackButton" xml:space="preserve"><value>Zpět</value></data>
+  <data name="Wizard_NextButton" xml:space="preserve"><value>Další</value></data>
+
+  <data name="Explorer_Title" xml:space="preserve"><value>Průzkumník Modelu</value></data>
+  <data name="Explorer_Goal" xml:space="preserve"><value>Cíl</value></data>
+  <data name="Explorer_Criteria" xml:space="preserve"><value>Kritéria</value></data>
+  <data name="Explorer_SubCriteria" xml:space="preserve"><value>Podkritéria</value></data>
+  <data name="Explorer_Alternatives" xml:space="preserve"><value>Alternativy</value></data>
+  <data name="Explorer_Clusters" xml:space="preserve"><value>Shluky</value></data>
+  <data name="Explorer_Nodes" xml:space="preserve"><value>Uzly</value></data>
+  <data name="Explorer_NoModel" xml:space="preserve"><value>Žádný model nenahrán. Vytvořte nebo otevřete model pro začátek.</value></data>
+  <data name="Explorer_ContextMenu_AddCriteria" xml:space="preserve"><value>Přidat Kritérium</value></data>
+  <data name="Explorer_ContextMenu_AddSubCriteria" xml:space="preserve"><value>Přidat Podkritérium</value></data>
+  <data name="Explorer_ContextMenu_AddAlternative" xml:space="preserve"><value>Přidat Alternativu</value></data>
+  <data name="Explorer_ContextMenu_AddCluster" xml:space="preserve"><value>Přidat Shluk</value></data>
+  <data name="Explorer_ContextMenu_AddNode" xml:space="preserve"><value>Přidat Uzel</value></data>
+  <data name="Explorer_ContextMenu_Delete" xml:space="preserve"><value>Odstranit</value></data>
+  <data name="Explorer_ContextMenu_Rename" xml:space="preserve"><value>Přejmenovat</value></data>
+  <data name="Explorer_ContextMenu_Compare" xml:space="preserve"><value>Porovnat Prvky</value></data>
+
+  <data name="Matrix_Title" xml:space="preserve"><value>Matici Párových Srovnání</value></data>
+  <data name="Matrix_ParentElement" xml:space="preserve"><value>Srovnávání: {0}</value></data>
+  <data name="Matrix_Instructions" xml:space="preserve"><value>Ohodnoťte relativní důležitost řádkového prvku nad sloupcovým prvkem pomocí Saatyho škály (1-9).</value></data>
+  <data name="Matrix_SaatyScale" xml:space="preserve"><value>Saatyho Škála: 1=Rovné, 3=Mírné, 5=Silné, 7=Velmi Silné, 9=Extrémní</value></data>
+  <data name="Matrix_Reciprocal" xml:space="preserve"><value>Zpětné hodnoty se vyplňují automaticky.</value></data>
+  <data name="Matrix_Cell_Equal" xml:space="preserve"><value>Rovné</value></data>
+  <data name="Matrix_Cell_RowBetter" xml:space="preserve"><value>Řádek lepší</value></data>
+  <data name="Matrix_Cell_ColBetter" xml:space="preserve"><value>Sloupec lepší</value></data>
+  <data name="Matrix_Validation_Complete" xml:space="preserve"><value>Matice kompletní</value></data>
+  <data name="Matrix_Validation_Incomplete" xml:space="preserve"><value>Nevyplněná: {0} z {1} srovnání</value></data>
+  <data name="Matrix_ConsistencyRatio" xml:space="preserve"><value>Poměr Konzistence: {0:P2}</value></data>
+  <data name="Matrix_ConsistencyIndex" xml:space="preserve"><value>Index Konzistence: {0:F4}</value></data>
+  <data name="Matrix_RandomIndex" xml:space="preserve"><value>Náhodný Index: {0:F4}</value></data>
+  <data name="Matrix_Consistency_Acceptable" xml:space="preserve"><value>Přijatelné (CR ≤ 0,10)</value></data>
+  <data name="Matrix_Consistency_Warning" xml:space="preserve"><value>Varování: CR > 0,10 - Zvažte revizi úsudků</value></data>
+  <data name="Matrix_Consistency_Error" xml:space="preserve"><value>Vysoká Nekonzistence: CR > 0,20 - Úsudy mohou být nespolehlivé</value></data>
+  <data name="Matrix_AutoFill" xml:space="preserve"><value>Automatické Vyplnění Zpětných</value></data>
+  <data name="Matrix_Clear" xml:space="preserve"><value>Vymazat Matici</value></data>
+  <data name="Matrix_Save" xml:space="preserve"><value>Uložit Srovnání</value></data>
+
+  <data name="Results_Title" xml:space="preserve"><value>Výsledky Priorit</value></data>
+  <data name="Results_CriteriaWeights" xml:space="preserve"><value>Váhy Kritérií</value></data>
+  <data name="Results_AlternativeWeights" xml:space="preserve"><value>Váhy Alternativ</value></data>
+  <data name="Results_OverallRanking" xml:space="preserve"><value>Celkové Žebříčení Alternativ</value></data>
+  <data name="Results_Rank" xml:space="preserve"><value>Pořadí</value></data>
+  <data name="Results_Name" xml:space="preserve"><value>Název</value></data>
+  <data name="Results_Weight" xml:space="preserve"><value>Váha</value></data>
+  <data name="Results_Percentage" xml:space="preserve"><value>Procento</value></data>
+  <data name="Results_Consistency" xml:space="preserve"><value>Konzistence</value></data>
+  <data name="Results_Converged" xml:space="preserve"><value>Konvergováno</value></data>
+  <data name="Results_NotConverged" xml:space="preserve"><value>Nekonvergováno</value></data>
+  <data name="Results_Details" xml:space="preserve"><value>Detaily</value></data>
+  <data name="Results_ExportChart" xml:space="preserve"><value>Exportovat Graf</value></data>
+
+  <data name="Sensitivity_Title" xml:space="preserve"><value>Analýza Citlivosti</value></data>
+  <data name="Sensitivity_SelectElement" xml:space="preserve"><value>Vyberte prvek k analýze:</value></data>
+  <data name="Sensitivity_PerturbationRange" xml:space="preserve"><value>Rozsah Perturbace: {0:P0}</value></data>
+  <data name="Sensitivity_RunButton" xml:space="preserve"><value>Spustit Analýzu</value></data>
+  <data name="Sensitivity_Results" xml:space="preserve"><value>Výsledky Analýzy</value></data>
+  <data name="Sensitivity_ComparisonIndex" xml:space="preserve"><value>Srovnání</value></data>
+  <data name="Sensitivity_OriginalWeight" xml:space="preserve"><value>Původní Váha</value></data>
+  <data name="Sensitivity_PerturbedWeight" xml:space="preserve"><value>Perturbovaná Váha</value></data>
+  <data name="Sensitivity_WeightChange" xml:space="preserve"><value>Změna Váhy</value></data>
+  <data name="Sensitivity_RankChange" xml:space="preserve"><value>Změna Pořadí</value></data>
+  <data name="Sensitivity_NoResults" xml:space="preserve"><value>Spusťte analýzu pro zobrazení výsledků</value></data>
+
+  <data name="Dialog_ConfirmTitle" xml:space="preserve"><value>Potvrdit</value></data>
+  <data name="Dialog_ErrorTitle" xml:space="preserve"><value>Chyba</value></data>
+  <data name="Dialog_WarningTitle" xml:space="preserve"><value>Varování</value></data>
+  <data name="Dialog_InfoTitle" xml:space="preserve"><value>Informace</value></data>
+  <data name="Dialog_DeleteElement" xml:space="preserve"><value>Opravdu chcete odstranit tento prvek? Tato akce nelze vrátit.</value></data>
+  <data name="Dialog_DeleteModel" xml:space="preserve"><value>Opravdu chcete odstranit tento model? Tato akce nelze vrátit.</value></data>
+  <data name="Dialog_UnsavedChanges" xml:space="preserve"><value>Máte neuložené změny. Chcete uložit před zavřením?</value></data>
+  <data name="Dialog_OverwriteFile" xml:space="preserve"><value>Soubor již existuje. Přepsat?</value></data>
+  <data name="Dialog_InvalidMatrix" xml:space="preserve"><value>Matice srovnání je neplatná. Zkontrolujte všechny hodnoty.</value></data>
+  <data name="Dialog_CalculationError" xml:space="preserve"><value>Chyba při výpočtu: {0}</value></data>
+  <data name="Dialog_FileNotFound" xml:space="preserve"><value>Soubor nenalezen: {0}</value></data>
+  <data name="Dialog_InvalidFileFormat" xml:space="preserve"><value>Neplatný formát souboru. Nelze načíst model.</value></data>
+  <data name="Dialog_ValidationErrors" xml:space="preserve"><value>Ověření modelu selhalo:</value></data>
+  <data name="Dialog_Yes" xml:space="preserve"><value>Ano</value></data>
+  <data name="Dialog_No" xml:space="preserve"><value>Ne</value></data>
+  <data name="Dialog_Cancel" xml:space="preserve"><value>Zrušit</value></data>
+  <data name="Dialog_OK" xml:space="preserve"><value>OK</value></data>
+
+  <data name="Editor_Title_Cluster" xml:space="preserve"><value>Upravit Shluk</value></data>
+  <data name="Editor_Title_Node" xml:space="preserve"><value>Upravit Uzel</value></data>
+  <data name="Editor_Title_Alternative" xml:space="preserve"><value>Upravit Alternativu</value></data>
+  <data name="Editor_NameLabel" xml:space="preserve"><value>Název:</value></data>
+  <data name="Editor_DescriptionLabel" xml:space="preserve"><value>Popis:</value></data>
+  <data name="Editor_ParentLabel" xml:space="preserve"><value>Nadřazený Shluk:</value></data>
+  <data name="Editor_SaveButton" xml:space="preserve"><value>Uložit</value></data>
+
+  <data name="Export_Title" xml:space="preserve"><value>Exportovat Model</value></data>
+  <data name="Export_FormatLabel" xml:space="preserve"><value>Formát:</value></data>
+  <data name="Export_Format_PDF" xml:space="preserve"><value>PDF Report</value></data>
+  <data name="Export_Format_JSON" xml:space="preserve"><value>JSON Data</value></data>
+  <data name="Export_TemplateLabel" xml:space="preserve"><value>Šablona Reportu:</value></data>
+  <data name="Export_Template_Summary" xml:space="preserve"><value>Shrnující Report</value></data>
+  <data name="Export_Template_Detailed" xml:space="preserve"><value>Detailní Report</value></data>
+  <data name="Export_Template_Sensitivity" xml:space="preserve"><value>Report Citlivosti</value></data>
+  <data name="Export_IncludeResults" xml:space="preserve"><value>Zahrnout Výsledky Výpočtu</value></data>
+  <data name="Export_OutputPathLabel" xml:space="preserve"><value>Výstupní Soubor:</value></data>
+  <data name="Export_BrowseButton" xml:space="preserve"><value>Procházet...</value></data>
+  <data name="Export_ExportButton" xml:space="preserve"><value>Exportovat</value></data>
+  <data name="Export_Success" xml:space="preserve"><value>Export dokončen: {0}</value></data>
+  <data name="Export_Failed" xml:space="preserve"><value>Export selhal: {0}</value></data>
+
+  <data name="Import_Title" xml:space="preserve"><value>Importovat Model</value></data>
+  <data name="Import_FileLabel" xml:space="preserve"><value>Soubor k Importu:</value></data>
+  <data name="Import_BrowseButton" xml:space="preserve"><value>Procházet...</value></data>
+  <data name="Import_ImportButton" xml:space="preserve"><value>Importovat</value></data>
+  <data name="Import_Success" xml:space="preserve"><value>Model úspěšně importován</value></data>
+  <data name="Import_Failed" xml:space="preserve"><value>Import selhal: {0}</value></data>
+
+  <data name="Preferences_Title" xml:space="preserve"><value>Předvolby</value></data>
+  <data name="Preferences_Language" xml:space="preserve"><value>Jazyk:</value></data>
+  <data name="Preferences_Theme" xml:space="preserve"><value>Motiv:</value></data>
+  <data name="Preferences_Theme_Light" xml:space="preserve"><value>Světlý</value></data>
+  <data name="Preferences_Theme_Dark" xml:space="preserve"><value>Tmavý</value></data>
+  <data name="Preferences_Theme_System" xml:space="preserve"><value>Systémové Výchozí</value></data>
+  <data name="Preferences_AutoSave" xml:space="preserve"><value>Interval Automatického Ukládání (min):</value></data>
+  <data name="Preferences_DefaultModelType" xml:space="preserve"><value>Výchozí Typ Modelu:</value></data>
+  <data name="Preferences_ConsistencyThreshold" xml:space="preserve"><value>Práh Varování Konzistence:</value></data>
+  <data name="Preferences_ApplyButton" xml:space="preserve"><value>Použít</value></data>
+  <data name="Preferences_ResetButton" xml:space="preserve"><value>Obnovit Výchozí</value></data>
+
+  <data name="About_Title" xml:space="preserve"><value>O Analýze Rozhodování AHP/ANP</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Verze {0}</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Multiplatformní aplikace pro analýzu rozhodování implementující AHP a ANP.</value></data>
+  <data name="About_License" xml:space="preserve"><value>Licence PolyForm Noncommercial 1.0.0</value></data>
+  <data name="About_Authors" xml:space="preserve"><value>Vyvinul Tým AHP</value></data>
+  <data name="About_Website" xml:space="preserve"><value>Web</value></data>
+  <data name="About_CloseButton" xml:space="preserve"><value>Zavřít</value></data>
+
+  <data name="Validation_MissingName" xml:space="preserve"><value>Vyžaduje se název modelu</value></data>
+  <data name="Validation_MissingGoal" xml:space="preserve"><value>Vyžaduje se cíl rozhodnutí</value></data>
+  <data name="Validation_NoCriteria" xml:space="preserve"><value>Vyžaduje se alespoň jedno kritérium</value></data>
+  <data name="Validation_NoAlternatives" xml:space="preserve"><value>Vyžaduje se alespoň jedna alternativa</value></data>
+  <data name="Validation_IncompleteMatrix" xml:space="preserve"><value>Matice srovnání pro {0} je neúplná</value></data>
+  <data name="Validation_InvalidComparison" xml:space="preserve"><value>Neplatná hodnota srovnání v ({0}, {1})</value></data>
+  <data name="Validation_DuplicateName" xml:space="preserve"><value>Prvek s tímto názvem již existuje</value></data>
+  <data name="Validation_MinClustersANP" xml:space="preserve"><value>Model ANP vyžaduje alespoň dva shluky</value></data>
+
+  <data name="Shortcut_NewModel" xml:space="preserve"><value>Ctrl+N</value></data>
+  <data name="Shortcut_Open" xml:space="preserve"><value>Ctrl+O</value></data>
+  <data name="Shortcut_Save" xml:space="preserve"><value>Ctrl+S</value></data>
+  <data name="Shortcut_SaveAs" xml:space="preserve"><value>Ctrl+Shift+S</value></data>
+  <data name="Shortcut_Calculate" xml:space="preserve"><value>F5</value></data>
+  <data name="Shortcut_Undo" xml:space="preserve"><value>Ctrl+Z</value></data>
+  <data name="Shortcut_Redo" xml:space="preserve"><value>Ctrl+Y</value></data>
+  <data name="Shortcut_Export" xml:space="preserve"><value>Ctrl+E</value></data>
+  <data name="Shortcut_Preferences" xml:space="preserve"><value>Ctrl+,</value></data>
+  <data name="Shortcut_FullScreen" xml:space="preserve"><value>F11</value></data>
+  <data name="Shortcut_ZoomIn" xml:space="preserve"><value>Ctrl++</value></data>
+  <data name="Shortcut_ZoomOut" xml:space="preserve"><value>Ctrl+-</value></data>
+</root>

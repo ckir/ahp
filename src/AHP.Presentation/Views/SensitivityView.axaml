@@ -1,0 +1,118 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:AHP.Presentation.ViewModels"
+             xmlns:conv="using:AHP.Presentation.Converters"
+             mc:Ignorable="d"
+             x:Class="AHP.Presentation.Views.SensitivityView"
+             x:DataType="vm:SensitivityViewModel"
+             x:CompileBindings="True">
+
+  <Design.DataContext>
+    <vm:SensitivityViewModel />
+  </Design.DataContext>
+
+  <Border Classes="sensitivity-view" Padding="20">
+    <StackPanel Spacing="20">
+      <!-- Header -->
+      <StackPanel Spacing="5">
+        <TextBlock Text="Sensitivity Analysis" FontSize="24" FontWeight="Bold" />
+        <TextBlock Text="Analyze how changes in comparison judgments affect the final priorities." TextWrapping="Wrap" Foreground="Gray" FontSize="14" />
+      </StackPanel>
+
+      <!-- Configuration Panel -->
+      <Border BorderBrush="Gray" BorderThickness="1" CornerRadius="4" Padding="15" Background="#F5F5F5">
+        <StackPanel Spacing="15">
+          <!-- Element Selection -->
+          <StackPanel Spacing="5">
+            <TextBlock Text="Select Element to Perturb:" FontWeight="Bold" FontSize="14" />
+            <ComboBox ItemsSource="{Binding AvailableElements}" 
+                      SelectedItem="{Binding SelectedElement}"
+                      Width="300" HorizontalAlignment="Left">
+              <ComboBox.ItemTemplate>
+                <DataTemplate>
+                  <StackPanel Orientation="Horizontal" Spacing="10">
+                    <TextBlock Text="{Binding Name}" FontWeight="Bold" />
+                    <TextBlock Text="{Binding Type}" Foreground="Gray" FontSize="12" VerticalAlignment="Center" />
+                  </StackPanel>
+                </DataTemplate>
+              </ComboBox.ItemTemplate>
+            </ComboBox>
+          </StackPanel>
+
+          <!-- Perturbation Range -->
+          <StackPanel Spacing="5">
+            <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+              <TextBlock Text="Perturbation Range:" FontWeight="Bold" VerticalAlignment="Center" />
+              <TextBlock Text="{Binding PerturbationRange, StringFormat='{}{0:P0}'}" VerticalAlignment="Center" FontWeight="Bold" Foreground="#1976D2" MinWidth="50" />
+            </StackPanel>
+            <Slider Minimum="0.05" Maximum="0.5" Value="{Binding PerturbationRange}" TickFrequency="0.05" IsSnapToTickEnabled="True" Width="300" HorizontalAlignment="Left" />
+            <TextBlock Text="Range of variation applied to the selected element's comparisons (±5% to ±50%)" FontSize="12" Foreground="Gray" />
+          </StackPanel>
+
+          <!-- Run Analysis Button -->
+          <Button Content="Run Sensitivity Analysis" Command="{Binding RunAnalysisCommand}" 
+                  Classes="accent" IsEnabled="{Binding CanRunAnalysis}" HorizontalAlignment="Left" Padding="20,10" />
+        </StackPanel>
+      </Border>
+
+      <!-- Results -->
+      <StackPanel Spacing="10" IsVisible="{Binding HasResults}">
+        <TextBlock Text="Sensitivity Analysis Results" FontSize="18" FontWeight="Bold" />
+        
+        <Border BorderBrush="Gray" BorderThickness="1" CornerRadius="4">
+          <Grid ColumnDefinitions="Auto, *, Auto, Auto, Auto">
+            <!-- Header -->
+            <Border Grid.Column="0" Background="#E0E0E0" BorderBrush="Gray" BorderThickness="0,0,1,1" Padding="10">
+              <TextBlock Text="Comparison" FontWeight="Bold" />
+            </Border>
+            <Border Grid.Column="1" Background="#E0E0E0" BorderBrush="Gray" BorderThickness="0,0,1,1" Padding="10">
+              <TextBlock Text="Original Weight" FontWeight="Bold" HorizontalAlignment="Center" />
+            </Border>
+            <Border Grid.Column="2" Background="#E0E0E0" BorderBrush="Gray" BorderThickness="0,0,1,1" Padding="10">
+              <TextBlock Text="Perturbed Weight" FontWeight="Bold" HorizontalAlignment="Center" />
+            </Border>
+            <Border Grid.Column="3" Background="#E0E0E0" BorderBrush="Gray" BorderThickness="0,0,1,1" Padding="10">
+              <TextBlock Text="Weight Change" FontWeight="Bold" HorizontalAlignment="Center" />
+            </Border>
+            <Border Grid.Column="4" Background="#E0E0E0" BorderBrush="Gray" BorderThickness="0,0,0,1" Padding="10">
+              <TextBlock Text="Rank Change" FontWeight="Bold" HorizontalAlignment="Center" />
+            </Border>
+          </Grid>
+        </Border>
+        
+        <ItemsControl ItemsSource="{Binding Results}">
+          <ItemsControl.ItemTemplate>
+            <DataTemplate>
+              <Grid ColumnDefinitions="Auto, *, Auto, Auto, Auto">
+                <Border Grid.Column="0" BorderBrush="Gray" BorderThickness="0,0,1,0" Padding="10" MinWidth="200">
+                  <TextBlock Text="{Binding Comparison}" TextWrapping="Wrap" />
+                </Border>
+                <Border Grid.Column="1" BorderBrush="Gray" BorderThickness="0,0,1,0" Padding="10" MinWidth="120">
+                  <TextBlock Text="{Binding OriginalWeight, StringFormat='{}{0:P4}'}" HorizontalAlignment="Center" />
+                </Border>
+                <Border Grid.Column="2" BorderBrush="Gray" BorderThickness="0,0,1,0" Padding="10" MinWidth="120">
+                  <TextBlock Text="{Binding PerturbedWeight, StringFormat='{}{0:P4}'}" HorizontalAlignment="Center" />
+                </Border>
+                <Border Grid.Column="3" BorderBrush="Gray" BorderThickness="0,0,1,0" Padding="10" MinWidth="120">
+                  <TextBlock Text="{Binding WeightChange, StringFormat='{}{0:+0.00%;-0.00%;0.00%}'}" HorizontalAlignment="Center" 
+                             Foreground="{Binding WeightChange, Converter={x:Static conv:WeightChangeColorConverter.Instance}}" FontWeight="Bold" />
+                </Border>
+                <Border Grid.Column="4" BorderBrush="Gray" BorderThickness="0,0,0,0" Padding="10" MinWidth="100">
+                  <TextBlock Text="{Binding RankChange, StringFormat='{}{0:+#;-#;0}'}" HorizontalAlignment="Center" 
+                             Foreground="{Binding RankChange, Converter={x:Static conv:RankChangeColorConverter.Instance}}" FontWeight="Bold" />
+                </Border>
+              </Grid>
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+      </StackPanel>
+
+      <!-- No Results Message -->
+      <TextBlock Text="Select an element and run the analysis to see sensitivity results." 
+                 IsVisible="{Binding HasResults, Converter={x:Static conv:BoolToVisibilityConverter.Instance}, ConverterParameter=inverse}"
+                 HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="Gray" FontSize="16" Margin="50" />
+    </StackPanel>
+  </Border>
+</UserControl>

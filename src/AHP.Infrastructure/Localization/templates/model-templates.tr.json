@@ -1,0 +1,70 @@
+{
+  "criteria": {
+    "cost": "Maliyet",
+    "quality": "Kalite",
+    "time": "Zaman",
+    "risk": "Risk",
+    "benefit": "Fayda",
+    "performance": "Performans",
+    "reliability": "Güvenilirlik",
+    "usability": "Kullanılabilirlik",
+    "security": "Güvenlik",
+    "maintainability": "Bakım Kolaylığı",
+    "scalability": "Ölçeklenebilirlik",
+    "flexibility": "Esneklik"
+  },
+  "subCriteria": {
+    "cost": {
+      "initial": "Başlangıç Maliyeti",
+      "operational": "Operasyonel Maliyet",
+      "maintenance": "Bakım Maliyeti"
+    },
+    "quality": {
+      "features": "Özellikler",
+      "defects": "Hata Oranı",
+      "standards": "Standartlara Uygunluk"
+    },
+    "time": {
+      "delivery": "Teslim Süresi",
+      "development": "Geliştirme Süresi",
+      "timeToMarket": "Piyasa Çıkış Süresi"
+    }
+  },
+  "alternatives": {
+    "optionA": "Seçenek A",
+    "optionB": "Seçenek B",
+    "optionC": "Seçenek C",
+    "optionD": "Seçenek D",
+    "custom": "Özel Seçenek"
+  },
+  "scales": {
+    "saaty": "Saaty Ölçeği (1-9)",
+    "description": "1=Eşit, 3=Orta, 5=Güçlü, 7=Çok Güçlü, 9=Aşırı"
+  },
+  "templates": {
+    "softwareSelection": {
+      "name": "Yazılım Seçimi",
+      "goal": "En iyi yazılım çözümünü seçin",
+      "criteria": ["cost", "quality", "time", "risk"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    },
+    "vendorSelection": {
+      "name": "Satıcı Seçimi",
+      "goal": "En iyi satıcıyı seçin",
+      "criteria": ["cost", "quality", "reliability", "support"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD"]
+    },
+    "projectPrioritization": {
+      "name": "Proje Önceliklendirme",
+      "goal": "Kaynak ayrımı için projeleri önceliklendirin",
+      "criteria": ["benefit", "cost", "risk", "strategicAlignment"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD", "optionE"]
+    },
+    "technologyChoice": {
+      "name": "Teknoloji Seçimi",
+      "goal": "En iyi teknoloji yığını seçin",
+      "criteria": ["performance", "maintainability", "scalability", "teamExpertise"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    }
+  }
+}

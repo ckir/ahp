@@ -1,0 +1,70 @@
+{
+  "criteria": {
+    "cost": "Κόστος",
+    "quality": "Ποιότητα",
+    "time": "Χρόνος",
+    "risk": "Κίνδυνος",
+    "benefit": "Οφέλος",
+    "performance": "Επίδοση",
+    "reliability": "Αξιοπιστία",
+    "usability": "Χρησιμότητα",
+    "security": "Ασφάλεια",
+    "maintainability": "Συντρησιμότητα",
+    "scalability": "Κλιμακωσιμότητα",
+    "flexibility": "Ευελιξία"
+  },
+  "subCriteria": {
+    "cost": {
+      "initial": "Αρχικό Κόστος",
+      "operational": "Λειτουργικό Κόστος",
+      "maintenance": "Κόστος Συντήρησης"
+    },
+    "quality": {
+      "features": "Χαρακτηριστικά",
+      "defects": "Ποσοστό ΔΕΦΕΚΤΩΝ",
+      "standards": "Συμμόρφωση με Πρότυπα"
+    },
+    "time": {
+      "delivery": "Χρόνος Παράδοσης",
+      "development": "Χρόνος Ανάπτυξης",
+      "timeToMarket": "Χρόνος Εμφάνισης στην Αγορά"
+    }
+  },
+  "alternatives": {
+    "optionA": "Επιλογή Α",
+    "optionB": "Επιλογή Β",
+    "optionC": "Επιλογή Γ",
+    "optionD": "Επιλογή Δ",
+    "custom": "Προσαρμοσμένη Επιλογή"
+  },
+  "scales": {
+    "saaty": "Κλίμακα Saaty (1-9)",
+    "description": "1=Ισότιμη, 3=Μέτρια, 5=Ισχυρή, 7=Πολύ Ισχυρή, 9=Έκρυτη"
+  },
+  "templates": {
+    "softwareSelection": {
+      "name": "Επιλογή Λογισμικού",
+      "goal": "Επιλέξτε τη καλύτερη λύση λογισμικού",
+      "criteria": ["cost", "quality", "time", "risk"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    },
+    "vendorSelection": {
+      "name": "Επιλογή Προμηθευτή",
+      "goal": "Επιλέξτε τον καλύτερο προμηθευτή",
+      "criteria": ["cost", "quality", "reliability", "support"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD"]
+    },
+    "projectPrioritization": {
+      "name": "Προτεραιότητα Έργων",
+      "goal": "Ορίστε προτεραιότητες έργων για κατανομή πόρων",
+      "criteria": ["benefit", "cost", "risk", "strategicAlignment"],
+      "alternatives": ["optionA", "optionB", "optionC", "optionD", "optionE"]
+    },
+    "technologyChoice": {
+      "name": "Επιλογή Τεχνολογίας",
+      "goal": "Επιλέξτε την καλύτερη τεχνολογική στοίβα",
+      "criteria": ["performance", "maintainability", "scalability", "teamExpertise"],
+      "alternatives": ["optionA", "optionB", "optionC"]
+    }
+  }
+}

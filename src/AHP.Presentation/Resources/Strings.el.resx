@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+
+  <data name="AppTitle" xml:space="preserve"><value>AHP/ANP Ανάλυση Αποφάσεων</value></data>
+  <data name="AppDescription" xml:space="preserve"><value>Αναλυτική Ιεραρχική Διαδικασία &amp; Αναλυτική Δικτυακή Διαδικασία - Υποστήριξη Αποφάσεων</value></data>
+  <data name="AppVersion" xml:space="preserve"><value>Έκδοση {0}</value></data>
+
+  <data name="Menu_File" xml:space="preserve"><value>Αρχείο</value></data>
+  <data name="Menu_Edit" xml:space="preserve"><value>Επεξεργασία</value></data>
+  <data name="Menu_View" xml:space="preserve"><value>Προβολή</value></data>
+  <data name="Menu_Model" xml:space="preserve"><value>Μοντέλο</value></data>
+  <data name="Menu_Tools" xml:space="preserve"><value>Εργαλεία</value></data>
+  <data name="Menu_Help" xml:space="preserve"><value>Βοήθεια</value></data>
+  <data name="Menu_Language" xml:space="preserve"><value>Γλώσσα</value></data>
+
+  <data name="Menu_File_NewModel" xml:space="preserve"><value>Νέο Μοντέλο</value></data>
+  <data name="Menu_File_NewModel_AHP" xml:space="preserve"><value>AHP (Ιεραρχικό)</value></data>
+  <data name="Menu_File_NewModel_ANP" xml:space="preserve"><value>ANP (Δικτυακό)</value></data>
+  <data name="Menu_File_Open" xml:space="preserve"><value>Άνοιγμα...</value></data>
+  <data name="Menu_File_Save" xml:space="preserve"><value>Αποθήκευση</value></data>
+  <data name="Menu_File_SaveAs" xml:space="preserve"><value>Αποθήκευση Ως...</value></data>
+  <data name="Menu_File_Import" xml:space="preserve"><value>Εισαγωγή...</value></data>
+  <data name="Menu_File_Export" xml:space="preserve"><value>Εξαγωγή...</value></data>
+  <data name="Menu_File_Export_PDF" xml:space="preserve"><value>Εξαγωγή σε PDF</value></data>
+  <data name="Menu_File_Export_JSON" xml:space="preserve"><value>Εξαγωγή σε JSON</value></data>
+  <data name="Menu_File_RecentFiles" xml:space="preserve"><value>Πρόσφατα Αρχεία</value></data>
+  <data name="Menu_File_Exit" xml:space="preserve"><value>Έξοδος</value></data>
+
+  <data name="Menu_Edit_Undo" xml:space="preserve"><value>Αναίρεση</value></data>
+  <data name="Menu_Edit_Redo" xml:space="preserve"><value>Επανάληψη</value></data>
+  <data name="Menu_Edit_Copy" xml:space="preserve"><value>Αντιγραφή</value></data>
+  <data name="Menu_Edit_Paste" xml:space="preserve"><value>Επικόλληση</value></data>
+  <data name="Menu_Edit_Preferences" xml:space="preserve"><value>Προτιμήσεις...</value></data>
+
+  <data name="Menu_View_ZoomIn" xml:space="preserve"><value>Μεγέθυνση</value></data>
+  <data name="Menu_View_ZoomOut" xml:space="preserve"><value>Σμίκρυνση</value></data>
+  <data name="Menu_View_ResetZoom" xml:space="preserve"><value>Επαναφορά Zoom</value></data>
+  <data name="Menu_View_ToggleTheme" xml:space="preserve"><value>Εναλλαγή Φωτεινού/Σκούρου Θέματος</value></data>
+  <data name="Menu_View_ShowResults" xml:space="preserve"><value>Εμφάνιση Πάνελ Αποτελεσμάτων</value></data>
+  <data name="Menu_View_ShowSensitivity" xml:space="preserve"><value>Εμφάνιση Πάνελ Ευαισθησίας</value></data>
+
+  <data name="Menu_Model_AddCluster" xml:space="preserve"><value>Προσθήκη Σμήνους</value></data>
+  <data name="Menu_Model_AddNode" xml:space="preserve"><value>Προσθήκη Κόμβου</value></data>
+  <data name="Menu_Model_AddAlternative" xml:space="preserve"><value>Προσθήκη Εναλλακτικής</value></data>
+  <data name="Menu_Model_DeleteElement" xml:space="preserve"><value>Διαγραφή Στοιχείου</value></data>
+  <data name="Menu_Model_RenameElement" xml:space="preserve"><value>Μετονομασία Στοιχείου</value></data>
+  <data name="Menu_Model_SetGoal" xml:space="preserve"><value>Ορισμός Στόχου</value></data>
+  <data name="Menu_Model_Validate" xml:space="preserve"><value>Επαλήθευση Μοντέλου</value></data>
+  <data name="Menu_Model_Calculate" xml:space="preserve"><value>Υπολογισμός Προτεραιοτήτων</value></data>
+
+  <data name="Menu_Tools_SensitivityAnalysis" xml:space="preserve"><value>Ανάλυση Ευαισθησίας</value></data>
+  <data name="Menu_Tools_ConsistencyCheck" xml:space="preserve"><value>Έλεγχος Συμβατότητας</value></data>
+  <data name="Menu_Tools_GenerateTemplate" xml:space="preserve"><value>Δημιουργία Προτύπου Μοντέλου</value></data>
+
+  <data name="Menu_Help_Documentation" xml:space="preserve"><value>Τεκμηρίωση</value></data>
+  <data name="Menu_Help_About" xml:space="preserve"><value>Για την Εφαρμογή</value></data>
+  <data name="Menu_Help_KeyboardShortcuts" xml:space="preserve"><value>Συντομεύσεις Πληκτρολογίου</value></data>
+  <data name="Menu_Help_ReportIssue" xml:space="preserve"><value>Αναφορά Προβλήματος</value></data>
+
+  <data name="Toolbar_New" xml:space="preserve"><value>Νέο</value></data>
+  <data name="Toolbar_Open" xml:space="preserve"><value>Άνοιγμα</value></data>
+  <data name="Toolbar_Save" xml:space="preserve"><value>Αποθήκευση</value></data>
+  <data name="Toolbar_Calculate" xml:space="preserve"><value>Υπολογισμός</value></data>
+  <data name="Toolbar_Export" xml:space="preserve"><value>Εξαγωγή</value></data>
+  <data name="Toolbar_Undo" xml:space="preserve"><value>Αναίρεση</value></data>
+  <data name="Toolbar_Redo" xml:space="preserve"><value>Επανάληψη</value></data>
+
+  <data name="Status_Ready" xml:space="preserve"><value>Έτοιμο</value></data>
+  <data name="Status_Calculating" xml:space="preserve"><value>Υπολογισμός προτεραιοτήτων...</value></data>
+  <data name="Status_Saving" xml:space="preserve"><value>Αποθήκευση μοντέλου...</value></data>
+  <data name="Status_Loading" xml:space="preserve"><value>Φόρτωση μοντέλου...</value></data>
+  <data name="Status_Exporting" xml:space="preserve"><value>Εξαγωγή...</value></data>
+  <data name="Status_ModelModified" xml:space="preserve"><value>Μοντέλο τροποποιήθηκε</value></data>
+  <data name="Status_ConsistencyOK" xml:space="preserve"><value>Συμβατότητα OK</value></data>
+  <data name="Status_ConsistencyWarning" xml:space="preserve"><value>Ανάλογο συμβατότητας: {0:P2} (προειδοποίηση)</value></data>
+  <data name="Status_ConsistencyError" xml:space="preserve"><value>Ανάλογο συμβατότητας: {0:P2} (υψηλή ασυμβατότητα)</value></data>
+
+  <data name="Wizard_Title" xml:space="preserve"><value>Οδηγός Νέου Μοντέλου</value></data>
+  <data name="Wizard_Step_ModelType" xml:space="preserve"><value>Τύπος Μοντέλου</value></data>
+  <data name="Wizard_Step_BasicInfo" xml:space="preserve"><value>Βασικές Πληροφορίες</value></data>
+  <data name="Wizard_Step_Structure" xml:space="preserve"><value>Δομή</value></data>
+  <data name="Wizard_Step_Summary" xml:space="preserve"><value>Σύνοψη</value></data>
+  <data name="Wizard_ModelType_AHP" xml:space="preserve"><value>AHP - Αναλυτική Ιεραρχική Διαδικασία (Ιεραρχικό)</value></data>
+  <data name="Wizard_ModelType_ANP" xml:space="preserve"><value>ANP - Αναλυτική Δικτυακή Διαδικασία (Δικτυακό με ανατροφοδότηση)</value></data>
+  <data name="Wizard_ModelType_AHP_Desc" xml:space="preserve"><value>Δομημένη απόφαση με στόχο, κριτήρια, υποκριτήρια και εναλλακτικές. Χωρίς βρόχους ανατροφοδότησης.</value></data>
+  <data name="Wizard_ModelType_ANP_Desc" xml:space="preserve"><value>Πολύπλοκες αποφάσεις με αλληλεξαρτήσεις και ανατροφοδότηση μεταξύ κριτηρίων και εναλλακτικών.</value></data>
+  <data name="Wizard_NameLabel" xml:space="preserve"><value>Όνομα Μοντέλου:</value></data>
+  <data name="Wizard_GoalLabel" xml:space="preserve"><value>Στόχος Απόφασης:</value></data>
+  <data name="Wizard_DescriptionLabel" xml:space="preserve"><value>Περιγραφή (προαιρετική):</value></data>
+  <data name="Wizard_NamePlaceholder" xml:space="preserve"><value>Εισάγετε όνομα μοντέλου</value></data>
+  <data name="Wizard_GoalPlaceholder" xml:space="preserve"><value>Ποια απόφαση λαμβάνετε;</value></data>
+  <data name="Wizard_StructureCriteria" xml:space="preserve"><value>Αριθμός Κριτηρίων:</value></data>
+  <data name="Wizard_StructureSubCriteria" xml:space="preserve"><value>Υποκριτήρια ανά Κριτήριο:</value></data>
+  <data name="Wizard_StructureAlternatives" xml:space="preserve"><value>Αριθμός Εναλλακτικών:</value></data>
+  <data name="Wizard_CreateButton" xml:space="preserve"><value>Δημιουργία Μοντέλου</value></data>
+  <data name="Wizard_CancelButton" xml:space="preserve"><value>Ακύρωση</value></data>
+  <data name="Wizard_BackButton" xml:space="preserve"><value>Πίσω</value></data>
+  <data name="Wizard_NextButton" xml:space="preserve"><value>Επόμενο</value></data>
+
+  <data name="Explorer_Title" xml:space="preserve"><value>Εξερευνητής Μοντέλου</value></data>
+  <data name="Explorer_Goal" xml:space="preserve"><value>Στόχος</value></data>
+  <data name="Explorer_Criteria" xml:space="preserve"><value>Κριτήρια</value></data>
+  <data name="Explorer_SubCriteria" xml:space="preserve"><value>Υποκριτήρια</value></data>
+  <data name="Explorer_Alternatives" xml:space="preserve"><value>Εναλλακτικές</value></data>
+  <data name="Explorer_Clusters" xml:space="preserve"><value>Σμήνη</value></data>
+  <data name="Explorer_Nodes" xml:space="preserve"><value>Κόμβοι</value></data>
+  <data name="Explorer_NoModel" xml:space="preserve"><value>Δεν έχει φορτωθεί μοντέλο. Δημιουργήστε ή ανοίξτε ένα μοντέλο για να ξεκινήσετε.</value></data>
+  <data name="Explorer_ContextMenu_AddCriteria" xml:space="preserve"><value>Προσθήκη Κριτηρίου</value></data>
+  <data name="Explorer_ContextMenu_AddSubCriteria" xml:space="preserve"><value>Προσθήκη Υποκριτηρίου</value></data>
+  <data name="Explorer_ContextMenu_AddAlternative" xml:space="preserve"><value>Προσθήκη Εναλλακτικής</value></data>
+  <data name="Explorer_ContextMenu_AddCluster" xml:space="preserve"><value>Προσθήκη Σμήνους</value></data>
+  <data name="Explorer_ContextMenu_AddNode" xml:space="preserve"><value>Προσθήκη Κόμβου</value></data>
+  <data name="Explorer_ContextMenu_Delete" xml:space="preserve"><value>Διαγραφή</value></data>
+  <data name="Explorer_ContextMenu_Rename" xml:space="preserve"><value>Μετονομασία</value></data>
+  <data name="Explorer_ContextMenu_Compare" xml:space="preserve"><value>Σύγκριση Στοιχείων</value></data>
+
+  <data name="Matrix_Title" xml:space="preserve"><value>Μήτρα Ζυγών Συγκρίσεων</value></data>
+  <data name="Matrix_ParentElement" xml:space="preserve"><value>Σύγκριση: {0}</value></data>
+  <data name="Matrix_Instructions" xml:space="preserve"><value>Αξιολογήστε τη σχετική σημασία του στοιχείου γραμμής έναντι του στοιχείου στήλης χρησιμοποιώντας την κλίμακα Saaty (1-9).</value></data>
+  <data name="Matrix_SaatyScale" xml:space="preserve"><value>Κλίμακα Saaty: 1=Ισότιμη, 3=Μέτρια, 5=Ισχυρή, 7=Πολύ Ισχυρή, 9=Έκρυτη</value></data>
+  <data name="Matrix_Reciprocal" xml:space="preserve"><value>Οι αντιστροφές τιμές συμπληρώνονται αυτόματα.</value></data>
+  <data name="Matrix_Cell_Equal" xml:space="preserve"><value>Ισότιμη</value></data>
+  <data name="Matrix_Cell_RowBetter" xml:space="preserve"><value>Γραμμή καλύτερη</value></data>
+  <data name="Matrix_Cell_ColBetter" xml:space="preserve"><value>Στήλη καλύτερη</value></data>
+  <data name="Matrix_Validation_Complete" xml:space="preserve"><value>Μήτρα ολοκληρωμένη</value></data>
+  <data name="Matrix_Validation_Incomplete" xml:space="preserve"><value>Ατελής: {0} από {1} συγκρίσεις</value></data>
+  <data name="Matrix_ConsistencyRatio" xml:space="preserve"><value>Ανάλογο Συμβατότητας: {0:P2}</value></data>
+  <data name="Matrix_ConsistencyIndex" xml:space="preserve"><value>Δείκτης Συμβατότητας: {0:F4}</value></data>
+  <data name="Matrix_RandomIndex" xml:space="preserve"><value>Τυχαίος Δείκτης: {0:F4}</value></data>
+  <data name="Matrix_Consistency_Acceptable" xml:space="preserve"><value>Αποδεκτή (CR ≤ 0,10)</value></data>
+  <data name="Matrix_Consistency_Warning" xml:space="preserve"><value>Προειδοποίηση: CR > 0,10 - Σκεφτείτε αναθεώρηση κρίσεων</value></data>
+  <data name="Matrix_Consistency_Error" xml:space="preserve"><value>Υψηλή Ασυμβατότητα: CR > 0,20 - Οι κρίσεις μπορεί να μην είναι αξιόπιστες</value></data>
+  <data name="Matrix_AutoFill" xml:space="preserve"><value>Αυτόματη Συμπλήρωση Αντιστρόφων</value></data>
+  <data name="Matrix_Clear" xml:space="preserve"><value>Καθαρισμός Μήτρας</value></data>
+  <data name="Matrix_Save" xml:space="preserve"><value>Αποθήκευση Συγκρίσεων</value></data>
+
+  <data name="Results_Title" xml:space="preserve"><value>Αποτελέσματα Προτεραιοτήτων</value></data>
+  <data name="Results_CriteriaWeights" xml:space="preserve"><value>Βάρη Κριτηρίων</value></data>
+  <data name="Results_AlternativeWeights" xml:space="preserve"><value>Βάρη Εναλλακτικών</value></data>
+  <data name="Results_OverallRanking" xml:space="preserve"><value>Γενική Τάξη Εναλλακτικών</value></data>
+  <data name="Results_Rank" xml:space="preserve"><value>Τάξη</value></data>
+  <data name="Results_Name" xml:space="preserve"><value>Όνομα</value></data>
+  <data name="Results_Weight" xml:space="preserve"><value>Βάρος</value></data>
+  <data name="Results_Percentage" xml:space="preserve"><value>Ποσοστό</value></data>
+  <data name="Results_Consistency" xml:space="preserve"><value>Συμβατότητα</value></data>
+  <data name="Results_Converged" xml:space="preserve"><value>Συγκλήρωσε</value></data>
+  <data name="Results_NotConverged" xml:space="preserve"><value>Δεν Συγκλήρωσε</value></data>
+  <data name="Results_Details" xml:space="preserve"><value>Λεπτομέρειες</value></data>
+  <data name="Results_ExportChart" xml:space="preserve"><value>Εξαγωγή Γραφήματος</value></data>
+
+  <data name="Sensitivity_Title" xml:space="preserve"><value>Ανάλυση Ευαισθησίας</value></data>
+  <data name="Sensitivity_SelectElement" xml:space="preserve"><value>Επιλέξτε στοιχείο για ανάλυση:</value></data>
+  <data name="Sensitivity_PerturbationRange" xml:space="preserve"><value>Εύρος Περιurbάσεως: {0:P0}</value></data>
+  <data name="Sensitivity_RunButton" xml:space="preserve"><value>Εκτέλεση Ανάλυσης</value></data>
+  <data name="Sensitivity_Results" xml:space="preserve"><value>Αποτελέσματα Ανάλυσης</value></data>
+  <data name="Sensitivity_ComparisonIndex" xml:space="preserve"><value>Σύγκριση</value></data>
+  <data name="Sensitivity_OriginalWeight" xml:space="preserve"><value>Αρχικό Βάρος</value></data>
+  <data name="Sensitivity_PerturbedWeight" xml:space="preserve"><value>Περταμασμένο Βάρος</value></data>
+  <data name="Sensitivity_WeightChange" xml:space="preserve"><value>Μεταβολή Βάρους</value></data>
+  <data name="Sensitivity_RankChange" xml:space="preserve"><value>Μεταβολή Τάξης</value></data>
+  <data name="Sensitivity_NoResults" xml:space="preserve"><value>Εκτελέστε ανάλυση για να δείτε αποτελέσματα</value></data>
+
+  <data name="Dialog_ConfirmTitle" xml:space="preserve"><value>Επιβεβαίωση</value></data>
+  <data name="Dialog_ErrorTitle" xml:space="preserve"><value>Σφάλμα</value></data>
+  <data name="Dialog_WarningTitle" xml:space="preserve"><value>Προειδοποίηση</value></data>
+  <data name="Dialog_InfoTitle" xml:space="preserve"><value>Πληροφορία</value></data>
+  <data name="Dialog_DeleteElement" xml:space="preserve"><value>Είστε σίγουροι ότι θέλετε να διαγράψετε αυτό το στοιχείο; Η ενέργεια δεν μπορεί να αναιρεθεί.</value></data>
+  <data name="Dialog_DeleteModel" xml:space="preserve"><value>Είστε σίγουροι ότι θέλετε να διαγράψετε αυτό το μοντέλο; Η ενέργεια δεν μπορεί να αναιρεθεί.</value></data>
+  <data name="Dialog_UnsavedChanges" xml:space="preserve"><value>Έχετε μη αποθηκευμένες αλλαγές. Θέλετε να αποθηκεύσετε πριν κλείσετε;</value></data>
+  <data name="Dialog_OverwriteFile" xml:space="preserve"><value>Το αρχείο υπάρχει ήδη. Αντικατάσταση;</value></data>
+  <data name="Dialog_InvalidMatrix" xml:space="preserve"><value>Η μήτρα σύγκρισης είναι άκυρη. Ελέγξτε όλες τις τιμές.</value></data>
+  <data name="Dialog_CalculationError" xml:space="preserve"><value>Σφάλμα κατά τον υπολογισμό: {0}</value></data>
+  <data name="Dialog_FileNotFound" xml:space="preserve"><value>Αρχείο δεν βρέθηκε: {0}</value></data>
+  <data name="Dialog_InvalidFileFormat" xml:space="preserve"><value>Μη έγκυρη μορφή αρχείου. Δεν είναι δυνατόν να φορτωθεί το μοντέλο.</value></data>
+  <data name="Dialog_ValidationErrors" xml:space="preserve"><value>Η επαλήθευση του μοντέλου απέτυχε:</value></data>
+  <data name="Dialog_Yes" xml:space="preserve"><value>Ναι</value></data>
+  <data name="Dialog_No" xml:space="preserve"><value>Όχι</value></data>
+  <data name="Dialog_Cancel" xml:space="preserve"><value>Ακύρωση</value></data>
+  <data name="Dialog_OK" xml:space="preserve"><value>Εντάξει</value></data>
+
+  <data name="Editor_Title_Cluster" xml:space="preserve"><value>Επεξεργασία Σμήνους</value></data>
+  <data name="Editor_Title_Node" xml:space="preserve"><value>Επεξεργασία Κόμβου</value></data>
+  <data name="Editor_Title_Alternative" xml:space="preserve"><value>Επεξεργασία Εναλλακτικής</value></data>
+  <data name="Editor_NameLabel" xml:space="preserve"><value>Όνομα:</value></data>
+  <data name="Editor_DescriptionLabel" xml:space="preserve"><value>Περιγραφή:</value></data>
+  <data name="Editor_ParentLabel" xml:space="preserve"><value>Γονικός Σμήνος:</value></data>
+  <data name="Editor_SaveButton" xml:space="preserve"><value>Αποθήκευση</value></data>
+
+  <data name="Export_Title" xml:space="preserve"><value>Εξαγωγή Μοντέλου</value></data>
+  <data name="Export_FormatLabel" xml:space="preserve"><value>Μορφή:</value></data>
+  <data name="Export_Format_PDF" xml:space="preserve"><value>Αναφορά PDF</value></data>
+  <data name="Export_Format_JSON" xml:space="preserve"><value>Δεδομένα JSON</value></data>
+  <data name="Export_TemplateLabel" xml:space="preserve"><value>Πρότυπο Αναφοράς:</value></data>
+  <data name="Export_Template_Summary" xml:space="preserve"><value>Αναφορά Σύνοψης</value></data>
+  <data name="Export_Template_Detailed" xml:space="preserve"><value>Λεπτομερής Αναφορά</value></data>
+  <data name="Export_Template_Sensitivity" xml:space="preserve"><value>Αναφορά Ευαισθησίας</value></data>
+  <data name="Export_IncludeResults" xml:space="preserve"><value>Συμπερίληψη Αποτελεσμάτων Υπολογισμού</value></data>
+  <data name="Export_OutputPathLabel" xml:space="preserve"><value>Αρχείο Εξόδου:</value></data>
+  <data name="Export_BrowseButton" xml:space="preserve"><value>Αναζήτηση...</value></data>
+  <data name="Export_ExportButton" xml:space="preserve"><value>Εξαγωγή</value></data>
+  <data name="Export_Success" xml:space="preserve"><value>Η εξαγωγή ολοκληρώθηκε: {0}</value></data>
+  <data name="Export_Failed" xml:space="preserve"><value>Η εξαγωγή απέτυχε: {0}</value></data>
+
+  <data name="Import_Title" xml:space="preserve"><value>Εισαγωγή Μοντέλου</value></data>
+  <data name="Import_FileLabel" xml:space="preserve"><value>Αρχείο για Εισαγωγή:</value></data>
+  <data name="Import_BrowseButton" xml:space="preserve"><value>Αναζήτηση...</value></data>
+  <data name="Import_ImportButton" xml:space="preserve"><value>Εισαγωγή</value></data>
+  <data name="Import_Success" xml:space="preserve"><value>Το μοντέλο εισήχθη επιτυχώς</value></data>
+  <data name="Import_Failed" xml:space="preserve"><value>Η εισαγωγή απέτυχε: {0}</value></data>
+
+  <data name="Preferences_Title" xml:space="preserve"><value>Προτιμήσεις</value></data>
+  <data name="Preferences_Language" xml:space="preserve"><value>Γλώσσα:</value></data>
+  <data name="Preferences_Theme" xml:space="preserve"><value>Θέμα:</value></data>
+  <data name="Preferences_Theme_Light" xml:space="preserve"><value>Φωτεινό</value></data>
+  <data name="Preferences_Theme_Dark" xml:space="preserve"><value>Σκούρο</value></data>
+  <data name="Preferences_Theme_System" xml:space="preserve"><value>Προεπιλογή Συστήματος</value></data>
+  <data name="Preferences_AutoSave" xml:space="preserve"><value>Διάστημα Αυτόματης Αποθήκευσης (λεπτά):</value></data>
+  <data name="Preferences_DefaultModelType" xml:space="preserve"><value>Προεπιλεγμένος Τύπος Μοντέλου:</value></data>
+  <data name="Preferences_ConsistencyThreshold" xml:space="preserve"><value>Όριο Προειδοποίησης Συμβατότητας:</value></data>
+  <data name="Preferences_ApplyButton" xml:space="preserve"><value>Εφαρμογή</value></data>
+  <data name="Preferences_ResetButton" xml:space="preserve"><value>Επαναφορά Προεπιλογών</value></data>
+
+  <data name="About_Title" xml:space="preserve"><value>Για την Ανάλυση Αποφάσεων AHP/ANP</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Έκδοση {0}</value></data>
+  <data name="About_Description" xml:space="preserve"><value>Διαπλατφορμική εφαρμογή ανάλυσης αποφάσεων που υλοποιεί AHP και ANP.</value></data>
+  <data name="About_License" xml:space="preserve"><value>Άδεια PolyForm Noncommercial 1.0.0</value></data>
+  <data name="About_Authors" xml:space="preserve"><value>Αναπτύχθηκε από την Ομάδα AHP</value></data>
+  <data name="About_Website" xml:space="preserve"><value>Ιστότοπος</value></data>
+  <data name="About_CloseButton" xml:space="preserve"><value>Κλείσιμο</value></data>
+
+  <data name="Validation_MissingName" xml:space="preserve"><value>Απαιτείται όνομα μοντέλου</value></data>
+  <data name="Validation_MissingGoal" xml:space="preserve"><value>Απαιτείται στόχος απόφασης</value></data>
+  <data name="Validation_NoCriteria" xml:space="preserve"><value>Απαιτείται τουλάχιστον ένα κριτήριο</value></data>
+  <data name="Validation_NoAlternatives" xml:space="preserve"><value>Απαιτείται τουλάχιστον μια εναλλακτική</value></data>
+  <data name="Validation_IncompleteMatrix" xml:space="preserve"><value>Η μήτρα σύγκρισης για {0} είναι ατελής</value></data>
+  <data name="Validation_InvalidComparison" xml:space="preserve"><value>Μη έγκυρη τιμή σύγκρισης στη θέση ({0}, {1})</value></data>
+  <data name="Validation_DuplicateName" xml:space="preserve"><value>Υπάρχει ήδη στοιχείο με αυτό το όνομα</value></data>
+  <data name="Validation_MinClustersANP" xml:space="preserve"><value>Το μοντέλο ANP απαιτεί τουλάχιστον δύο σμήνη</value></data>
+
+  <data name="Shortcut_NewModel" xml:space="preserve"><value>Ctrl+N</value></data>
+  <data name="Shortcut_Open" xml:space="preserve"><value>Ctrl+O</value></data>
+  <data name="Shortcut_Save" xml:space="preserve"><value>Ctrl+S</value></data>
+  <data name="Shortcut_SaveAs" xml:space="preserve"><value>Ctrl+Shift+S</value></data>
+  <data name="Shortcut_Calculate" xml:space="preserve"><value>F5</value></data>
+  <data name="Shortcut_Undo" xml:space="preserve"><value>Ctrl+Z</value></data>
+  <data name="Shortcut_Redo" xml:space="preserve"><value>Ctrl+Y</value></data>
+  <data name="Shortcut_Export" xml:space="preserve"><value>Ctrl+E</value></data>
+  <data name="Shortcut_Preferences" xml:space="preserve"><value>Ctrl+,</value></data>
+  <data name="Shortcut_FullScreen" xml:space="preserve"><value>F11</value></data>
+  <data name="Shortcut_ZoomIn" xml:space="preserve"><value>Ctrl++</value></data>
+  <data name="Shortcut_ZoomOut" xml:space="preserve"><value>Ctrl+-</value></data>
+</root>

@@ -1,0 +1,739 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  
+  <!-- Application -->
+  <data name="AppTitle" xml:space="preserve">
+    <value>AHP/ANP Decision Analysis</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>Analytic Hierarchy Process &amp; Analytic Network Process Decision Support</value>
+  </data>
+  <data name="AppVersion" xml:space="preserve">
+    <value>Version {0}</value>
+  </data>
+
+  <!-- Main Menu -->
+  <data name="Menu_File" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="Menu_Edit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="Menu_View" xml:space="preserve">
+    <value>View</value>
+  </data>
+  <data name="Menu_Model" xml:space="preserve">
+    <value>Model</value>
+  </data>
+  <data name="Menu_Tools" xml:space="preserve">
+    <value>Tools</value>
+  </data>
+  <data name="Menu_Help" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="Menu_Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+
+  <!-- File Menu -->
+  <data name="Menu_File_NewModel" xml:space="preserve">
+    <value>New Model</value>
+  </data>
+  <data name="Menu_File_NewModel_AHP" xml:space="preserve">
+    <value>AHP (Hierarchical)</value>
+  </data>
+  <data name="Menu_File_NewModel_ANP" xml:space="preserve">
+    <value>ANP (Network)</value>
+  </data>
+  <data name="Menu_File_Open" xml:space="preserve">
+    <value>Open...</value>
+  </data>
+  <data name="Menu_File_Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Menu_File_SaveAs" xml:space="preserve">
+    <value>Save As...</value>
+  </data>
+  <data name="Menu_File_Import" xml:space="preserve">
+    <value>Import...</value>
+  </data>
+  <data name="Menu_File_Export" xml:space="preserve">
+    <value>Export...</value>
+  </data>
+  <data name="Menu_File_Export_PDF" xml:space="preserve">
+    <value>Export to PDF</value>
+  </data>
+  <data name="Menu_File_Export_JSON" xml:space="preserve">
+    <value>Export to JSON</value>
+  </data>
+  <data name="Menu_File_RecentFiles" xml:space="preserve">
+    <value>Recent Files</value>
+  </data>
+  <data name="Menu_File_Exit" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+
+  <!-- Edit Menu -->
+  <data name="Menu_Edit_Undo" xml:space="preserve">
+    <value>Undo</value>
+  </data>
+  <data name="Menu_Edit_Redo" xml:space="preserve">
+    <value>Redo</value>
+  </data>
+  <data name="Menu_Edit_Copy" xml:space="preserve">
+    <value>Copy</value>
+  </data>
+  <data name="Menu_Edit_Paste" xml:space="preserve">
+    <value>Paste</value>
+  </data>
+  <data name="Menu_Edit_Preferences" xml:space="preserve">
+    <value>Preferences...</value>
+  </data>
+
+  <!-- View Menu -->
+  <data name="Menu_View_ZoomIn" xml:space="preserve">
+    <value>Zoom In</value>
+  </data>
+  <data name="Menu_View_ZoomOut" xml:space="preserve">
+    <value>Zoom Out</value>
+  </data>
+  <data name="Menu_View_ResetZoom" xml:space="preserve">
+    <value>Reset Zoom</value>
+  </data>
+  <data name="Menu_View_ToggleTheme" xml:space="preserve">
+    <value>Toggle Dark/Light Theme</value>
+  </data>
+  <data name="Menu_View_ShowResults" xml:space="preserve">
+    <value>Show Results Panel</value>
+  </data>
+  <data name="Menu_View_ShowSensitivity" xml:space="preserve">
+    <value>Show Sensitivity Panel</value>
+  </data>
+
+  <!-- Model Menu -->
+  <data name="Menu_Model_AddCluster" xml:space="preserve">
+    <value>Add Cluster</value>
+  </data>
+  <data name="Menu_Model_AddNode" xml:space="preserve">
+    <value>Add Node</value>
+  </data>
+  <data name="Menu_Model_AddAlternative" xml:space="preserve">
+    <value>Add Alternative</value>
+  </data>
+  <data name="Menu_Model_DeleteElement" xml:space="preserve">
+    <value>Delete Element</value>
+  </data>
+  <data name="Menu_Model_RenameElement" xml:space="preserve">
+    <value>Rename Element</value>
+  </data>
+  <data name="Menu_Model_SetGoal" xml:space="preserve">
+    <value>Set Goal</value>
+  </data>
+  <data name="Menu_Model_Validate" xml:space="preserve">
+    <value>Validate Model</value>
+  </data>
+  <data name="Menu_Model_Calculate" xml:space="preserve">
+    <value>Calculate Priorities</value>
+  </data>
+
+  <!-- Tools Menu -->
+  <data name="Menu_Tools_SensitivityAnalysis" xml:space="preserve">
+    <value>Sensitivity Analysis</value>
+  </data>
+  <data name="Menu_Tools_ConsistencyCheck" xml:space="preserve">
+    <value>Consistency Check</value>
+  </data>
+  <data name="Menu_Tools_GenerateTemplate" xml:space="preserve">
+    <value>Generate Model Template</value>
+  </data>
+
+  <!-- Help Menu -->
+  <data name="Menu_Help_Documentation" xml:space="preserve">
+    <value>Documentation</value>
+  </data>
+  <data name="Menu_Help_About" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="Menu_Help_KeyboardShortcuts" xml:space="preserve">
+    <value>Keyboard Shortcuts</value>
+  </data>
+  <data name="Menu_Help_ReportIssue" xml:space="preserve">
+    <value>Report Issue</value>
+  </data>
+
+  <!-- Toolbar -->
+  <data name="Toolbar_New" xml:space="preserve">
+    <value>New Model</value>
+  </data>
+  <data name="Toolbar_Open" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="Toolbar_Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Toolbar_Calculate" xml:space="preserve">
+    <value>Calculate</value>
+  </data>
+  <data name="Toolbar_Export" xml:space="preserve">
+    <value>Export</value>
+  </data>
+  <data name="Toolbar_Undo" xml:space="preserve">
+    <value>Undo</value>
+  </data>
+  <data name="Toolbar_Redo" xml:space="preserve">
+    <value>Redo</value>
+  </data>
+
+  <!-- Status Bar -->
+  <data name="Status_Ready" xml:space="preserve">
+    <value>Ready</value>
+  </data>
+  <data name="Status_Calculating" xml:space="preserve">
+    <value>Calculating priorities...</value>
+  </data>
+  <data name="Status_Saving" xml:space="preserve">
+    <value>Saving model...</value>
+  </data>
+  <data name="Status_Loading" xml:space="preserve">
+    <value>Loading model...</value>
+  </data>
+  <data name="Status_Exporting" xml:space="preserve">
+    <value>Exporting...</value>
+  </data>
+  <data name="Status_ModelModified" xml:space="preserve">
+    <value>Model modified</value>
+  </data>
+  <data name="Status_ConsistencyOK" xml:space="preserve">
+    <value>Consistency OK</value>
+  </data>
+  <data name="Status_ConsistencyWarning" xml:space="preserve">
+    <value>Consistency ratio: {0:P2} (warning)</value>
+  </data>
+  <data name="Status_ConsistencyError" xml:space="preserve">
+    <value>Consistency ratio: {0:P2} (high inconsistency)</value>
+  </data>
+
+  <!-- Model Wizard -->
+  <data name="Wizard_Title" xml:space="preserve">
+    <value>New Model Wizard</value>
+  </data>
+  <data name="Wizard_Step_ModelType" xml:space="preserve">
+    <value>Model Type</value>
+  </data>
+  <data name="Wizard_Step_BasicInfo" xml:space="preserve">
+    <value>Basic Information</value>
+  </data>
+  <data name="Wizard_Step_Structure" xml:space="preserve">
+    <value>Structure</value>
+  </data>
+  <data name="Wizard_Step_Summary" xml:space="preserve">
+    <value>Summary</value>
+  </data>
+  <data name="Wizard_ModelType_AHP" xml:space="preserve">
+    <value>AHP - Analytic Hierarchy Process (Hierarchical)</value>
+  </data>
+  <data name="Wizard_ModelType_ANP" xml:space="preserve">
+    <value>ANP - Analytic Network Process (Network with feedback)</value>
+  </data>
+  <data name="Wizard_ModelType_AHP_Desc" xml:space="preserve">
+    <value>Structured decision with goal, criteria, sub-criteria, and alternatives. No feedback loops.</value>
+  </data>
+  <data name="Wizard_ModelType_ANP_Desc" xml:space="preserve">
+    <value>Complex decisions with interdependencies and feedback between criteria and alternatives.</value>
+  </data>
+  <data name="Wizard_NameLabel" xml:space="preserve">
+    <value>Model Name:</value>
+  </data>
+  <data name="Wizard_GoalLabel" xml:space="preserve">
+    <value>Decision Goal:</value>
+  </data>
+  <data name="Wizard_DescriptionLabel" xml:space="preserve">
+    <value>Description (optional):</value>
+  </data>
+  <data name="Wizard_NamePlaceholder" xml:space="preserve">
+    <value>Enter model name</value>
+  </data>
+  <data name="Wizard_GoalPlaceholder" xml:space="preserve">
+    <value>What decision are you making?</value>
+  </data>
+  <data name="Wizard_StructureCriteria" xml:space="preserve">
+    <value>Number of Criteria:</value>
+  </data>
+  <data name="Wizard_StructureSubCriteria" xml:space="preserve">
+    <value>Sub-criteria per Criterion:</value>
+  </data>
+  <data name="Wizard_StructureAlternatives" xml:space="preserve">
+    <value>Number of Alternatives:</value>
+  </data>
+  <data name="Wizard_CreateButton" xml:space="preserve">
+    <value>Create Model</value>
+  </data>
+  <data name="Wizard_CancelButton" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Wizard_BackButton" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="Wizard_NextButton" xml:space="preserve">
+    <value>Next</value>
+  </data>
+
+  <!-- Model Explorer -->
+  <data name="Explorer_Title" xml:space="preserve">
+    <value>Model Explorer</value>
+  </data>
+  <data name="Explorer_Goal" xml:space="preserve">
+    <value>Goal</value>
+  </data>
+  <data name="Explorer_Criteria" xml:space="preserve">
+    <value>Criteria</value>
+  </data>
+  <data name="Explorer_SubCriteria" xml:space="preserve">
+    <value>Sub-Criteria</value>
+  </data>
+  <data name="Explorer_Alternatives" xml:space="preserve">
+    <value>Alternatives</value>
+  </data>
+  <data name="Explorer_Clusters" xml:space="preserve">
+    <value>Clusters</value>
+  </data>
+  <data name="Explorer_Nodes" xml:space="preserve">
+    <value>Nodes</value>
+  </data>
+  <data name="Explorer_NoModel" xml:space="preserve">
+    <value>No model loaded. Create or open a model to begin.</value>
+  </data>
+  <data name="Explorer_ContextMenu_AddCriteria" xml:space="preserve">
+    <value>Add Criterion</value>
+  </data>
+  <data name="Explorer_ContextMenu_AddSubCriteria" xml:space="preserve">
+    <value>Add Sub-Criterion</value>
+  </data>
+  <data name="Explorer_ContextMenu_AddAlternative" xml:space="preserve">
+    <value>Add Alternative</value>
+  </data>
+  <data name="Explorer_ContextMenu_AddCluster" xml:space="preserve">
+    <value>Add Cluster</value>
+  </data>
+  <data name="Explorer_ContextMenu_AddNode" xml:space="preserve">
+    <value>Add Node</value>
+  </data>
+  <data name="Explorer_ContextMenu_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Explorer_ContextMenu_Rename" xml:space="preserve">
+    <value>Rename</value>
+  </data>
+  <data name="Explorer_ContextMenu_Compare" xml:space="preserve">
+    <value>Compare Elements</value>
+  </data>
+
+  <!-- Comparison Matrix -->
+  <data name="Matrix_Title" xml:space="preserve">
+    <value>Pairwise Comparison Matrix</value>
+  </data>
+  <data name="Matrix_ParentElement" xml:space="preserve">
+    <value>Comparing: {0}</value>
+  </data>
+  <data name="Matrix_Instructions" xml:space="preserve">
+    <value>Rate the relative importance of row element over column element using the Saaty scale (1-9).</value>
+  </data>
+  <data name="Matrix_SaatyScale" xml:space="preserve">
+    <value>Saaty Scale: 1=Equal, 3=Moderate, 5=Strong, 7=Very Strong, 9=Extreme</value>
+  </data>
+  <data name="Matrix_Reciprocal" xml:space="preserve">
+    <value>Reciprocal values are filled automatically.</value>
+  </data>
+  <data name="Matrix_Cell_Equal" xml:space="preserve">
+    <value>Equal</value>
+  </data>
+  <data name="Matrix_Cell_RowBetter" xml:space="preserve">
+    <value>Row is better</value>
+  </data>
+  <data name="Matrix_Cell_ColBetter" xml:space="preserve">
+    <value>Column is better</value>
+  </data>
+  <data name="Matrix_Validation_Complete" xml:space="preserve">
+    <value>Matrix is complete</value>
+  </data>
+  <data name="Matrix_Validation_Incomplete" xml:space="preserve">
+    <value>Incomplete: {0} of {1} comparisons</value>
+  </data>
+  <data name="Matrix_ConsistencyRatio" xml:space="preserve">
+    <value>Consistency Ratio: {0:P2}</value>
+  </data>
+  <data name="Matrix_ConsistencyIndex" xml:space="preserve">
+    <value>Consistency Index: {0:F4}</value>
+  </data>
+  <data name="Matrix_RandomIndex" xml:space="preserve">
+    <value>Random Index: {0:F4}</value>
+  </data>
+  <data name="Matrix_Consistency_Acceptable" xml:space="preserve">
+    <value>Acceptable (CR ≤ 0.10)</value>
+  </data>
+  <data name="Matrix_Consistency_Warning" xml:space="preserve">
+    <value>Warning: CR > 0.10 - Consider revising judgments</value>
+  </data>
+  <data name="Matrix_Consistency_Error" xml:space="preserve">
+    <value>High Inconsistency: CR > 0.20 - Judgments may be unreliable</value>
+  </data>
+  <data name="Matrix_AutoFill" xml:space="preserve">
+    <value>Auto-fill Reciprocals</value>
+  </data>
+  <data name="Matrix_Clear" xml:space="preserve">
+    <value>Clear Matrix</value>
+  </data>
+  <data name="Matrix_Save" xml:space="preserve">
+    <value>Save Comparisons</value>
+  </data>
+
+  <!-- Results Panel -->
+  <data name="Results_Title" xml:space="preserve">
+    <value>Priority Results</value>
+  </data>
+  <data name="Results_CriteriaWeights" xml:space="preserve">
+    <value>Criteria Weights</value>
+  </data>
+  <data name="Results_AlternativeWeights" xml:space="preserve">
+    <value>Alternative Weights</value>
+  </data>
+  <data name="Results_OverallRanking" xml:space="preserve">
+    <value>Overall Alternative Ranking</value>
+  </data>
+  <data name="Results_Rank" xml:space="preserve">
+    <value>Rank</value>
+  </data>
+  <data name="Results_Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Results_Weight" xml:space="preserve">
+    <value>Weight</value>
+  </data>
+  <data name="Results_Percentage" xml:space="preserve">
+    <value>Percentage</value>
+  </data>
+  <data name="Results_Consistency" xml:space="preserve">
+    <value>Consistency</value>
+  </data>
+  <data name="Results_Converged" xml:space="preserve">
+    <value>Converged</value>
+  </data>
+  <data name="Results_NotConverged" xml:space="preserve">
+    <value>Not Converged</value>
+  </data>
+  <data name="Results_Details" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="Results_ExportChart" xml:space="preserve">
+    <value>Export Chart</value>
+  </data>
+
+  <!-- Sensitivity Panel -->
+  <data name="Sensitivity_Title" xml:space="preserve">
+    <value>Sensitivity Analysis</value>
+  </data>
+  <data name="Sensitivity_SelectElement" xml:space="preserve">
+    <value>Select element to analyze:</value>
+  </data>
+  <data name="Sensitivity_PerturbationRange" xml:space="preserve">
+    <value>Perturbation Range: {0:P0}</value>
+  </data>
+  <data name="Sensitivity_RunButton" xml:space="preserve">
+    <value>Run Analysis</value>
+  </data>
+  <data name="Sensitivity_Results" xml:space="preserve">
+    <value>Analysis Results</value>
+  </data>
+  <data name="Sensitivity_ComparisonIndex" xml:space="preserve">
+    <value>Comparison</value>
+  </data>
+  <data name="Sensitivity_OriginalWeight" xml:space="preserve">
+    <value>Original Weight</value>
+  </data>
+  <data name="Sensitivity_PerturbedWeight" xml:space="preserve">
+    <value>Perturbed Weight</value>
+  </data>
+  <data name="Sensitivity_WeightChange" xml:space="preserve">
+    <value>Weight Change</value>
+  </data>
+  <data name="Sensitivity_RankChange" xml:space="preserve">
+    <value>Rank Change</value>
+  </data>
+  <data name="Sensitivity_NoResults" xml:space="preserve">
+    <value>Run analysis to see results</value>
+  </data>
+
+  <!-- Dialogs -->
+  <data name="Dialog_ConfirmTitle" xml:space="preserve">
+    <value>Confirm</value>
+  </data>
+  <data name="Dialog_ErrorTitle" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="Dialog_WarningTitle" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="Dialog_InfoTitle" xml:space="preserve">
+    <value>Information</value>
+  </data>
+  <data name="Dialog_DeleteElement" xml:space="preserve">
+    <value>Are you sure you want to delete this element? This action cannot be undone.</value>
+  </data>
+  <data name="Dialog_DeleteModel" xml:space="preserve">
+    <value>Are you sure you want to delete this model? This action cannot be undone.</value>
+  </data>
+  <data name="Dialog_UnsavedChanges" xml:space="preserve">
+    <value>You have unsaved changes. Do you want to save before closing?</value>
+  </data>
+  <data name="Dialog_OverwriteFile" xml:space="preserve">
+    <value>File already exists. Overwrite?</value>
+  </data>
+  <data name="Dialog_InvalidMatrix" xml:space="preserve">
+    <value>The comparison matrix is invalid. Please check all values.</value>
+  </data>
+  <data name="Dialog_CalculationError" xml:space="preserve">
+    <value>Error during calculation: {0}</value>
+  </data>
+  <data name="Dialog_FileNotFound" xml:space="preserve">
+    <value>File not found: {0}</value>
+  </data>
+  <data name="Dialog_InvalidFileFormat" xml:space="preserve">
+    <value>Invalid file format. Could not load model.</value>
+  </data>
+  <data name="Dialog_ValidationErrors" xml:space="preserve">
+    <value>Model validation failed:</value>
+  </data>
+  <data name="Dialog_Yes" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="Dialog_No" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="Dialog_Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Dialog_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+
+  <!-- Element Editor -->
+  <data name="Editor_Title_Cluster" xml:space="preserve">
+    <value>Edit Cluster</value>
+  </data>
+  <data name="Editor_Title_Node" xml:space="preserve">
+    <value>Edit Node</value>
+  </data>
+  <data name="Editor_Title_Alternative" xml:space="preserve">
+    <value>Edit Alternative</value>
+  </data>
+  <data name="Editor_NameLabel" xml:space="preserve">
+    <value>Name:</value>
+  </data>
+  <data name="Editor_DescriptionLabel" xml:space="preserve">
+    <value>Description:</value>
+  </data>
+  <data name="Editor_ParentLabel" xml:space="preserve">
+    <value>Parent Cluster:</value>
+  </data>
+  <data name="Editor_SaveButton" xml:space="preserve">
+    <value>Save</value>
+  </data>
+
+  <!-- Export Dialog -->
+  <data name="Export_Title" xml:space="preserve">
+    <value>Export Model</value>
+  </data>
+  <data name="Export_FormatLabel" xml:space="preserve">
+    <value>Format:</value>
+  </data>
+  <data name="Export_Format_PDF" xml:space="preserve">
+    <value>PDF Report</value>
+  </data>
+  <data name="Export_Format_JSON" xml:space="preserve">
+    <value>JSON Data</value>
+  </data>
+  <data name="Export_TemplateLabel" xml:space="preserve">
+    <value>Report Template:</value>
+  </data>
+  <data name="Export_Template_Summary" xml:space="preserve">
+    <value>Summary Report</value>
+  </data>
+  <data name="Export_Template_Detailed" xml:space="preserve">
+    <value>Detailed Report</value>
+  </data>
+  <data name="Export_Template_Sensitivity" xml:space="preserve">
+    <value>Sensitivity Report</value>
+  </data>
+  <data name="Export_IncludeResults" xml:space="preserve">
+    <value>Include Calculation Results</value>
+  </data>
+  <data name="Export_OutputPathLabel" xml:space="preserve">
+    <value>Output File:</value>
+  </data>
+  <data name="Export_BrowseButton" xml:space="preserve">
+    <value>Browse...</value>
+  </data>
+  <data name="Export_ExportButton" xml:space="preserve">
+    <value>Export</value>
+  </data>
+  <data name="Export_Success" xml:space="preserve">
+    <value>Export completed successfully: {0}</value>
+  </data>
+  <data name="Export_Failed" xml:space="preserve">
+    <value>Export failed: {0}</value>
+  </data>
+
+  <!-- Import Dialog -->
+  <data name="Import_Title" xml:space="preserve">
+    <value>Import Model</value>
+  </data>
+  <data name="Import_FileLabel" xml:space="preserve">
+    <value>File to Import:</value>
+  </data>
+  <data name="Import_BrowseButton" xml:space="preserve">
+    <value>Browse...</value>
+  </data>
+  <data name="Import_ImportButton" xml:space="preserve">
+    <value>Import</value>
+  </data>
+  <data name="Import_Success" xml:space="preserve">
+    <value>Model imported successfully</value>
+  </data>
+  <data name="Import_Failed" xml:space="preserve">
+    <value>Import failed: {0}</value>
+  </data>
+
+  <!-- Preferences -->
+  <data name="Preferences_Title" xml:space="preserve">
+    <value>Preferences</value>
+  </data>
+  <data name="Preferences_Language" xml:space="preserve">
+    <value>Language:</value>
+  </data>
+  <data name="Preferences_Theme" xml:space="preserve">
+    <value>Theme:</value>
+  </data>
+  <data name="Preferences_Theme_Light" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="Preferences_Theme_Dark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="Preferences_Theme_System" xml:space="preserve">
+    <value>System Default</value>
+  </data>
+  <data name="Preferences_AutoSave" xml:space="preserve">
+    <value>Auto-save interval (minutes):</value>
+  </data>
+  <data name="Preferences_DefaultModelType" xml:space="preserve">
+    <value>Default Model Type:</value>
+  </data>
+  <data name="Preferences_ConsistencyThreshold" xml:space="preserve">
+    <value>Consistency Warning Threshold:</value>
+  </data>
+  <data name="Preferences_ApplyButton" xml:space="preserve">
+    <value>Apply</value>
+  </data>
+  <data name="Preferences_ResetButton" xml:space="preserve">
+    <value>Reset to Defaults</value>
+  </data>
+
+  <!-- About Dialog -->
+  <data name="About_Title" xml:space="preserve">
+    <value>About AHP/ANP Decision Analysis</value>
+  </data>
+  <data name="About_Version" xml:space="preserve">
+    <value>Version {0}</value>
+  </data>
+  <data name="About_Description" xml:space="preserve">
+    <value>A cross-platform decision analysis application implementing the Analytic Hierarchy Process (AHP) and Analytic Network Process (ANP).</value>
+  </data>
+  <data name="About_License" xml:space="preserve">
+    <value>Licensed under PolyForm Noncommercial 1.0.0</value>
+  </data>
+  <data name="About_Authors" xml:space="preserve">
+    <value>Developed by AHP Team</value>
+  </data>
+  <data name="About_Website" xml:space="preserve">
+    <value>Website</value>
+  </data>
+  <data name="About_CloseButton" xml:space="preserve">
+    <value>Close</value>
+  </data>
+
+  <!-- Validation Messages -->
+  <data name="Validation_MissingName" xml:space="preserve">
+    <value>Model name is required</value>
+  </data>
+  <data name="Validation_MissingGoal" xml:space="preserve">
+    <value>Decision goal is required</value>
+  </data>
+  <data name="Validation_NoCriteria" xml:space="preserve">
+    <value>At least one criterion is required</value>
+  </data>
+  <data name="Validation_NoAlternatives" xml:space="preserve">
+    <value>At least one alternative is required</value>
+  </data>
+  <data name="Validation_IncompleteMatrix" xml:space="preserve">
+    <value>Comparison matrix for {0} is incomplete</value>
+  </data>
+  <data name="Validation_InvalidComparison" xml:space="preserve">
+    <value>Invalid comparison value at ({0}, {1})</value>
+  </data>
+  <data name="Validation_DuplicateName" xml:space="preserve">
+    <value>An element with this name already exists</value>
+  </data>
+  <data name="Validation_MinClustersANP" xml:space="preserve">
+    <value>ANP model requires at least two clusters</value>
+  </data>
+
+  <!-- Keyboard Shortcuts -->
+  <data name="Shortcut_NewModel" xml:space="preserve">
+    <value>Ctrl+N</value>
+  </data>
+  <data name="Shortcut_Open" xml:space="preserve">
+    <value>Ctrl+O</value>
+  </data>
+  <data name="Shortcut_Save" xml:space="preserve">
+    <value>Ctrl+S</value>
+  </data>
+  <data name="Shortcut_SaveAs" xml:space="preserve">
+    <value>Ctrl+Shift+S</value>
+  </data>
+  <data name="Shortcut_Calculate" xml:space="preserve">
+    <value>F5</value>
+  </data>
+  <data name="Shortcut_Undo" xml:space="preserve">
+    <value>Ctrl+Z</value>
+  </data>
+  <data name="Shortcut_Redo" xml:space="preserve">
+    <value>Ctrl+Y</value>
+  </data>
+  <data name="Shortcut_Export" xml:space="preserve">
+    <value>Ctrl+E</value>
+  </data>
+  <data name="Shortcut_Preferences" xml:space="preserve">
+    <value>Ctrl+,</value>
+  </data>
+  <data name="Shortcut_FullScreen" xml:space="preserve">
+    <value>F11</value>
+  </data>
+  <data name="Shortcut_ZoomIn" xml:space="preserve">
+    <value>Ctrl++</value>
+  </data>
+  <data name="Shortcut_ZoomOut" xml:space="preserve">
+    <value>Ctrl+-</value>
+  </data>
+</root>

@@ -1,0 +1,169 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:AHP.Presentation.ViewModels"
+             xmlns:conv="using:AHP.Presentation.Converters"
+             mc:Ignorable="d"
+             x:Class="AHP.Presentation.Views.ResultsView"
+             x:DataType="vm:ResultsViewModel"
+             x:CompileBindings="True">
+
+  <Design.DataContext>
+    <vm:ResultsViewModel />
+  </Design.DataContext>
+
+  <UserControl.Resources>
+    <conv:ConsistencyColorConverter x:Key="ConsistencyColorConverter" />
+  </UserControl.Resources>
+
+  <Border Classes="results-view" Padding="20">
+    <StackPanel Spacing="20">
+      <!-- Header -->
+      <StackPanel Spacing="5">
+        <TextBlock Text="{Binding Model.Name, StringFormat='Results: {0}'}" FontSize="24" FontWeight="Bold" />
+        <TextBlock Text="{Binding Model.Goal}" TextWrapping="Wrap" Foreground="Gray" FontSize="14" />
+      </StackPanel>
+
+      <!-- Overall Consistency -->
+      <Border BorderBrush="Gray" BorderThickness="1" CornerRadius="4" Padding="15" Background="#F5F5F5" IsVisible="{Binding HasResults}">
+        <StackPanel Orientation="Horizontal" Spacing="20">
+          <StackPanel Spacing="5">
+            <TextBlock Text="Overall Consistency" FontWeight="Bold" FontSize="14" />
+            <StackPanel Orientation="Horizontal" Spacing="10">
+              <TextBlock Text="CR:" FontWeight="Bold" />
+              <TextBlock Text="{Binding OverallConsistencyRatio, StringFormat='{}{0:P2}'}" FontWeight="Bold" FontSize="16" 
+                         Foreground="{Binding OverallConsistencyRatio, Converter={StaticResource ConsistencyColorConverter}}" />
+              <TextBlock Text="CI:" FontWeight="Bold" />
+              <TextBlock Text="{Binding OverallConsistencyIndex, StringFormat='{}{0:F4}'}" />
+              <TextBlock Text="RI:" FontWeight="Bold" />
+              <TextBlock Text="{Binding OverallRandomIndex, StringFormat='{}{0:F4}'}" />
+            </StackPanel>
+          </StackPanel>
+          <Border Padding="10,5" CornerRadius="4" Background="{Binding OverallConsistencyRatio, Converter={StaticResource ConsistencyColorConverter}}">
+            <TextBlock Text="{Binding OverallConsistencyStatus}" Foreground="White" FontWeight="Bold" FontSize="14" />
+          </Border>
+        </StackPanel>
+      </Border>
+
+      <!-- Criteria Weights -->
+      <StackPanel Spacing="10" IsVisible="{Binding CriteriaWeights.Count, Converter={x:Static conv:IntGreaterThanZeroConverter.Instance}}">
+        <TextBlock Text="Criteria Weights" FontSize="18" FontWeight="Bold" />
+        
+        <Border BorderBrush="Gray" BorderThickness="1" CornerRadius="4">
+          <Grid ColumnDefinitions="Auto, *, Auto, Auto">
+            <!-- Header -->
+            <Border Grid.Column="0" Background="#E0E0E0" BorderBrush="Gray" BorderThickness="0,0,1,1" Padding="10">
+              <TextBlock Text="Criterion" FontWeight="Bold" />
+            </Border>
+            <Border Grid.Column="1" Background="#E0E0E0" BorderBrush="Gray" BorderThickness="0,0,1,1" Padding="10">
+              <TextBlock Text="Description" FontWeight="Bold" />
+            </Border>
+            <Border Grid.Column="2" Background="#E0E0E0" BorderBrush="Gray" BorderThickness="0,0,1,1" Padding="10">
+              <TextBlock Text="Weight" FontWeight="Bold" HorizontalAlignment="Center" />
+            </Border>
+            <Border Grid.Column="3" Background="#E0E0E0" BorderBrush="Gray" BorderThickness="0,0,0,1" Padding="10">
+              <TextBlock Text="Rank" FontWeight="Bold" HorizontalAlignment="Center" />
+            </Border>
+          </Grid>
+        </Border>
+        
+        <ItemsControl ItemsSource="{Binding CriteriaWeights}">
+          <ItemsControl.ItemTemplate>
+            <DataTemplate>
+              <Grid ColumnDefinitions="Auto, *, Auto, Auto">
+                <Border Grid.Column="0" BorderBrush="Gray" BorderThickness="0,0,1,0" Padding="10" MinWidth="150">
+                  <TextBlock Text="{Binding Name}" FontWeight="Bold" />
+                </Border>
+                <Border Grid.Column="1" BorderBrush="Gray" BorderThickness="0,0,1,0" Padding="10">
+                  <TextBlock Text="{Binding Description}" TextWrapping="Wrap" Foreground="Gray" />
+                </Border>
+                <Border Grid.Column="2" BorderBrush="Gray" BorderThickness="0,0,1,0" Padding="10" MinWidth="80">
+                  <TextBlock Text="{Binding Weight, StringFormat='{}{0:P2}'}" HorizontalAlignment="Center" FontWeight="Bold" />
+                </Border>
+                <Border Grid.Column="3" BorderBrush="Gray" BorderThickness="0,0,0,0" Padding="10" MinWidth="60">
+                  <TextBlock Text="{Binding Rank}" HorizontalAlignment="Center" FontWeight="Bold" Foreground="#1976D2" />
+                </Border>
+              </Grid>
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+      </StackPanel>
+
+      <!-- Alternative Weights -->
+      <StackPanel Spacing="10" IsVisible="{Binding AlternativeWeights.Count, Converter={x:Static conv:IntGreaterThanZeroConverter.Instance}}">
+        <TextBlock Text="Alternative Rankings" FontSize="18" FontWeight="Bold" />
+        
+        <Border BorderBrush="Gray" BorderThickness="1" CornerRadius="4">
+          <Grid ColumnDefinitions="Auto, *, Auto, Auto">
+            <!-- Header -->
+            <Border Grid.Column="0" Background="#E0E0E0" BorderBrush="Gray" BorderThickness="0,0,1,1" Padding="10">
+              <TextBlock Text="Alternative" FontWeight="Bold" />
+            </Border>
+            <Border Grid.Column="1" Background="#E0E0E0" BorderBrush="Gray" BorderThickness="0,0,1,1" Padding="10">
+              <TextBlock Text="Description" FontWeight="Bold" />
+            </Border>
+            <Border Grid.Column="2" Background="#E0E0E0" BorderBrush="Gray" BorderThickness="0,0,1,1" Padding="10">
+              <TextBlock Text="Global Weight" FontWeight="Bold" HorizontalAlignment="Center" />
+            </Border>
+            <Border Grid.Column="3" Background="#E0E0E0" BorderBrush="Gray" BorderThickness="0,0,0,1" Padding="10">
+              <TextBlock Text="Rank" FontWeight="Bold" HorizontalAlignment="Center" />
+            </Border>
+          </Grid>
+        </Border>
+        
+        <ItemsControl ItemsSource="{Binding AlternativeWeights}">
+          <ItemsControl.ItemTemplate>
+            <DataTemplate>
+              <Grid ColumnDefinitions="Auto, *, Auto, Auto">
+                <Border Grid.Column="0" BorderBrush="Gray" BorderThickness="0,0,1,0" Padding="10" MinWidth="150">
+                  <TextBlock Text="{Binding Name}" FontWeight="Bold" />
+                </Border>
+                <Border Grid.Column="1" BorderBrush="Gray" BorderThickness="0,0,1,0" Padding="10">
+                  <TextBlock Text="{Binding Description}" TextWrapping="Wrap" Foreground="Gray" />
+                </Border>
+                <Border Grid.Column="2" BorderBrush="Gray" BorderThickness="0,0,1,0" Padding="10" MinWidth="100">
+                  <TextBlock Text="{Binding Weight, StringFormat='{}{0:P2}'}" HorizontalAlignment="Center" FontWeight="Bold" />
+                </Border>
+                <Border Grid.Column="3" BorderBrush="Gray" BorderThickness="0,0,0,0" Padding="10" MinWidth="60">
+                  <TextBlock Text="{Binding Rank}" HorizontalAlignment="Center" FontWeight="Bold" Foreground="#4CAF50" />
+                </Border>
+              </Grid>
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+      </StackPanel>
+
+      <!-- Matrix Consistency Details -->
+      <StackPanel Spacing="10" IsVisible="{Binding ConsistencyRatios.Count, Converter={x:Static conv:IntGreaterThanZeroConverter.Instance}}">
+        <TextBlock Text="Matrix Consistency Details" FontSize="18" FontWeight="Bold" />
+        
+        <ItemsControl ItemsSource="{Binding ConsistencyRatios}">
+          <ItemsControl.ItemTemplate>
+            <DataTemplate>
+              <Border BorderBrush="Gray" BorderThickness="1" CornerRadius="4" Padding="15" Margin="0,5">
+                <StackPanel Spacing="10">
+                  <StackPanel Orientation="Horizontal" Spacing="15">
+                    <TextBlock Text="{Binding MatrixName}" FontWeight="Bold" FontSize="14" />
+                    <TextBlock Text="CR:" FontWeight="Bold" />
+                    <TextBlock Text="{Binding Value, StringFormat='{}{0:P2}'}" FontWeight="Bold" 
+                               Foreground="{Binding Value, Converter={StaticResource ConsistencyColorConverter}}" />
+                    <TextBlock Text="Status:" FontWeight="Bold" />
+                    <Border Padding="5,2" CornerRadius="3" Background="{Binding Value, Converter={StaticResource ConsistencyColorConverter}}">
+                      <TextBlock Text="{Binding StatusText}" Foreground="White" FontWeight="Bold" FontSize="12" />
+                    </Border>
+                  </StackPanel>
+                </StackPanel>
+              </Border>
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+      </StackPanel>
+
+      <!-- No Results Message -->
+      <TextBlock Text="No results available. Please calculate priorities first." 
+                 IsVisible="{Binding HasResults, Converter={x:Static conv:BoolToVisibilityConverter.Instance}, ConverterParameter=inverse}"
+                 HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="Gray" FontSize="16" Margin="50" />
+    </StackPanel>
+  </Border>
+</UserControl>

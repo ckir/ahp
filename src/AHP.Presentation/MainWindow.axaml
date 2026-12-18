@@ -1,0 +1,114 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:vm="using:AHP.Presentation.ViewModels"
+        xmlns:views="using:AHP.Presentation.Views"
+        xmlns:conv="using:AHP.Presentation.Converters"
+        mc:Ignorable="d"
+        x:Class="AHP.Presentation.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        x:CompileBindings="True"
+        Title="AHP Decision Analysis"
+        Width="1200"
+        Height="800"
+        WindowStartupLocation="CenterScreen">
+
+  <Design.DataContext>
+    <vm:MainWindowViewModel />
+  </Design.DataContext>
+
+  <Window.Resources>
+    <conv:ViewToBrushConverter x:Key="ViewToBrushConverter" />
+  </Window.Resources>
+
+  <DockPanel>
+    <!-- Top Menu Bar -->
+    <Menu DockPanel.Dock="Top">
+      <MenuItem Header="_File">
+        <MenuItem Header="_New Model" Command="{Binding NewModelCommand}" HotKey="Ctrl+N" />
+        <MenuItem Header="_Open" Command="{Binding OpenModelCommand}" HotKey="Ctrl+O" />
+        <MenuItem Header="_Save" Command="{Binding SaveModelCommand}" HotKey="Ctrl+S" />
+        <MenuItem Header="Save _As..." Command="{Binding SaveModelAsCommand}" />
+        <Separator />
+        <MenuItem Header="_Export" Command="{Binding ExportCommand}" />
+        <Separator />
+        <MenuItem Header="E_xit" Command="{Binding ExitCommand}" HotKey="Alt+F4" />
+      </MenuItem>
+      <MenuItem Header="_Edit">
+        <MenuItem Header="_Undo" Command="{Binding UndoCommand}" HotKey="Ctrl+Z" />
+        <MenuItem Header="_Redo" Command="{Binding RedoCommand}" HotKey="Ctrl+Y" />
+      </MenuItem>
+      <MenuItem Header="_View">
+        <MenuItem Header="Model _Wizard" Command="{Binding ShowWizardCommand}" />
+        <MenuItem Header="_Matrix Editor" Command="{Binding ShowMatrixEditorCommand}" />
+        <MenuItem Header="_Results" Command="{Binding ShowResultsCommand}" />
+        <MenuItem Header="_Sensitivity Analysis" Command="{Binding ShowSensitivityCommand}" />
+      </MenuItem>
+      <MenuItem Header="_Help">
+        <MenuItem Header="_About" Command="{Binding AboutCommand}" />
+      </MenuItem>
+    </Menu>
+
+    <!-- Tool Bar -->
+    <Border DockPanel.Dock="Top" Background="#F5F5F5" BorderBrush="Gray" BorderThickness="0,0,0,1" Padding="5">
+      <StackPanel Orientation="Horizontal" Spacing="5">
+        <Button Content="New" Command="{Binding NewModelCommand}" ToolTip.Tip="Create new model (Ctrl+N)" />
+        <Button Content="Open" Command="{Binding OpenModelCommand}" ToolTip.Tip="Open model (Ctrl+O)" />
+        <Button Content="Save" Command="{Binding SaveModelCommand}" ToolTip.Tip="Save model (Ctrl+S)" />
+        <Separator />
+        <Button Content="Calculate" Command="{Binding CalculateCommand}" ToolTip.Tip="Calculate priorities" Classes="accent" />
+        <Separator />
+        <Button Content="Wizard" Command="{Binding ShowWizardCommand}" ToolTip.Tip="Show model wizard" />
+        <Button Content="Matrix" Command="{Binding ShowMatrixEditorCommand}" ToolTip.Tip="Show matrix editor" />
+        <Button Content="Results" Command="{Binding ShowResultsCommand}" ToolTip.Tip="Show results" />
+        <Button Content="Sensitivity" Command="{Binding ShowSensitivityCommand}" ToolTip.Tip="Show sensitivity analysis" />
+      </StackPanel>
+    </Border>
+
+    <!-- Status Bar -->
+    <Border DockPanel.Dock="Bottom" Background="#F5F5F5" BorderBrush="Gray" BorderThickness="0,1,0,0" Padding="5">
+      <Grid ColumnDefinitions="*, Auto">
+        <TextBlock Grid.Column="0" Text="{Binding StatusMessage}" VerticalAlignment="Center" />
+        <TextBlock Grid.Column="1" Text="{Binding CurrentModelName, StringFormat='Model: {0}'}" VerticalAlignment="Center" Foreground="Gray" />
+      </Grid>
+    </Border>
+
+    <!-- Main Content Area -->
+    <Grid ColumnDefinitions="200, *">
+      <!-- Navigation Pane -->
+      <Border Grid.Column="0" Background="#F5F5F5" BorderBrush="Gray" BorderThickness="0,0,1,0">
+        <StackPanel Margin="10" Spacing="10">
+          <TextBlock Text="Navigation" FontWeight="Bold" FontSize="14" Margin="0,0,0,10" />
+          
+          <Button Content="Model Wizard" Command="{Binding ShowWizardCommand}" 
+                  HorizontalAlignment="Stretch" HorizontalContentAlignment="Left"
+                  Background="{Binding CurrentView, Converter={StaticResource ViewToBrushConverter}, ConverterParameter=Wizard}" />
+          <Button Content="Matrix Editor" Command="{Binding ShowMatrixEditorCommand}" 
+                  HorizontalAlignment="Stretch" HorizontalContentAlignment="Left"
+                  Background="{Binding CurrentView, Converter={StaticResource ViewToBrushConverter}, ConverterParameter=Matrix}" />
+          <Button Content="Results" Command="{Binding ShowResultsCommand}" 
+                  HorizontalAlignment="Stretch" HorizontalContentAlignment="Left"
+                  Background="{Binding CurrentView, Converter={StaticResource ViewToBrushConverter}, ConverterParameter=Results}" />
+          <Button Content="Sensitivity Analysis" Command="{Binding ShowSensitivityCommand}" 
+                  HorizontalAlignment="Stretch" HorizontalContentAlignment="Left"
+                  Background="{Binding CurrentView, Converter={StaticResource ViewToBrushConverter}, ConverterParameter=Sensitivity}" />
+          
+          <Separator Margin="0,20,0,10" />
+          
+          <TextBlock Text="Model Info" FontWeight="Bold" FontSize="14" Margin="0,0,0,10" />
+          <StackPanel Spacing="5">
+            <TextBlock Text="{Binding CurrentModelName, StringFormat='Name: {0}'}" FontSize="12" />
+            <TextBlock Text="{Binding CurrentModelType}" FontSize="12" Foreground="Gray" />
+            <TextBlock Text="{Binding CurrentModelStatus}" FontSize="12" Foreground="Gray" />
+          </StackPanel>
+        </StackPanel>
+      </Border>
+
+      <!-- Content Area -->
+      <Border Grid.Column="1" Padding="20">
+        <ContentControl Content="{Binding CurrentViewContent}" />
+      </Border>
+    </Grid>
+  </DockPanel>
+</Window>

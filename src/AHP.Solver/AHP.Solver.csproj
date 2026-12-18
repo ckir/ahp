@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>AHP.Solver</AssemblyName>
+    <RootNamespace>AHP.Solver</RootNamespace>
+    <Description>AHP/ANP Mathematical Solver</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AHP.Core\AHP.Core.csproj" />
+  </ItemGroup>
+</Project>

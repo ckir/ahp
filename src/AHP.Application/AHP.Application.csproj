@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>AHP.Application</AssemblyName>
+    <RootNamespace>AHP.Application</RootNamespace>
+    <Description>AHP/ANP Application Layer - Use Cases</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AHP.Core\AHP.Core.csproj" />
+    <ProjectReference Include="..\AHP.Solver\AHP.Solver.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="11.10.0" />
+    <PackageReference Include="Serilog" Version="4.2.0" />
+    <PackageReference Include="Serilog.Extensions.Logging" Version="9.0.0" />
+  </ItemGroup>
+</Project>

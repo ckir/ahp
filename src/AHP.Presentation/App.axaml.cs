@@ -7,7 +7,7 @@ namespace AHP.Presentation;
 /// <summary>
 /// Avalonia application class for AHP/ANP Decision Analysis.
 /// </summary>
-public partial class App : Application
+public partial class App : Avalonia.Application
 {
     /// <summary>
     /// Initializes the application by loading XAML.

@@ -27,6 +27,15 @@ public sealed class NetworkModel : Model
     }
 
     /// <summary>
+    /// Adds an element to the model (for testing and construction).
+    /// </summary>
+    /// <param name="element">The element to add.</param>
+    public new void AddElement(IElement element)
+    {
+        base.AddElement(element);
+    }
+
+    /// <summary>
     /// Gets the read-only dictionary of comparison matrices.
     /// </summary>
     public IReadOnlyDictionary<ElementId, PairwiseComparisonMatrix> ComparisonMatrices => _comparisonMatrices;

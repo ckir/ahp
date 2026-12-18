@@ -26,6 +26,15 @@ public sealed class HierarchicalModel : Model
     }
 
     /// <summary>
+    /// Adds an element to the model (for testing and construction).
+    /// </summary>
+    /// <param name="element">The element to add.</param>
+    public new void AddElement(IElement element)
+    {
+        base.AddElement(element);
+    }
+
+    /// <summary>
     /// Gets the criteria cluster identifier.
     /// </summary>
     public ElementId? CriteriaClusterId { get; private set; }
